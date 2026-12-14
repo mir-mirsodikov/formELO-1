@@ -81,9 +81,15 @@ export async function getPaged(
   let offset = PAGE_SIZE;
   while (collected.length < first.total) {
     const body = await client.get(path, { limit: PAGE_SIZE, offset });
-    if (body === null) break;
+    if (body === null) {
+      throw new FetchFailed(`GET ${path} returned 404 at offset ${offset}`);
+    }
     const page = rows(body);
-    if (page.length === 0) break;
+    if (page.length === 0) {
+      throw new FetchFailed(
+        `GET ${path} returned an empty page at offset ${offset}: collected ${collected.length} of ${first.total}`,
+      );
+    }
     collected.push(...page);
     offset += PAGE_SIZE;
   }

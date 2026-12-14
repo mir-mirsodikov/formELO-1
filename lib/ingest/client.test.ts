@@ -142,10 +142,25 @@ describe("getPaged", () => {
     expect(await getPaged(client, "/p", (b) => b.items)).toBeNull();
   });
 
-  it("stops on an empty page even if total is too large", async () => {
-    const { client, calls } = pagedClient(1000, [30, 0]);
-    const out = await getPaged(client, "/p", (b) => b.items);
-    expect(out?.rows).toHaveLength(30);
+  it("throws FetchFailed on a 404 after the first page", async () => {
+    let calls = 0;
+    const client: Client = {
+      used: () => calls,
+      async get() {
+        calls++;
+        return calls === 1 ? { total: 65, items: new Array(30).fill(0) } : null;
+      },
+    };
+    const err = await getPaged(client, "/p", (b) => b.items).catch((e) => e);
+    expect(err).toBeInstanceOf(FetchFailed);
+    expect(err.message).toMatch(/\/p.*30/);
+  });
+
+  it("throws FetchFailed when an empty page leaves rows short of total", async () => {
+    const { client, calls } = pagedClient(65, [30, 0]);
+    const err = await getPaged(client, "/p", (b) => b.items).catch((e) => e);
+    expect(err).toBeInstanceOf(FetchFailed);
+    expect(err.message).toMatch(/\/p.*30.*65/);
     expect(calls).toHaveLength(2);
   });
 });
