@@ -42,7 +42,12 @@ export function loadRounds(
       continue;
     }
     const stored = storedRounds(dataDir, year);
+    // The latest season may be in progress: it only needs every listed round
+    // up to the highest stored one. Earlier seasons must be complete.
+    const isLatest = year === lastYear;
+    const ceiling = isLatest ? Math.max(0, ...stored) : Infinity;
     for (const { round } of season.rounds) {
+      if (round > ceiling) continue;
       if (!stored.has(round)) {
         missing.push({ year, round });
         continue;
@@ -122,8 +127,9 @@ export function runCompute(opts: { dataDir: string; startYear: number }): {
   if (missing.length > 0 || rounds.length === 0) return { written: false, missing };
 
   const { chosen, best } = searchParams(rounds);
+  const { chosen: singleChosen } = searchParams(rounds, "single");
   const split = replay(rounds, chosen);
-  const single = replay(rounds, { ...chosen, variant: "single" });
+  const single = replay(rounds, singleChosen);
 
   const ratings = buildRatings(rounds, split, chosen, opts.startYear);
   const splitScore = roundScore(scorePairs(pairsOf(split)));
@@ -131,10 +137,12 @@ export function runCompute(opts: { dataDir: string; startYear: number }): {
   const backtestOut = {
     inSample: true,
     includesRound1: true,
+    selectionExcludesRound1: true,
     searched: GRID,
     tolerance: TOLERANCE,
     chosen: { kDriver: chosen.kDriver, kTeam: chosen.kTeam, scale: chosen.scale },
     best: { kDriver: best.kDriver, kTeam: best.kTeam, scale: best.scale },
+    singleParams: { kDriver: singleChosen.kDriver, kTeam: singleChosen.kTeam, scale: singleChosen.scale },
     scores: {
       split: splitScore,
       splitExclRound1,

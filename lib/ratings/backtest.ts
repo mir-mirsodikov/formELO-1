@@ -38,17 +38,25 @@ export function backtest(
   return scorePairs(scored.flatMap((r) => r.pairs));
 }
 
-export function searchParams(rounds: RoundRecord[]): {
+export function searchParams(
+  rounds: RoundRecord[],
+  variant: "split" | "single" = "split",
+): {
   chosen: Params;
   best: Params;
   results: Array<{ params: Params; logLoss: number; brier: number }>;
 } {
   const results: Array<{ params: Params; logLoss: number; brier: number }> = [];
+  // Round 1 is predicted at 0.5 whatever the parameters, so it only dilutes
+  // differences. Skip it when there is anything else to score.
+  const skipFirstRound = rounds.length > 1;
+  // kTeam does not affect the single variant, so it is fixed rather than searched.
+  const kTeams = variant === "single" ? [GRID.kTeam[0]] : GRID.kTeam;
   for (const kDriver of GRID.kDriver) {
-    for (const kTeam of GRID.kTeam) {
+    for (const kTeam of kTeams) {
       for (const scale of GRID.scale) {
-        const params: Params = { kDriver, kTeam, scale };
-        const { logLoss, brier } = backtest(rounds, params);
+        const params: Params = variant === "single" ? { kDriver, kTeam, scale, variant } : { kDriver, kTeam, scale };
+        const { logLoss, brier } = backtest(rounds, params, { skipFirstRound });
         results.push({ params, logLoss, brier });
       }
     }

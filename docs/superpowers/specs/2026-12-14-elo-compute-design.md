@@ -129,7 +129,17 @@ It reports log-loss and Brier over all pairs, the coin-flip baseline (ln 2 =
 at 1500) so the split can be seen to help or not.
 
 Race 1 is predicted at 0.5 for everyone (all ratings equal). Score with and
-without it and say which is reported.
+without it and say which is reported. The headline `split` score includes
+round 1 (`includesRound1: true`) and `splitExclRound1` is reported beside it.
+Parameter selection, however, scores every setting without round 1
+(`selectionExcludesRound1: true`), because round 1 is 0.5 whatever the
+parameters and only dilutes differences between settings.
+
+The single-rating variant is tuned separately by the same search. kTeam is
+irrelevant to it, so only kDriver and scale are searched (4 x 3 = 12 settings,
+kTeam fixed at the first grid value). `backtest.json` reports the `single`
+scores at the single variant's own chosen parameters (`singleParams`), not at
+the split model's.
 
 A coarse grid search over `kDriver`, `kTeam` and `scale` picks the published
 parameters. This is in-sample on 23 races, so `backtest.json` labels it
@@ -157,17 +167,29 @@ decimals so float noise does not cause diffs.
 
 ### Completeness gate
 
-Compute writes `data/derived/` only if every round listed in each season file
-from `startYear` to the latest season has a stored race file. Otherwise it
+Compute writes `data/derived/` only if the stored rounds are complete, with no
+clock dependence. For every season year from `startYear` to the latest season
+file, a season that is not the latest must have every listed round stored (a
+missing season file in the range is reported as round 0). The latest season
+only needs every listed round with a round number at or below the highest
+stored round of that season: gaps below the last stored round are missing,
+rounds after it are not required, because the season file lists the whole
+calendar while ingest stores only races already run. If the latest season has
+no stored rounds it contributes nothing and requires nothing. Otherwise compute
 exits successfully without writing and logs what is missing. This keeps a
-half-finished backfill from producing a misleading chart, and keeps the last
-complete files in place.
+half-finished backfill from producing a misleading chart, keeps the last
+complete files in place, and lets a season in progress publish ratings for the
+races run so far.
 
 ### Workflow
 
 Add `npm run compute` (tsx `scripts/compute.ts`) after `npm run ingest` in
-`.github/workflows/update.yml`, and widen the commit step to include
-`data/derived` (it already adds all of `data`). Compute failure fails the run.
+`.github/workflows/update.yml`. Two commit steps, so ingested data is never
+lost when compute fails: after ingest, a step stages only `data/races` and
+`data/seasons` (message `data: update from f1api`); then compute runs; then a
+second step stages only `data/derived` (message `data: update ratings`). Each
+step is a no-op when `git status --porcelain` for its paths is empty, and each
+pushes. Compute failure fails the run, after the ingest commit has been pushed.
 
 ### Tests
 
@@ -202,12 +224,19 @@ stay separate files; how to reuse `store.ts`.
   classification dropped a driver for completing under 90% of the distance.
   This is a known mismatch with official results.
 - Results on the real 2026 data (23 races, 5,194 pairwise predictions,
-  in-sample): split log-loss 0.5347, single-rating 0.6442, coin flip 0.6931, so
-  the split model beats both. The unconstrained best (kDriver 20, kTeam 40,
-  scale 200) is interior in kDriver but sits on the edge of the grid in kTeam
-  (maximum 40) and scale (minimum 200). The top four combinations by log-loss
-  are all kTeam 40 and scale 200 (0.5336 to 0.5347), so the true optimum is
-  probably outside the grid. The grid was not widened.
+  in-sample): split log-loss 0.5347, single-rating 0.5353, coin flip 0.6931.
+  The single variant is tuned separately (its own best is kDriver 40, scale
+  200, kTeam fixed at 5), so it is now almost level with the split model: the
+  split wins by only 0.0007, well inside the 0.002 tolerance. Both beat the
+  coin flip clearly; the data do not show the driver/car split improving
+  predictions over a single rating. Selection scores settings without round 1.
+  On that basis the unconstrained best (kDriver 20, kTeam 40, scale 200,
+  0.5275 without round 1) is interior in kDriver but sits on the edge of the
+  grid in kTeam (maximum 40) and scale (minimum 200). The top four split
+  combinations are all kTeam 40 and scale 200 (0.5275 to 0.5287, kDriver 20,
+  10, 40, 5). The single variant's best sits on two grid edges (kDriver 40
+  maximum, scale 200 minimum). So the true optimum is probably outside the
+  grid for both. The grid was not widened.
 - The chosen parameters are kDriver 5, kTeam 40, scale 200 (the tolerance rule
   picked the smaller kDriver over the best 20). The chosen kDriver of 5 is the
   lower edge of the grid (5, 10, 20, 40), and kTeam and scale are on grid edges

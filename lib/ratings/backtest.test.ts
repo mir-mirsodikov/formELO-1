@@ -85,4 +85,22 @@ describe("searchParams", () => {
     const minDist = Math.min(...tied.map((r) => Math.abs(r.params.scale - 400)));
     expect(Math.abs(s.chosen.scale - 400)).toBe(minDist);
   });
+
+  it("tunes the single variant over kDriver and scale only", () => {
+    const s = searchParams(rounds, "single");
+    expect(s.chosen.variant).toBe("single");
+    expect(s.chosen.kTeam).toBe(GRID.kTeam[0]);
+    expect(s.results).toHaveLength(GRID.kDriver.length * GRID.scale.length);
+    expect(s.results).toHaveLength(12);
+    const loss = (p: typeof s.best) =>
+      s.results.find((r) => r.params.kDriver === p.kDriver && r.params.scale === p.scale)!.logLoss;
+    expect(loss(s.chosen) - loss(s.best)).toBeLessThanOrEqual(TOLERANCE);
+  });
+
+  it("scores each setting without round 1", () => {
+    const s = searchParams(rounds);
+    const p = s.results[0].params;
+    expect(s.results[0].logLoss).toBe(backtest(rounds, p, { skipFirstRound: true }).logLoss);
+    expect(s.results[0].logLoss).not.toBe(backtest(rounds, p).logLoss);
+  });
 });

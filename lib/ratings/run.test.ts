@@ -4,6 +4,7 @@ import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { writeRound, writeSeason } from "../ingest/store";
 import type { RaceEntry, RoundRecord } from "../ingest/types";
+import { GRID } from "./backtest";
 import { runCompute } from "./run";
 
 let dir: string;
@@ -114,10 +115,11 @@ describe("runCompute", () => {
   });
 
   it("writes nothing and reports missing rounds when a season is unfinished", () => {
-    seed(4, 3);
-    expect(runCompute(opts())).toEqual({
+    seedYear(2025, 4, 3);
+    seedYear(2026, 2, 2);
+    expect(runCompute({ dataDir: dir, startYear: 2025 })).toEqual({
       written: false,
-      missing: [{ year: 2026, round: 4 }],
+      missing: [{ year: 2025, round: 4 }],
     });
     expect(fs.existsSync(path.join(dir, "derived"))).toBe(false);
   });
@@ -155,6 +157,7 @@ describe("runCompute", () => {
   it("reports exactly the missing round of a later season", () => {
     seedYear(2025, 2, 2);
     seedYear(2026, 3, 2);
+    seedYear(2027, 2, 2);
     expect(runCompute({ dataDir: dir, startYear: 2025 })).toEqual({
       written: false,
       missing: [{ year: 2026, round: 3 }],
@@ -198,5 +201,47 @@ describe("runCompute", () => {
         expect(Math.round(v * 1e6) / 1e6).toBe(v);
       }
     }
+  });
+
+  it("does not freeze a season in progress: latest season needs only rounds up to the last stored", () => {
+    seed(24, 10);
+    expect(runCompute(opts())).toEqual({ written: true, missing: [] });
+    const ratings = JSON.parse(read("ratings.json"));
+    expect(ratings.coverage.last).toEqual({ year: 2026, round: 10 });
+    expect(ratings.coverage.rounds).toBe(10);
+  });
+
+  it("reports a gap below the last stored round of the latest season", () => {
+    writeSeason(dir, season(24));
+    for (const n of [1, 2, 3, 5]) writeRound(dir, round(n));
+    expect(runCompute(opts())).toEqual({ written: false, missing: [{ year: 2026, round: 4 }] });
+    expect(fs.existsSync(path.join(dir, "derived"))).toBe(false);
+  });
+
+  it("still blocks when a non-latest season is missing its last round", () => {
+    seedYear(2025, 3, 2);
+    seedYear(2026, 3, 3);
+    expect(runCompute({ dataDir: dir, startYear: 2025 })).toEqual({
+      written: false,
+      missing: [{ year: 2025, round: 3 }],
+    });
+    expect(fs.existsSync(path.join(dir, "derived"))).toBe(false);
+  });
+
+  it("writes the earlier season only when the latest has no stored rounds", () => {
+    seedYear(2025, 2, 2);
+    seedYear(2026, 24, 0);
+    expect(runCompute({ dataDir: dir, startYear: 2025 })).toEqual({ written: true, missing: [] });
+    const ratings = JSON.parse(read("ratings.json"));
+    expect(ratings.coverage.last).toEqual({ year: 2025, round: 2 });
+    expect(ratings.coverage.rounds).toBe(2);
+  });
+
+  it("reports selectionExcludesRound1 and the single variant's own params", () => {
+    seed(3, 3);
+    runCompute(opts());
+    const bt = JSON.parse(read("backtest.json"));
+    expect(bt.selectionExcludesRound1).toBe(true);
+    expect(bt.singleParams.kTeam).toBe(GRID.kTeam[0]);
   });
 });

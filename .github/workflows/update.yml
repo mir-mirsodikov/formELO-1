@@ -27,14 +27,25 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run ingest
-      - run: npm run compute
 
-      - name: Commit and push data changes
+      - name: Commit and push ingested data
         run: |
-          if [ -n "$(git status --porcelain data)" ]; then
+          if [ -n "$(git status --porcelain data/races data/seasons)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data
+            git add data/races data/seasons
             git commit -m "data: update from f1api"
+            git push
+          fi
+
+      - run: npm run compute
+
+      - name: Commit and push ratings
+        run: |
+          if [ -n "$(git status --porcelain data/derived)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/derived
+            git commit -m "data: update ratings"
             git push
           fi
