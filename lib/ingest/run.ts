@@ -37,9 +37,11 @@ export async function runIngest(opts: {
       for (const round of dueRounds(season, storedRounds(dataDir, year), today)) {
         const base = `/api/${year}/${round}`;
         const race = await getPaged(client, `${base}/race`, (b) => b.races.results);
-        const qualy =
-          race && (await getPaged(client, `${base}/qualy`, (b) => b.races.results));
-        if (!race || !qualy) {
+        const hasRows = race !== null && race.rows.length > 0;
+        const qualy = hasRows
+          ? await getPaged(client, `${base}/qualy`, (b) => b.races.results)
+          : null;
+        if (!race || !qualy || race.rows.length === 0 || qualy.rows.length === 0) {
           summary.roundsSkipped++;
           continue;
         }

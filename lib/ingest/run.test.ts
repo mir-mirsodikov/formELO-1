@@ -91,6 +91,47 @@ describe("runIngest", () => {
     expect(fs.existsSync(roundFile())).toBe(false);
   });
 
+  it("skips the round when the race result is empty, without a qualy request", async () => {
+    const routes = defaultRoutes();
+    const race = fixture("race-2026-1.json");
+    race.total = 0;
+    race.races.results = [];
+    routes["/api/2026/1/race"] = race;
+    const { client, calls } = fakeClient(routes);
+    const summary = await runIngest(opts(client));
+    expect(summary.roundsSkipped).toBe(1);
+    expect(summary.roundsWritten).toBe(0);
+    expect(fs.existsSync(roundFile())).toBe(false);
+    expect(calls.some((c) => c.endsWith("/qualy"))).toBe(false);
+  });
+
+  it("skips the round when the qualy result is empty", async () => {
+    const routes = defaultRoutes();
+    const qualy = fixture("qualy-2026-1.json");
+    qualy.total = 0;
+    qualy.races.results = [];
+    routes["/api/2026/1/qualy"] = qualy;
+    const summary = await runIngest(opts(fakeClient(routes).client));
+    expect(summary.roundsSkipped).toBe(1);
+    expect(summary.roundsWritten).toBe(0);
+    expect(fs.existsSync(roundFile())).toBe(false);
+  });
+
+  it("skips the round when both results are empty", async () => {
+    const routes = defaultRoutes();
+    const race = fixture("race-2026-1.json");
+    race.total = 0;
+    race.races.results = [];
+    const qualy = fixture("qualy-2026-1.json");
+    qualy.total = 0;
+    qualy.races.results = [];
+    routes["/api/2026/1/race"] = race;
+    routes["/api/2026/1/qualy"] = qualy;
+    const summary = await runIngest(opts(fakeClient(routes).client));
+    expect(summary.roundsSkipped).toBe(1);
+    expect(fs.existsSync(roundFile())).toBe(false);
+  });
+
   it("stops cleanly when the budget runs out mid-round", async () => {
     const summary = await runIngest(opts(fakeClient(defaultRoutes(), 2).client));
     expect(summary.stoppedByBudget).toBe(true);
