@@ -1,0 +1,429 @@
+{
+  "year": 2026,
+  "round": 13,
+  "raceId": "italian_2026",
+  "raceName": "Formula 1 Pirelli Gran D'Italia 2026",
+  "date": "2026-09-06",
+  "results": [
+    {
+      "driverId": "antonelli",
+      "driverName": "Andrea Kimi Antonelli",
+      "teamId": "mercedes",
+      "teamName": "Mercedes Formula 1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 1,
+      "gridPosition": 19,
+      "points": 25
+    },
+    {
+      "driverId": "russell",
+      "driverName": "George Russell",
+      "teamId": "mercedes",
+      "teamName": "Mercedes Formula 1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 2,
+      "gridPosition": 2,
+      "points": 18
+    },
+    {
+      "driverId": "max_verstappen",
+      "driverName": "Max Verstappen",
+      "teamId": "red_bull",
+      "teamName": "Red Bull Racing",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 3,
+      "gridPosition": 5,
+      "points": 15
+    },
+    {
+      "driverId": "norris",
+      "driverName": "Lando Norris",
+      "teamId": "mclaren",
+      "teamName": "McLaren Formula 1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 4,
+      "gridPosition": 8,
+      "points": 12
+    },
+    {
+      "driverId": "piastri",
+      "driverName": "Oscar Piastri",
+      "teamId": "mclaren",
+      "teamName": "McLaren Formula 1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 5,
+      "gridPosition": 6,
+      "points": 10
+    },
+    {
+      "driverId": "hamilton",
+      "driverName": "Lewis Hamilton",
+      "teamId": "ferrari",
+      "teamName": "Scuderia Ferrari",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 6,
+      "gridPosition": 4,
+      "points": 8
+    },
+    {
+      "driverId": "gasly",
+      "driverName": "Pierre Gasly",
+      "teamId": "alpine",
+      "teamName": "Alpine F1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 7,
+      "gridPosition": 1,
+      "points": 6
+    },
+    {
+      "driverId": "lindblad",
+      "driverName": "Arvid Lindblad",
+      "teamId": "rb",
+      "teamName": "RB F1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 8,
+      "gridPosition": 9,
+      "points": 4
+    },
+    {
+      "driverId": "colapinto",
+      "driverName": "Franco Colapinto",
+      "teamId": "alpine",
+      "teamName": "Alpine F1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 9,
+      "gridPosition": 7,
+      "points": 2
+    },
+    {
+      "driverId": "tsunoda",
+      "driverName": "Yuki Tsunoda",
+      "teamId": "rb",
+      "teamName": "RB F1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 10,
+      "gridPosition": 15,
+      "points": 1
+    },
+    {
+      "driverId": "bortoleto",
+      "driverName": "Gabriel Bortoleto",
+      "teamId": "audi",
+      "teamName": "Audi Revolut F1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 11,
+      "gridPosition": 10,
+      "points": 0
+    },
+    {
+      "driverId": "hulkenberg",
+      "driverName": "Nico Hulkenberg",
+      "teamId": "audi",
+      "teamName": "Audi Revolut F1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 12,
+      "gridPosition": 12,
+      "points": 0
+    },
+    {
+      "driverId": "sainz",
+      "driverName": "Carlos Sainz",
+      "teamId": "williams",
+      "teamName": "Williams Racing",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 13,
+      "gridPosition": 13,
+      "points": 0
+    },
+    {
+      "driverId": "lawson",
+      "driverName": "Liam Lawson",
+      "teamId": "red_bull",
+      "teamName": "Red Bull Racing",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 14,
+      "gridPosition": null,
+      "points": 0
+    },
+    {
+      "driverId": "bearman",
+      "driverName": "Oliver Bearman",
+      "teamId": "haas",
+      "teamName": "Haas F1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 15,
+      "gridPosition": 11,
+      "points": 0
+    },
+    {
+      "driverId": "ocon",
+      "driverName": "Esteban Ocon",
+      "teamId": "haas",
+      "teamName": "Haas F1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 16,
+      "gridPosition": 14,
+      "points": 0
+    },
+    {
+      "driverId": "albon",
+      "driverName": "Alex Albon",
+      "teamId": "williams",
+      "teamName": "Williams Racing",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 17,
+      "gridPosition": 20,
+      "points": 0
+    },
+    {
+      "driverId": "perez",
+      "driverName": "Sergio Pérez",
+      "teamId": "cadillac",
+      "teamName": "Cadillac Formula 1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 18,
+      "gridPosition": 17,
+      "points": 0
+    },
+    {
+      "driverId": "bottas",
+      "driverName": "Valtteri Bottas",
+      "teamId": "cadillac",
+      "teamName": "Cadillac Formula 1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 19,
+      "gridPosition": 16,
+      "points": 0
+    },
+    {
+      "driverId": "leclerc",
+      "driverName": "Charles Leclerc",
+      "teamId": "ferrari",
+      "teamName": "Scuderia Ferrari",
+      "status": "dnf",
+      "lapsDown": null,
+      "position": null,
+      "gridPosition": 3,
+      "points": 0
+    },
+    {
+      "driverId": "alonso",
+      "driverName": "Fernando Alonso",
+      "teamId": "aston_martin",
+      "teamName": "Aston Martin F1 Team",
+      "status": "dnf",
+      "lapsDown": null,
+      "position": null,
+      "gridPosition": null,
+      "points": 0
+    },
+    {
+      "driverId": "stroll",
+      "driverName": "Lance Stroll",
+      "teamId": "aston_martin",
+      "teamName": "Aston Martin F1 Team",
+      "status": "dnf",
+      "lapsDown": null,
+      "position": null,
+      "gridPosition": 18,
+      "points": 0
+    }
+  ],
+  "qualifying": [
+    {
+      "driverId": "gasly",
+      "teamId": "alpine",
+      "q1": "1:22.612",
+      "q2": "1:22.077",
+      "q3": "1:21.786",
+      "gridPosition": 1
+    },
+    {
+      "driverId": "russell",
+      "teamId": "mercedes",
+      "q1": "1:22.779",
+      "q2": "1:22.161",
+      "q3": "1:21.846",
+      "gridPosition": 2
+    },
+    {
+      "driverId": "piastri",
+      "teamId": "mclaren",
+      "q1": "1:22.924",
+      "q2": "1:22.017",
+      "q3": "1:21.966",
+      "gridPosition": 3
+    },
+    {
+      "driverId": "leclerc",
+      "teamId": "ferrari",
+      "q1": "1:22.902",
+      "q2": "1:22.509",
+      "q3": "1:22.004",
+      "gridPosition": 4
+    },
+    {
+      "driverId": "hamilton",
+      "teamId": "ferrari",
+      "q1": "1:22.847",
+      "q2": "1:22.516",
+      "q3": "1:22.011",
+      "gridPosition": 5
+    },
+    {
+      "driverId": "max_verstappen",
+      "teamId": "red_bull",
+      "q1": "1:22.631",
+      "q2": "1:22.188",
+      "q3": "1:22.070",
+      "gridPosition": 6
+    },
+    {
+      "driverId": "antonelli",
+      "teamId": "mercedes",
+      "q1": "1:22.758",
+      "q2": "1:21.882",
+      "q3": "1:22.093",
+      "gridPosition": 7
+    },
+    {
+      "driverId": "colapinto",
+      "teamId": "alpine",
+      "q1": "1:22.662",
+      "q2": "1:22.400",
+      "q3": "1:22.220",
+      "gridPosition": 8
+    },
+    {
+      "driverId": "norris",
+      "teamId": "mclaren",
+      "q1": "1:22.659",
+      "q2": "1:22.067",
+      "q3": "1:22.256",
+      "gridPosition": 9
+    },
+    {
+      "driverId": "lindblad",
+      "teamId": "rb",
+      "q1": "1:22.727",
+      "q2": "1:22.345",
+      "q3": "1:22.286",
+      "gridPosition": 10
+    },
+    {
+      "driverId": "bortoleto",
+      "teamId": "audi",
+      "q1": "1:22.946",
+      "q2": "1:22.517",
+      "q3": null,
+      "gridPosition": 11
+    },
+    {
+      "driverId": "bearman",
+      "teamId": "haas",
+      "q1": "1:22.906",
+      "q2": "1:22.756",
+      "q3": null,
+      "gridPosition": 12
+    },
+    {
+      "driverId": "hulkenberg",
+      "teamId": "audi",
+      "q1": "1:23.440",
+      "q2": "1:22.779",
+      "q3": null,
+      "gridPosition": 13
+    },
+    {
+      "driverId": "lawson",
+      "teamId": "red_bull",
+      "q1": "1:22.989",
+      "q2": "1:22.821",
+      "q3": null,
+      "gridPosition": 14
+    },
+    {
+      "driverId": "sainz",
+      "teamId": "williams",
+      "q1": "1:23.616",
+      "q2": "1:23.453",
+      "q3": null,
+      "gridPosition": 15
+    },
+    {
+      "driverId": "ocon",
+      "teamId": "haas",
+      "q1": "1:23.466",
+      "q2": "1:23.454",
+      "q3": null,
+      "gridPosition": 16
+    },
+    {
+      "driverId": "tsunoda",
+      "teamId": "rb",
+      "q1": "1:23.755",
+      "q2": null,
+      "q3": null,
+      "gridPosition": 17
+    },
+    {
+      "driverId": "albon",
+      "teamId": "williams",
+      "q1": "1:24.356",
+      "q2": null,
+      "q3": null,
+      "gridPosition": 18
+    },
+    {
+      "driverId": "bottas",
+      "teamId": "cadillac",
+      "q1": "1:24.364",
+      "q2": null,
+      "q3": null,
+      "gridPosition": 19
+    },
+    {
+      "driverId": "perez",
+      "teamId": "cadillac",
+      "q1": "1:24.595",
+      "q2": null,
+      "q3": null,
+      "gridPosition": 20
+    },
+    {
+      "driverId": "alonso",
+      "teamId": "aston_martin",
+      "q1": "1:25.150",
+      "q2": null,
+      "q3": null,
+      "gridPosition": 21
+    },
+    {
+      "driverId": "stroll",
+      "teamId": "aston_martin",
+      "q1": "1:25.222",
+      "q2": null,
+      "q3": null,
+      "gridPosition": 22
+    }
+  ]
+}

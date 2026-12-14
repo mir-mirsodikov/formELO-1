@@ -1,0 +1,168 @@
+{
+  "api": "https://f1api.dev",
+  "url": "https://f1api.dev/api/2026",
+  "limit": 30,
+  "offset": 0,
+  "total": 2,
+  "season": 2026,
+  "championship": {
+    "championshipId": "f1_2026",
+    "championshipName": "2026 Formula 1 World Championship",
+    "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+    "year": 2026
+  },
+  "races": [
+    {
+      "raceId": "australian_2026",
+      "championshipId": "f1_2026",
+      "raceName": "Formula 1 Qatar Airways Australian Grand Prix",
+      "schedule": {
+        "race": {
+          "date": "2026-03-08",
+          "time": "04:00:00Z"
+        },
+        "qualy": {
+          "date": "2026-03-07",
+          "time": "05:00:00Z"
+        },
+        "fp1": {
+          "date": "2026-03-06",
+          "time": "01:30:00Z"
+        },
+        "fp2": {
+          "date": "2026-03-06",
+          "time": "05:00:00Z"
+        },
+        "fp3": {
+          "date": "2026-03-07",
+          "time": "01:30:00Z"
+        },
+        "sprintQualy": {
+          "date": null,
+          "time": null
+        },
+        "sprintRace": {
+          "date": null,
+          "time": null
+        }
+      },
+      "laps": 58,
+      "round": 1,
+      "url": "https://en.wikipedia.org/wiki/2026_Australian_Grand_Prix",
+      "fast_lap": {
+        "fast_lap": "1:22.091",
+        "fast_lap_driver_id": "max_verstappen",
+        "fast_lap_team_id": "red_bull"
+      },
+      "circuit": {
+        "circuitId": "albert_park",
+        "circuitName": "Albert Park Circuit",
+        "country": "Australia",
+        "city": "Melbourne",
+        "circuitLength": "5278km",
+        "lapRecord": "1:19:813",
+        "firstParticipationYear": 1996,
+        "corners": 14,
+        "fastestLapDriverId": "leclerc",
+        "fastestLapTeamId": "ferrari",
+        "fastestLapYear": 2024,
+        "url": "https://en.wikipedia.org/wiki/Albert_Park_Circuit"
+      },
+      "winner": {
+        "driverId": "russell",
+        "name": "George",
+        "surname": "Russell",
+        "country": "Great Britain",
+        "birthday": "15/02/1998",
+        "number": 63,
+        "shortName": "RUS",
+        "url": "https://en.wikipedia.org/wiki/George_Russell_(racing_driver)"
+      },
+      "teamWinner": {
+        "teamId": "mercedes",
+        "teamName": "Mercedes Formula 1 Team",
+        "country": "Germany",
+        "firstAppearance": 1954,
+        "constructorsChampionships": 8,
+        "driversChampionships": 9,
+        "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One"
+      }
+    },
+    {
+      "raceId": "chinese_2026",
+      "championshipId": "f1_2026",
+      "raceName": "Formula 1 Heineken Chinese Grand Prix 2026",
+      "schedule": {
+        "race": {
+          "date": "2026-03-15",
+          "time": "07:00:00Z"
+        },
+        "qualy": {
+          "date": "2026-03-14",
+          "time": "07:00:00Z"
+        },
+        "fp1": {
+          "date": "2026-03-13",
+          "time": "03:30:00Z"
+        },
+        "fp2": {
+          "date": null,
+          "time": null
+        },
+        "fp3": {
+          "date": null,
+          "time": null
+        },
+        "sprintQualy": {
+          "date": "2026-03-13",
+          "time": "07:30:00Z"
+        },
+        "sprintRace": {
+          "date": "2026-03-14",
+          "time": "03:00:00Z"
+        }
+      },
+      "laps": 56,
+      "round": 2,
+      "url": "https://en.wikipedia.org/wiki/2026_Chinese_Grand_Prix",
+      "fast_lap": {
+        "fast_lap": "1:35.275",
+        "fast_lap_driver_id": "antonelli",
+        "fast_lap_team_id": "mercedes"
+      },
+      "circuit": {
+        "circuitId": "shanghai",
+        "circuitName": "Shanghai International Circuit",
+        "country": "China",
+        "city": "Shanghai",
+        "circuitLength": "5451km",
+        "lapRecord": "1:32:238",
+        "firstParticipationYear": 2004,
+        "corners": 16,
+        "fastestLapDriverId": "michael_schumacher",
+        "fastestLapTeamId": "ferrari",
+        "fastestLapYear": 2004,
+        "url": "http://en.wikipedia.org/wiki/Shanghai_International_Circuit"
+      },
+      "winner": {
+        "driverId": "antonelli",
+        "name": "Andrea",
+        "surname": "Kimi Antonelli",
+        "country": "Italy",
+        "birthday": "2006-08-25",
+        "number": 12,
+        "shortName": "ANT",
+        "url": "https://en.wikipedia.org/wiki/Andrea_Kimi_Antonelli"
+      },
+      "teamWinner": {
+        "teamId": "mercedes",
+        "teamName": "Mercedes Formula 1 Team",
+        "country": "Germany",
+        "firstAppearance": 1954,
+        "constructorsChampionships": 8,
+        "driversChampionships": 9,
+        "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One"
+      }
+    }
+  ]
+}
