@@ -22,6 +22,16 @@ export function normalizeSeason(year: number, rows: unknown[]): SeasonRecord {
   };
 }
 
+function assertUnique(rows: { driverId: string }[], label: string): void {
+  const seen = new Set<string>();
+  for (const { driverId } of rows) {
+    if (seen.has(driverId)) {
+      throw new Error(`Duplicate driverId in ${label}: ${driverId}`);
+    }
+    seen.add(driverId);
+  }
+}
+
 export function normalizeRound(
   year: number,
   raceRows: unknown[],
@@ -31,6 +41,8 @@ export function normalizeRound(
   const meta = raceResponseSchema.pick({ races: true }).parse(raceMeta).races;
   const race = z.array(raceRowSchema).parse(raceRows);
   const qualy = z.array(qualyRowSchema).parse(qualyRows);
+  assertUnique(race, "results");
+  assertUnique(qualy, "qualifying");
 
   return {
     year,

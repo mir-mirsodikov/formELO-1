@@ -163,4 +163,36 @@ describe("getPaged", () => {
     expect(err.message).toMatch(/\/p.*30.*65/);
     expect(calls).toHaveLength(2);
   });
+
+  it("throws FetchFailed when the first page has no total", async () => {
+    const client: Client = { used: () => 1, get: async () => ({ items: [1, 2] }) };
+    const err = await getPaged(client, "/p", (b) => b.items).catch((e) => e);
+    expect(err).toBeInstanceOf(FetchFailed);
+    expect(err.message).toMatch(/\/p/);
+  });
+
+  it("throws FetchFailed when total is not a non-negative integer", async () => {
+    for (const total of [2.5, -1, "2", null]) {
+      const client: Client = { used: () => 1, get: async () => ({ total, items: [1, 2] }) };
+      const err = await getPaged(client, "/p", (b) => b.items).catch((e) => e);
+      expect(err).toBeInstanceOf(FetchFailed);
+      expect(err.message).toMatch(/\/p/);
+    }
+  });
+
+  it("throws FetchFailed when the server ignores offset and rows exceed total", async () => {
+    const client: Client = {
+      used: () => 0,
+      get: async () => ({ total: 35, items: Array.from({ length: 30 }, (_, i) => i) }),
+    };
+    const err = await getPaged(client, "/p", (b) => b.items).catch((e) => e);
+    expect(err).toBeInstanceOf(FetchFailed);
+    expect(err.message).toMatch(/\/p.*60.*35/);
+  });
+
+  it("accepts a zero total with no rows", async () => {
+    const client: Client = { used: () => 1, get: async () => ({ total: 0, items: [] }) };
+    const out = await getPaged(client, "/p", (b) => b.items);
+    expect(out?.rows).toEqual([]);
+  });
 });

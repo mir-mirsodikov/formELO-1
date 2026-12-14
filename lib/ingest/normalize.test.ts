@@ -68,3 +68,21 @@ describe("normalizeRound", () => {
     expect(() => normalizeRound(2026, bad, race, qualy.races.results)).toThrow(ZodError);
   });
 });
+
+describe("normalizeRound duplicate drivers", () => {
+  it("throws naming the driverId when results repeat a driver", () => {
+    const rows = [...race.races.results, race.races.results[0]];
+    const id = race.races.results[0].driverId;
+    expect(() => normalizeRound(2026, rows, race, qualy.races.results)).toThrow(
+      new RegExp(`duplicate.*${id}`, "i"),
+    );
+  });
+
+  it("throws naming the driverId when qualifying repeats a driver", () => {
+    const rows = [...qualy.races.results, qualy.races.results[0]];
+    const id = qualy.races.results[0].driverId;
+    expect(() => normalizeRound(2026, race.races.results, race, rows)).toThrow(
+      new RegExp(`duplicate.*${id}`, "i"),
+    );
+  });
+});

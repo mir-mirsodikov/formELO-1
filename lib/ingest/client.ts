@@ -77,9 +77,16 @@ export async function getPaged(
   const first = (await client.get(path, { limit: PAGE_SIZE, offset: 0 })) as any;
   if (first === null) return null;
 
+  const total = first.total;
+  if (!Number.isInteger(total) || total < 0) {
+    throw new FetchFailed(
+      `GET ${path} returned an invalid total: ${JSON.stringify(total)}`,
+    );
+  }
+
   const collected = [...rows(first)];
   let offset = PAGE_SIZE;
-  while (collected.length < first.total) {
+  while (collected.length < total) {
     const body = await client.get(path, { limit: PAGE_SIZE, offset });
     if (body === null) {
       throw new FetchFailed(`GET ${path} returned 404 at offset ${offset}`);
@@ -87,11 +94,16 @@ export async function getPaged(
     const page = rows(body);
     if (page.length === 0) {
       throw new FetchFailed(
-        `GET ${path} returned an empty page at offset ${offset}: collected ${collected.length} of ${first.total}`,
+        `GET ${path} returned an empty page at offset ${offset}: collected ${collected.length} of ${total}`,
       );
     }
     collected.push(...page);
     offset += PAGE_SIZE;
+  }
+  if (collected.length !== total) {
+    throw new FetchFailed(
+      `GET ${path} collected ${collected.length} rows but total is ${total}`,
+    );
   }
   return { first, rows: collected };
 }
