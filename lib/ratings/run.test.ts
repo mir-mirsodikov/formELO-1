@@ -1,0 +1,139 @@
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { writeRound, writeSeason } from "../ingest/store";
+import type { RaceEntry, RoundRecord } from "../ingest/types";
+import { runCompute } from "./run";
+
+let dir: string;
+
+beforeEach(() => {
+  dir = fs.mkdtempSync(path.join(os.tmpdir(), "ratings-run-"));
+});
+
+afterEach(() => {
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+const entry = (driverId: string, teamId: string, position: number): RaceEntry => ({
+  driverId,
+  driverName: `Driver ${driverId}`,
+  teamId,
+  teamName: `Team ${teamId}`,
+  status: "classified",
+  position,
+  lapsDown: null,
+  gridPosition: position,
+  points: 0,
+});
+
+const round = (n: number): RoundRecord => ({
+  year: 2026,
+  round: n,
+  raceId: `race_${n}`,
+  raceName: `Race ${n}`,
+  date: `2026-03-${String(n).padStart(2, "0")}`,
+  results: [
+    entry("a", "x", 1 + (n % 2)),
+    entry("b", "x", 3),
+    entry("c", "y", 2 - (n % 2)),
+    entry("d", "y", 4),
+  ],
+  qualifying: [],
+});
+
+const season = (count: number) => ({
+  year: 2026,
+  rounds: Array.from({ length: count }, (_, i) => ({
+    round: i + 1,
+    raceId: `race_${i + 1}`,
+    raceName: `Race ${i + 1}`,
+    date: `2026-03-${String(i + 1).padStart(2, "0")}`,
+    hasSprint: false,
+  })),
+});
+
+const seed = (seasonRounds: number, stored: number) => {
+  writeSeason(dir, season(seasonRounds));
+  for (let n = 1; n <= stored; n++) writeRound(dir, round(n));
+};
+
+const derived = (name: string) => path.join(dir, "derived", name);
+const read = (name: string) => fs.readFileSync(derived(name), "utf8");
+const opts = () => ({ dataDir: dir, startYear: 2026 });
+
+describe("runCompute", () => {
+  it("writes both files for complete data", () => {
+    seed(3, 3);
+    expect(runCompute(opts())).toEqual({ written: true, missing: [] });
+    expect(read("ratings.json").endsWith("\n")).toBe(true);
+    const ratings = JSON.parse(read("ratings.json"));
+    expect(ratings.coverage).toEqual({
+      first: { year: 2026, round: 1 },
+      last: { year: 2026, round: 3 },
+      rounds: 3,
+    });
+    expect(ratings.drivers.a.races).toBe(3);
+    expect(ratings.drivers.a.series).toHaveLength(3);
+    expect(ratings.teams.x.name).toBe("Team x");
+    const bt = JSON.parse(read("backtest.json"));
+    expect(bt.inSample).toBe(true);
+    expect(bt.scores.split.n).toBeGreaterThan(0);
+    expect(bt.scores.single.n).toBeGreaterThan(0);
+    expect(bt.scores.coinFlip.logLoss).toBeCloseTo(Math.LN2);
+  });
+
+  it("is deterministic: a second run writes nothing and files are identical", () => {
+    seed(3, 3);
+    runCompute(opts());
+    const first = read("ratings.json");
+    const firstBt = read("backtest.json");
+    expect(runCompute(opts()).written).toBe(false);
+    expect(read("ratings.json")).toBe(first);
+    expect(read("backtest.json")).toBe(firstBt);
+  });
+
+  it("rounds ratings to at most 2 decimals", () => {
+    seed(3, 3);
+    runCompute(opts());
+    const parsed = JSON.parse(read("ratings.json"));
+    const values: number[] = [];
+    for (const group of [parsed.drivers, parsed.teams]) {
+      for (const v of Object.values<{ final: number; series: { rating: number }[] }>(group)) {
+        values.push(v.final, ...v.series.map((s) => s.rating));
+      }
+    }
+    expect(values.length).toBeGreaterThan(0);
+    for (const v of values) expect(Math.round(v * 100) / 100).toBe(v);
+  });
+
+  it("writes nothing and reports missing rounds when a season is unfinished", () => {
+    seed(4, 3);
+    expect(runCompute(opts())).toEqual({
+      written: false,
+      missing: [{ year: 2026, round: 4 }],
+    });
+    expect(fs.existsSync(path.join(dir, "derived"))).toBe(false);
+  });
+
+  it("does not throw or write for an empty data dir", () => {
+    expect(runCompute(opts())).toEqual({ written: false, missing: [] });
+    expect(fs.existsSync(path.join(dir, "derived"))).toBe(false);
+  });
+
+  it("throws naming the file for invalid JSON", () => {
+    seed(3, 3);
+    fs.writeFileSync(path.join(dir, "races", "2026", "2.json"), "{nope");
+    expect(() => runCompute(opts())).toThrow(/2\.json/);
+  });
+
+  it("throws naming the file when results is missing", () => {
+    seed(3, 3);
+    fs.writeFileSync(
+      path.join(dir, "races", "2026", "3.json"),
+      JSON.stringify({ year: 2026, round: 3 }),
+    );
+    expect(() => runCompute(opts())).toThrow(/3\.json/);
+  });
+});
