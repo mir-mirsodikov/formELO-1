@@ -1,0 +1,172 @@
+{
+  "api": "https://f1api.dev",
+  "url": "https://f1api.dev/api/2026/1/qualy",
+  "limit": 30,
+  "offset": 0,
+  "total": 5,
+  "season": 2026,
+  "races": {
+    "round": 1,
+    "qualyTime": "05:00:00Z",
+    "qualyDate": "2026-03-07",
+    "url": "https://en.wikipedia.org/wiki/2026_Australian_Grand_Prix",
+    "raceId": "australian_2026",
+    "raceName": "Formula 1 Qatar Airways Australian Grand Prix",
+    "circuit": {
+      "circuitId": "albert_park",
+      "circuitName": "Albert Park Circuit",
+      "country": "Australia",
+      "city": "Melbourne",
+      "circuitLength": "5278km",
+      "lapRecord": "1:19:813",
+      "firstParticipationYear": 1996,
+      "corners": 14,
+      "fastestLapDriverId": "leclerc",
+      "fastestLapTeamId": "ferrari",
+      "fastestLapYear": 2024,
+      "url": "https://en.wikipedia.org/wiki/Albert_Park_Circuit"
+    },
+    "results": [
+      {
+        "classificationId": 10996,
+        "driverId": "russell",
+        "teamId": "mercedes",
+        "q1": "1:19.507",
+        "q2": "1:18.934",
+        "q3": "1:18.518",
+        "gridPosition": 1,
+        "driver": {
+          "driverId": "russell",
+          "number": 63,
+          "shortName": "RUS",
+          "url": "https://en.wikipedia.org/wiki/George_Russell_(racing_driver)",
+          "name": "George",
+          "surname": "Russell",
+          "nationality": "Great Britain",
+          "birthday": "15/02/1998"
+        },
+        "team": {
+          "teamId": "mercedes",
+          "teamName": "Mercedes Formula 1 Team",
+          "nationality": "Germany",
+          "firstAppearance": 1954,
+          "constructorsChampionships": 8,
+          "driversChampionships": 9,
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One"
+        }
+      },
+      {
+        "classificationId": 10997,
+        "driverId": "antonelli",
+        "teamId": "mercedes",
+        "q1": "1:20.120",
+        "q2": "1:19.435",
+        "q3": "1:18.811",
+        "gridPosition": 2,
+        "driver": {
+          "driverId": "antonelli",
+          "number": 12,
+          "shortName": "ANT",
+          "url": "https://en.wikipedia.org/wiki/Andrea_Kimi_Antonelli",
+          "name": "Andrea",
+          "surname": "Kimi Antonelli",
+          "nationality": "Italy",
+          "birthday": "2006-08-25"
+        },
+        "team": {
+          "teamId": "mercedes",
+          "teamName": "Mercedes Formula 1 Team",
+          "nationality": "Germany",
+          "firstAppearance": 1954,
+          "constructorsChampionships": 8,
+          "driversChampionships": 9,
+          "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One"
+        }
+      },
+      {
+        "classificationId": 11000,
+        "driverId": "piastri",
+        "teamId": "mclaren",
+        "q1": "1:19.664",
+        "q2": "1:19.525",
+        "q3": "1:19.380",
+        "gridPosition": 5,
+        "driver": {
+          "driverId": "piastri",
+          "number": 81,
+          "shortName": "PIA",
+          "url": "https://en.wikipedia.org/wiki/Oscar_Piastri",
+          "name": "Oscar",
+          "surname": "Piastri",
+          "nationality": "Australia",
+          "birthday": "06/04/2001"
+        },
+        "team": {
+          "teamId": "mclaren",
+          "teamName": "McLaren Formula 1 Team",
+          "nationality": "Great Britain",
+          "firstAppearance": 1966,
+          "constructorsChampionships": 10,
+          "driversChampionships": 13,
+          "url": "https://en.wikipedia.org/wiki/McLaren"
+        }
+      },
+      {
+        "classificationId": 11012,
+        "driverId": "alonso",
+        "teamId": "aston_martin",
+        "q1": "1:21.969",
+        "q2": null,
+        "q3": null,
+        "gridPosition": 17,
+        "driver": {
+          "driverId": "alonso",
+          "number": 14,
+          "shortName": "ALO",
+          "url": "https://en.wikipedia.org/wiki/Fernando_Alonso",
+          "name": "Fernando",
+          "surname": "Alonso",
+          "nationality": "Spain",
+          "birthday": "1981-07-29"
+        },
+        "team": {
+          "teamId": "aston_martin",
+          "teamName": "Aston Martin F1 Team",
+          "nationality": "Great Britain",
+          "firstAppearance": 1959,
+          "constructorsChampionships": null,
+          "driversChampionships": null,
+          "url": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One"
+        }
+      },
+      {
+        "classificationId": 11017,
+        "driverId": "stroll",
+        "teamId": "aston_martin",
+        "q1": null,
+        "q2": null,
+        "q3": null,
+        "gridPosition": 22,
+        "driver": {
+          "driverId": "stroll",
+          "number": 18,
+          "shortName": "STR",
+          "url": "https://en.wikipedia.org/wiki/Lance_Stroll",
+          "name": "Lance",
+          "surname": "Stroll",
+          "nationality": "Canada",
+          "birthday": "1998-10-29"
+        },
+        "team": {
+          "teamId": "aston_martin",
+          "teamName": "Aston Martin F1 Team",
+          "nationality": "Great Britain",
+          "firstAppearance": 1959,
+          "constructorsChampionships": null,
+          "driversChampionships": null,
+          "url": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One"
+        }
+      }
+    ]
+  }
+}
