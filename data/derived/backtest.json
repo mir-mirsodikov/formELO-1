@@ -21,9 +21,9 @@
       800
     ]
   },
-  "tolerance": 0.002,
+  "tolerance": 0,
   "chosen": {
-    "kDriver": 5,
+    "kDriver": 20,
     "kTeam": 40,
     "scale": 200
   },
@@ -39,13 +39,13 @@
   },
   "scores": {
     "split": {
-      "logLoss": 0.534672,
-      "brier": 0.170239,
+      "logLoss": 0.533569,
+      "brier": 0.16989,
       "n": 5194
     },
     "splitExclRound1": {
-      "logLoss": 0.528655,
-      "brier": 0.167361,
+      "logLoss": 0.52751,
+      "brier": 0.166998,
       "n": 5004
     },
     "single": {
