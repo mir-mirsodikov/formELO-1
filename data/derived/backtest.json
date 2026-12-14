@@ -1,6 +1,7 @@
 {
   "inSample": true,
   "includesRound1": true,
+  "selectionExcludesRound1": true,
   "searched": {
     "kDriver": [
       5,
@@ -31,6 +32,11 @@
     "kTeam": 40,
     "scale": 200
   },
+  "singleParams": {
+    "kDriver": 40,
+    "kTeam": 5,
+    "scale": 200
+  },
   "scores": {
     "split": {
       "logLoss": 0.534672,
@@ -43,8 +49,8 @@
       "n": 5004
     },
     "single": {
-      "logLoss": 0.644217,
-      "brier": 0.218502,
+      "logLoss": 0.535344,
+      "brier": 0.170804,
       "n": 5194
     },
     "coinFlip": {
