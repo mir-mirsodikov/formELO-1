@@ -95,6 +95,17 @@ describe("runIngest", () => {
     expect(fs.existsSync(roundFile())).toBe(false);
   });
 
+  it("skips a round whose race route is missing, without a qualy request", async () => {
+    const routes = defaultRoutes();
+    delete routes["/api/2026/1/race"];
+    const { client, calls } = fakeClient(routes);
+    const summary = await runIngest(opts(client));
+    expect(summary.roundsSkipped).toBe(1);
+    expect(summary.roundsWritten).toBe(0);
+    expect(fs.existsSync(roundFile())).toBe(false);
+    expect(calls.some((c) => c.endsWith("/qualy"))).toBe(false);
+  });
+
   it("skips the round when the race result is empty, without a qualy request", async () => {
     const routes = defaultRoutes();
     const race = fixture("race-2026-1.json");
