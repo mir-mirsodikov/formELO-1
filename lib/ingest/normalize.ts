@@ -55,7 +55,7 @@ export function normalizeRound(
       driverName: `${r.driver.name} ${r.driver.surname}`,
       teamId: r.teamId,
       teamName: r.team.teamName,
-      ...classifyResult(r),
+      ...classifyResult(r, r.driverId),
       position: r.position,
       gridPosition: r.gridPosition,
       points: r.points,

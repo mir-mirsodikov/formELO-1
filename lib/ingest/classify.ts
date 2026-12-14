@@ -1,9 +1,12 @@
 import type { ResultStatus } from "./types";
 
-export function classifyResult(row: {
-  position: number | null;
-  time: string | null;
-}): { status: ResultStatus; lapsDown: number | null } {
+export function classifyResult(
+  row: {
+    position: number | null;
+    time: string | null;
+  },
+  driverId?: string,
+): { status: ResultStatus; lapsDown: number | null } {
   if (row.position !== null) return { status: "classified", lapsDown: null };
 
   const time = row.time;
@@ -16,5 +19,8 @@ export function classifyResult(row: {
     return { status: Number(dnf[1]) === 0 ? "dns" : "dnf", lapsDown: null };
   }
 
-  throw new Error(`Unrecognised result time for unclassified row: ${JSON.stringify(time)}`);
+  const who = driverId ? ` (driverId ${driverId})` : "";
+  throw new Error(
+    `Unrecognised result time for unclassified row${who}: ${JSON.stringify(time)}`,
+  );
 }

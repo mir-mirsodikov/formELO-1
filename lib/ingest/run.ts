@@ -26,6 +26,15 @@ function assertIdentity(
   }
 }
 
+function withContext<T>(context: string, fn: () => T): T {
+  try {
+    return fn();
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : String(err);
+    throw new Error(`${context}: ${msg}`, { cause: err });
+  }
+}
+
 export async function runIngest(opts: {
   dataDir: string;
   startYear: number;
@@ -46,7 +55,9 @@ export async function runIngest(opts: {
     for (let year = startYear; year <= endYear; year++) {
       const seasonRes = await getPaged(client, `/api/${year}`, (b) => b.races);
       if (seasonRes === null) continue;
-      const season = normalizeSeason(year, seasonRes.rows);
+      const season = withContext(`${year} season`, () =>
+        normalizeSeason(year, seasonRes.rows),
+      );
       if (writeSeason(dataDir, season)) summary.seasonsWritten++;
 
       for (const round of dueRounds(season, storedRounds(dataDir, year), today)) {
@@ -60,10 +71,14 @@ export async function runIngest(opts: {
           summary.roundsSkipped++;
           continue;
         }
-        const entry = season.rounds.find((r) => r.round === round)!;
-        assertIdentity("race", raceResponseSchema.pick({ races: true }).parse(race.first).races, round, entry.raceId);
-        assertIdentity("qualy", qualyResponseSchema.pick({ races: true }).parse(qualy.first).races, round, entry.raceId);
-        const record = normalizeRound(year, race.rows, race.first, qualy.rows);
+        const record = withContext(`${year} round ${round} (race+qualy)`, () => {
+          const entry = season.rounds.find((r) => r.round === round)!;
+          const raceMeta = raceResponseSchema.pick({ races: true }).parse(race.first);
+          const qualyMeta = qualyResponseSchema.pick({ races: true }).parse(qualy.first);
+          assertIdentity("race", raceMeta.races, round, entry.raceId);
+          assertIdentity("qualy", qualyMeta.races, round, entry.raceId);
+          return normalizeRound(year, race.rows, race.first, qualy.rows);
+        });
         if (writeRound(dataDir, record)) summary.roundsWritten++;
       }
     }

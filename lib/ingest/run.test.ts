@@ -172,8 +172,30 @@ describe("runIngest", () => {
     race.races.results[0].time = "Disqualified";
     race.races.results[0].position = null;
     routes["/api/2026/1/race"] = race;
-    await expect(runIngest(opts(fakeClient(routes).client))).rejects.toThrow();
+    const err = await runIngest(opts(fakeClient(routes).client)).catch((e) => e);
+    expect(err).toBeInstanceOf(Error);
+    expect(err.message).toMatch(/^2026 round 1 \(race\+qualy\): /);
+    expect(err.message).toContain(race.races.results[0].driverId);
+    expect(err.message).toContain("Disqualified");
     expect(fs.existsSync(roundFile())).toBe(false);
+  });
+
+  it("prefixes identity mismatches with year and round", async () => {
+    const routes = defaultRoutes();
+    const race = fixture("race-2026-1.json");
+    race.races.round = 2;
+    routes["/api/2026/1/race"] = race;
+    await expect(runIngest(opts(fakeClient(routes).client))).rejects.toThrow(
+      /^2026 round 1 \(race\+qualy\): race response round/,
+    );
+  });
+
+  it("prefixes season failures with the year", async () => {
+    const routes = defaultRoutes();
+    routes["/api/2026"] = { total: 1, races: [{ nope: true }] };
+    await expect(runIngest(opts(fakeClient(routes).client))).rejects.toThrow(
+      /^2026 season: /,
+    );
   });
 
   it("skips the year when the season route is missing", async () => {

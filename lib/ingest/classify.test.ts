@@ -11,6 +11,12 @@ const fixture = (name: string) =>
   JSON.parse(readFileSync(`tests/fixtures/${name}`, "utf8"));
 
 describe("classifyResult", () => {
+  it("includes the driverId in the error when given", () => {
+    expect(() =>
+      classifyResult({ position: null, time: "Disqualified" }, "hamilton"),
+    ).toThrow(/hamilton.*Disqualified/);
+  });
+
   it("classifies a finisher with a position", () => {
     expect(classifyResult({ position: 1, time: "1:23:06.801" })).toEqual({
       status: "classified",
