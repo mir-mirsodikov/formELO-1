@@ -1,11 +1,32 @@
+import fs from "node:fs";
 import path from "node:path";
 import type { RoundRecord } from "../ingest/types";
 import { readRound, readSeason, storedRounds, writeJson } from "../ingest/store";
-import { COIN_FLIP_LOG_LOSS, GRID, TOLERANCE, scorePairs, searchParams } from "./backtest";
+import {
+  COIN_FLIP_LOG_LOSS,
+  GRID,
+  TOLERANCE,
+  backtest,
+  scorePairs,
+  searchParams,
+  type Score,
+} from "./backtest";
 import { replay } from "./model";
 import type { Params, RoundResult } from "./types";
 
 type Missing = { year: number; round: number };
+
+/** Highest year with a season file on disk, or -Infinity when there are none. */
+function latestSeasonYear(dataDir: string): number {
+  const dir = path.join(dataDir, "seasons");
+  if (!fs.existsSync(dir)) return -Infinity;
+  const years = fs
+    .readdirSync(dir)
+    .map((f) => /^(\d+)\.json$/.exec(f))
+    .filter((m): m is RegExpExecArray => m !== null)
+    .map((m) => Number(m[1]));
+  return years.length ? Math.max(...years) : -Infinity;
+}
 
 export function loadRounds(
   dataDir: string,
@@ -13,9 +34,13 @@ export function loadRounds(
 ): { rounds: RoundRecord[]; missing: Missing[] } {
   const rounds: RoundRecord[] = [];
   const missing: Missing[] = [];
-  for (let year = startYear; ; year++) {
+  const lastYear = latestSeasonYear(dataDir);
+  for (let year = startYear; year <= lastYear; year++) {
     const season = readSeason(dataDir, year);
-    if (!season) break;
+    if (!season) {
+      missing.push({ year, round: 0 }); // round 0 = the whole season file
+      continue;
+    }
     const stored = storedRounds(dataDir, year);
     for (const { round } of season.rounds) {
       if (!stored.has(round)) {
@@ -80,6 +105,13 @@ function buildRatings(
   };
 }
 
+const round6 = (x: number) => Math.round(x * 1e6) / 1e6;
+const roundScore = (s: Score): Score => ({
+  logLoss: round6(s.logLoss),
+  brier: round6(s.brier),
+  n: s.n,
+});
+
 const pairsOf = (results: RoundResult[]) => results.flatMap((r) => r.pairs);
 
 export function runCompute(opts: { dataDir: string; startYear: number }): {
@@ -94,7 +126,9 @@ export function runCompute(opts: { dataDir: string; startYear: number }): {
   const single = replay(rounds, { ...chosen, variant: "single" });
 
   const ratings = buildRatings(rounds, split, chosen, opts.startYear);
-  const backtest = {
+  const splitScore = roundScore(scorePairs(pairsOf(split)));
+  const splitExclRound1 = roundScore(backtest(rounds, chosen, { skipFirstRound: true }));
+  const backtestOut = {
     inSample: true,
     includesRound1: true,
     searched: GRID,
@@ -102,14 +136,15 @@ export function runCompute(opts: { dataDir: string; startYear: number }): {
     chosen: { kDriver: chosen.kDriver, kTeam: chosen.kTeam, scale: chosen.scale },
     best: { kDriver: best.kDriver, kTeam: best.kTeam, scale: best.scale },
     scores: {
-      split: scorePairs(pairsOf(split)),
-      single: scorePairs(pairsOf(single)),
-      coinFlip: { logLoss: COIN_FLIP_LOG_LOSS, brier: 0.25 },
+      split: splitScore,
+      splitExclRound1,
+      single: roundScore(scorePairs(pairsOf(single))),
+      coinFlip: { logLoss: round6(COIN_FLIP_LOG_LOSS), brier: 0.25, n: splitScore.n },
     },
   };
 
   const derived = path.join(opts.dataDir, "derived");
   const a = writeJson(path.join(derived, "ratings.json"), ratings);
-  const b = writeJson(path.join(derived, "backtest.json"), backtest);
+  const b = writeJson(path.join(derived, "backtest.json"), backtestOut);
   return { written: a || b, missing };
 }

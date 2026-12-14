@@ -53,9 +53,9 @@ describe("applyRace single variant (math doc section 2)", () => {
     const before = ratingsOf({ A: 1600, B: 1500, C: 1400 }, { ta: 1500, tb: 1500, tc: 1500 });
     const after = applyRace(entrants, before, params);
     // The doc rounds E to two places, so exact values differ slightly (A is -13.998).
-    expect(after.drivers.get("A")! - 1600).toBeCloseTo(-14, 1);
-    expect(after.drivers.get("B")! - 1500).toBeCloseTo(10, 1);
-    expect(after.drivers.get("C")! - 1400).toBeCloseTo(4, 1);
+    expect(after.drivers.get("A")! - 1600).toBeCloseTo(-13.998, 2);
+    expect(after.drivers.get("B")! - 1500).toBeCloseTo(10, 2);
+    expect(after.drivers.get("C")! - 1400).toBeCloseTo(3.998, 2);
     expect(after.teams).toEqual(before.teams);
   });
 });
@@ -97,6 +97,36 @@ describe("applyRace split variant", () => {
     const after = applyRace(race, newRatings(), params);
     expect(after.drivers.get("a1")! - 1500).toBeCloseTo(3 * (r / 2), 12);
     expect(after.teams.get("A")! - 1500).toBeCloseTo(5 * (r / 2), 12);
+  });
+
+  it("moves drivers and teams in the direction of their surprise from unequal ratings", () => {
+    // Team A is strong (1600) with a1 > a2; team B is weak (1400), b1 = b2.
+    // Finish: b1, a2, b2, a1. a1 is the favourite and finishes last: r < 0.
+    // b1 is an underdog and wins: r > 0. a2 beats a1 and b2 (both expected or
+    // narrowly) but loses to b1: r is about 0. b2 beats a1 only: r about 0.
+    // Team A mean r is negative, team B mean r is positive, so team A falls and
+    // team B rises. d_i = r_i - team mean: a1 < 0, a2 > 0, b1 > 0, b2 < 0.
+    const params: Params = { kDriver: 20, kTeam: 20, scale: 400 };
+    const race = [
+      row("b1", "B", { position: 1 }),
+      row("a2", "A", { position: 2 }),
+      row("b2", "B", { position: 3 }),
+      row("a1", "A", { position: 4 }),
+    ];
+    const before = ratingsOf(
+      { a1: 1520, a2: 1480, b1: 1500, b2: 1500 },
+      { A: 1600, B: 1400 },
+    );
+    const after = applyRace(race, before, params);
+    const dd = (id: string) => after.drivers.get(id)! - before.drivers.get(id)!;
+    expect(Math.sign(dd("a1"))).toBe(-1);
+    expect(Math.sign(dd("a2"))).toBe(1);
+    expect(Math.sign(dd("b1"))).toBe(1);
+    expect(Math.sign(dd("b2"))).toBe(-1);
+    expect(after.teams.get("A")! - 1600).toBeLessThan(0);
+    expect(after.teams.get("B")! - 1400).toBeGreaterThan(0);
+    expect(dd("a1") + dd("a2")).toBeCloseTo(0, 12);
+    expect(dd("b1") + dd("b2")).toBeCloseTo(0, 12);
   });
 
   it("does not mutate its input", () => {

@@ -203,12 +203,16 @@ stay separate files; how to reuse `store.ts`.
   This is a known mismatch with official results.
 - Results on the real 2026 data (23 races, 5,194 pairwise predictions,
   in-sample): split log-loss 0.5347, single-rating 0.6442, coin flip 0.6931, so
-  the split model beats both. The chosen parameters are kDriver 5, kTeam 40,
-  scale 200 (the unconstrained best was 20/40/200; the tolerance rule picked the
-  smaller kDriver).
-- The chosen kDriver of 5 sits at the lower edge of the searched grid
-  (5, 10, 20, 40), so the search may not have found the true minimum. The grid
-  has not been widened.
+  the split model beats both. The unconstrained best (kDriver 20, kTeam 40,
+  scale 200) is interior in kDriver but sits on the edge of the grid in kTeam
+  (maximum 40) and scale (minimum 200). The top four combinations by log-loss
+  are all kTeam 40 and scale 200 (0.5336 to 0.5347), so the true optimum is
+  probably outside the grid. The grid was not widened.
+- The chosen parameters are kDriver 5, kTeam 40, scale 200 (the tolerance rule
+  picked the smaller kDriver over the best 20). The chosen kDriver of 5 is the
+  lower edge of the grid (5, 10, 20, 40), and kTeam and scale are on grid edges
+  as above, so the search may not have found the true minimum. The grid has not
+  been widened.
 - Driver ratings barely leave 1500 (final range about 1493 to 1507) because the
   team term carries most of the signal in a single 23-race season. Team ratings
   span about 1370 to 1619. Mercedes is the top team (1618.6, then Red Bull

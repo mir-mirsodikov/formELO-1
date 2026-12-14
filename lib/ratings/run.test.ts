@@ -28,8 +28,8 @@ const entry = (driverId: string, teamId: string, position: number): RaceEntry =>
   points: 0,
 });
 
-const round = (n: number): RoundRecord => ({
-  year: 2026,
+const round = (n: number, year = 2026): RoundRecord => ({
+  year,
   round: n,
   raceId: `race_${n}`,
   raceName: `Race ${n}`,
@@ -43,8 +43,8 @@ const round = (n: number): RoundRecord => ({
   qualifying: [],
 });
 
-const season = (count: number) => ({
-  year: 2026,
+const season = (count: number, year = 2026) => ({
+  year,
   rounds: Array.from({ length: count }, (_, i) => ({
     round: i + 1,
     raceId: `race_${i + 1}`,
@@ -57,6 +57,11 @@ const season = (count: number) => ({
 const seed = (seasonRounds: number, stored: number) => {
   writeSeason(dir, season(seasonRounds));
   for (let n = 1; n <= stored; n++) writeRound(dir, round(n));
+};
+
+const seedYear = (year: number, seasonRounds: number, stored: number) => {
+  writeSeason(dir, season(seasonRounds, year));
+  for (let n = 1; n <= stored; n++) writeRound(dir, round(n, year));
 };
 
 const derived = (name: string) => path.join(dir, "derived", name);
@@ -135,5 +140,63 @@ describe("runCompute", () => {
       JSON.stringify({ year: 2026, round: 3 }),
     );
     expect(() => runCompute(opts())).toThrow(/3\.json/);
+  });
+
+  it("reports a gap year as round 0 and writes nothing", () => {
+    seedYear(2024, 2, 2);
+    seedYear(2026, 2, 2);
+    expect(runCompute({ dataDir: dir, startYear: 2024 })).toEqual({
+      written: false,
+      missing: [{ year: 2025, round: 0 }],
+    });
+    expect(fs.existsSync(path.join(dir, "derived"))).toBe(false);
+  });
+
+  it("reports exactly the missing round of a later season", () => {
+    seedYear(2025, 2, 2);
+    seedYear(2026, 3, 2);
+    expect(runCompute({ dataDir: dir, startYear: 2025 })).toEqual({
+      written: false,
+      missing: [{ year: 2026, round: 3 }],
+    });
+    expect(fs.existsSync(path.join(dir, "derived"))).toBe(false);
+  });
+
+  it("replays across the season boundary for two complete seasons", () => {
+    seedYear(2025, 2, 2);
+    seedYear(2026, 2, 2);
+    expect(runCompute({ dataDir: dir, startYear: 2025 })).toEqual({ written: true, missing: [] });
+    const ratings = JSON.parse(read("ratings.json"));
+    expect(ratings.coverage).toEqual({
+      first: { year: 2025, round: 1 },
+      last: { year: 2026, round: 2 },
+      rounds: 4,
+    });
+    expect(ratings.rounds.map((r: { year: number; round: number }) => [r.year, r.round])).toEqual([
+      [2025, 1],
+      [2025, 2],
+      [2026, 1],
+      [2026, 2],
+    ]);
+    expect(ratings.drivers.a.series).toHaveLength(4);
+  });
+
+  it("writes nothing when no season file is at or after startYear", () => {
+    seedYear(2024, 2, 2);
+    expect(runCompute({ dataDir: dir, startYear: 2026 })).toEqual({ written: false, missing: [] });
+  });
+
+  it("reports splitExclRound1 with fewer pairs and rounds scores to 6 decimals", () => {
+    seed(3, 3);
+    runCompute(opts());
+    const bt = JSON.parse(read("backtest.json"));
+    expect(bt.includesRound1).toBe(true);
+    expect(bt.scores.splitExclRound1.n).toBeLessThan(bt.scores.split.n);
+    expect(bt.scores.coinFlip.n).toBe(bt.scores.split.n);
+    for (const score of Object.values<{ logLoss: number; brier: number }>(bt.scores)) {
+      for (const v of [score.logLoss, score.brier]) {
+        expect(Math.round(v * 1e6) / 1e6).toBe(v);
+      }
+    }
   });
 });
