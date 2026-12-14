@@ -8,6 +8,7 @@ export interface Client {
 
 const BACKOFF_MS = [1000, 2000, 4000];
 const PAGE_SIZE = 30;
+const REQUEST_TIMEOUT_MS = 15000;
 
 export function createClient(opts: {
   baseUrl: string;
@@ -45,7 +46,7 @@ export function createClient(opts: {
       let status: number;
       let response: Response | null = null;
       try {
-        response = await fetchImpl(url);
+        response = await fetchImpl(url, { signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
         status = response.status;
       } catch (err) {
         status = 0;

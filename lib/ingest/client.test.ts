@@ -16,10 +16,12 @@ function setup(
   opts: { budget?: number; minGapMs?: number } = {},
 ) {
   const urls: string[] = [];
+  const signals: Array<AbortSignal | null | undefined> = [];
   const sleeps: number[] = [];
   let i = 0;
-  const fetchImpl = (async (url: string | URL | Request) => {
+  const fetchImpl = (async (url: string | URL | Request, init?: RequestInit) => {
     urls.push(String(url));
+    signals.push(init?.signal);
     const next = responses[i++];
     if (next === undefined) throw new Error("no more fake responses");
     if (next instanceof Error) throw next;
@@ -34,7 +36,7 @@ function setup(
     },
     minGapMs: opts.minGapMs ?? 0,
   });
-  return { client, urls, sleeps };
+  return { client, urls, sleeps, signals };
 }
 
 describe("createClient.get", () => {
@@ -63,6 +65,17 @@ describe("createClient.get", () => {
     const { client, sleeps } = setup([res(429), new Error("boom"), res(200, { ok: 1 })]);
     expect(await client.get("/x")).toEqual({ ok: 1 });
     expect(sleeps).toEqual([1000, 2000]);
+  });
+
+  it("passes an abort signal and retries a timeout like a network error", async () => {
+    const timeout = Object.assign(new Error("The operation timed out"), {
+      name: "TimeoutError",
+    });
+    const { client, sleeps, signals } = setup([timeout, res(200, { ok: 1 })]);
+    expect(await client.get("/x")).toEqual({ ok: 1 });
+    expect(sleeps).toEqual([1000]);
+    expect(signals).toHaveLength(2);
+    for (const s of signals) expect(s).toBeInstanceOf(AbortSignal);
   });
 
   it("throws FetchFailed after four consecutive 503s", async () => {
