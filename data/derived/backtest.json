@@ -1,0 +1,50 @@
+{
+  "inSample": true,
+  "includesRound1": true,
+  "searched": {
+    "kDriver": [
+      5,
+      10,
+      20,
+      40
+    ],
+    "kTeam": [
+      5,
+      10,
+      20,
+      40
+    ],
+    "scale": [
+      200,
+      400,
+      800
+    ]
+  },
+  "tolerance": 0.002,
+  "chosen": {
+    "kDriver": 5,
+    "kTeam": 40,
+    "scale": 200
+  },
+  "best": {
+    "kDriver": 20,
+    "kTeam": 40,
+    "scale": 200
+  },
+  "scores": {
+    "split": {
+      "logLoss": 0.5346720269263786,
+      "brier": 0.17023914899054945,
+      "n": 5194
+    },
+    "single": {
+      "logLoss": 0.6442168065448672,
+      "brier": 0.21850226067132159,
+      "n": 5194
+    },
+    "coinFlip": {
+      "logLoss": 0.6931471805599453,
+      "brier": 0.25
+    }
+  }
+}
