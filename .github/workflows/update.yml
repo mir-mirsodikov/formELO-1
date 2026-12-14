@@ -27,6 +27,7 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run ingest
+      - run: npm run compute
 
       - name: Commit and push data changes
         run: |

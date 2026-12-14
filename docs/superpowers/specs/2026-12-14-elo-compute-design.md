@@ -201,3 +201,17 @@ stay separate files; how to reuse `store.ts`.
 - Lapped finishers: the spec follows the API even when the official
   classification dropped a driver for completing under 90% of the distance.
   This is a known mismatch with official results.
+- Results on the real 2026 data (23 races, 5,194 pairwise predictions,
+  in-sample): split log-loss 0.5347, single-rating 0.6442, coin flip 0.6931, so
+  the split model beats both. The chosen parameters are kDriver 5, kTeam 40,
+  scale 200 (the unconstrained best was 20/40/200; the tolerance rule picked the
+  smaller kDriver).
+- The chosen kDriver of 5 sits at the lower edge of the searched grid
+  (5, 10, 20, 40), so the search may not have found the true minimum. The grid
+  has not been widened.
+- Driver ratings barely leave 1500 (final range about 1493 to 1507) because the
+  team term carries most of the signal in a single 23-race season. Team ratings
+  span about 1370 to 1619. Mercedes is the top team (1618.6, then Red Bull
+  1598.0 and McLaren 1595.9), but driver ratings are not a reliable ordering:
+  Antonelli is first among drivers (1507.5) while his teammate Russell is near
+  the bottom (1492.5).
