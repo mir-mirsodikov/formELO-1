@@ -1,0 +1,65 @@
+import type { RoundRecord } from "../ingest/types";
+import { replay } from "./model";
+import type { PairPrediction, Params } from "./types";
+
+export type Score = { logLoss: number; brier: number; n: number };
+
+export const COIN_FLIP_LOG_LOSS = Math.LN2;
+
+export const GRID = {
+  kDriver: [5, 10, 20, 40],
+  kTeam: [5, 10, 20, 40],
+  scale: [200, 400, 800],
+};
+
+export const TOLERANCE = 0.002;
+
+const EPS = 1e-12;
+
+export function scorePairs(pairs: PairPrediction[]): Score {
+  let logLoss = 0;
+  let brier = 0;
+  for (const { e, s } of pairs) {
+    const p = Math.min(1 - EPS, Math.max(EPS, e));
+    logLoss -= s * Math.log(p) + (1 - s) * Math.log(1 - p);
+    brier += (s - e) ** 2;
+  }
+  const n = pairs.length;
+  return { logLoss: logLoss / n, brier: brier / n, n };
+}
+
+export function backtest(
+  rounds: RoundRecord[],
+  params: Params,
+  opts: { skipFirstRound?: boolean } = {},
+): Score {
+  const results = replay(rounds, params);
+  const scored = opts.skipFirstRound ? results.slice(1) : results;
+  return scorePairs(scored.flatMap((r) => r.pairs));
+}
+
+export function searchParams(rounds: RoundRecord[]): {
+  chosen: Params;
+  best: Params;
+  results: Array<{ params: Params; logLoss: number; brier: number }>;
+} {
+  const results: Array<{ params: Params; logLoss: number; brier: number }> = [];
+  for (const kDriver of GRID.kDriver) {
+    for (const kTeam of GRID.kTeam) {
+      for (const scale of GRID.scale) {
+        const params: Params = { kDriver, kTeam, scale };
+        const { logLoss, brier } = backtest(rounds, params);
+        results.push({ params, logLoss, brier });
+      }
+    }
+  }
+  const best = results.reduce((a, b) => (b.logLoss < a.logLoss ? b : a));
+  const within = results.filter((r) => r.logLoss <= best.logLoss + TOLERANCE);
+  const chosen = within.reduce((a, b) => {
+    const ka = a.params.kDriver + a.params.kTeam;
+    const kb = b.params.kDriver + b.params.kTeam;
+    if (kb !== ka) return kb < ka ? b : a;
+    return Math.abs(b.params.scale - 400) < Math.abs(a.params.scale - 400) ? b : a;
+  });
+  return { chosen: chosen.params, best: best.params, results };
+}
