@@ -1,0 +1,166 @@
+{
+  "year": 2026,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "australian_2026",
+      "raceName": "Formula 1 Qatar Airways Australian Grand Prix",
+      "date": "2026-03-08",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "chinese_2026",
+      "raceName": "Formula 1 Heineken Chinese Grand Prix 2026",
+      "date": "2026-03-15",
+      "hasSprint": true
+    },
+    {
+      "round": 3,
+      "raceId": "japanese_2026",
+      "raceName": "Formula 1 Aramco Japanese Grand Prix 2026",
+      "date": "2026-03-29",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "miami_2026",
+      "raceName": "Formula 1 Crypto.com Miami Grand Prix 2026",
+      "date": "2026-05-03",
+      "hasSprint": true
+    },
+    {
+      "round": 5,
+      "raceId": "canadian_2026",
+      "raceName": "Formula 1 Lenovo Grand Prix Du Canada 2026",
+      "date": "2026-05-24",
+      "hasSprint": true
+    },
+    {
+      "round": 6,
+      "raceId": "monaco_2026",
+      "raceName": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+      "date": "2026-06-07",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "catalunya_2026",
+      "raceName": "Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026",
+      "date": "2026-06-14",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "austrian_2026",
+      "raceName": "Formula 1 Lenovo Austrian Grand Prix 2026",
+      "date": "2026-06-28",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "british_2026",
+      "raceName": "Formula 1 Pirelli British Grand Prix 2026",
+      "date": "2026-07-05",
+      "hasSprint": true
+    },
+    {
+      "round": 10,
+      "raceId": "belgian_2026",
+      "raceName": "Formula 1 Belgian Grand Prix 2026",
+      "date": "2026-07-19",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "hungarian_2026",
+      "raceName": "Formula 1 AWS Hungarian Grand Prix 2026",
+      "date": "2026-07-26",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "dutch_2026",
+      "raceName": "Formula 1 Heineken Dutch Grand Prix 2026",
+      "date": "2026-08-23",
+      "hasSprint": true
+    },
+    {
+      "round": 13,
+      "raceId": "italian_2026",
+      "raceName": "Formula 1 Pirelli Gran D'Italia 2026",
+      "date": "2026-09-06",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "spanish_2026",
+      "raceName": "Formula 1 Tag Heuer Gran Premio de España 2026",
+      "date": "2026-09-13",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "azerbaijan_2026",
+      "raceName": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+      "date": "2026-09-26",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "bahrain_2026",
+      "raceName": "Formula 1 Gulf Air Bahrain Grand Prix in Malaysia 2026",
+      "date": "2026-10-04",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "singapore_2026",
+      "raceName": "Formula 1 Singapore Airlanes Singapore Grand Prix 2026",
+      "date": "2026-10-11",
+      "hasSprint": true
+    },
+    {
+      "round": 18,
+      "raceId": "united_states_2026",
+      "raceName": "Formula 1 MSC Cruises United States Grand Prix 2026",
+      "date": "2026-10-25",
+      "hasSprint": false
+    },
+    {
+      "round": 19,
+      "raceId": "mexican_2026",
+      "raceName": "Formula 1 Gran Premio de La Ciudad de México 2026",
+      "date": "2026-11-01",
+      "hasSprint": false
+    },
+    {
+      "round": 20,
+      "raceId": "brazilian_2026",
+      "raceName": "Formula 1 MSC Cruises Grande Premio de Sao Paulo 2026",
+      "date": "2026-11-08",
+      "hasSprint": false
+    },
+    {
+      "round": 21,
+      "raceId": "las_vegas_2026",
+      "raceName": "Formula 1 Heineken Las Vegas Grand Prix 2026",
+      "date": "2026-11-22",
+      "hasSprint": false
+    },
+    {
+      "round": 22,
+      "raceId": "qatar_2026",
+      "raceName": "Formula 1 Qatar Airways Qatar Grand Prix 2026",
+      "date": "2026-11-29",
+      "hasSprint": false
+    },
+    {
+      "round": 23,
+      "raceId": "abu_dhabi_2026",
+      "raceName": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026",
+      "date": "2026-12-06",
+      "hasSprint": false
+    }
+  ]
+}
