@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# formelo1
 
-## Getting Started
+Formula 1 data visualization: ELO ratings for drivers and teams, and teammate
+comparisons that ask how much of a driver's results come from the driver and
+how much from the car.
 
-First, run the development server:
+Data comes from the [f1api.dev](https://f1api.dev/docs#description/introduction)
+API.
+
+> **Status:** early development. Nothing below is built yet; this describes the
+> plan.
+
+## What it will show
+
+1. **Driver and team ELO ratings**, tracked race by race over time, with
+   uncertainty shown instead of bare numbers.
+2. **Teammate head-to-heads.** Teammates share a car, so the gap between them
+   isolates the driver. The comparison covers race finishes, qualifying gaps and
+   points, each with a confidence interval so small samples are not read as
+   dominance.
+3. **A few simpler extras**, such as positions gained from grid to finish, team
+   reliability and qualifying versus race performance.
+4. **A methodology page** explaining how the ratings work and where they fall
+   short.
+
+## How the data flows
+
+- A scheduled GitHub Actions workflow fetches new race and qualifying results
+  from the API, stores them as JSON files in this repo, and recomputes the
+  ratings and statistics.
+- The site is a static Next.js app that reads those computed files, so there is
+  no server or database.
+- Each run stays within the API's rate limit (100 requests per 10 minutes) and
+  picks up where the last run stopped. That also lets the history be extended
+  backwards over time, starting from the 2026 season and potentially reaching
+  1950.
+- Ratings are always recomputed from the earliest season in the data, so adding
+  earlier seasons updates later ratings consistently.
+
+## Docs
+
+- [`docs/elo-and-teammate-math.md`](docs/elo-and-teammate-math.md): the math
+  behind the ratings and the teammate comparison.
+- [`docs/superpowers/specs/2026-12-13-f1-ratings-design.md`](docs/superpowers/specs/2026-12-13-f1-ratings-design.md):
+  design notes from the planning discussion.
+
+## Development
+
+Built with Next.js, React and Tailwind CSS.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Then open [http://localhost:3000](http://localhost:3000).
