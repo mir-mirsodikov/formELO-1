@@ -4,11 +4,11 @@ Status: draft for approval. Date: 2026-12-13.
 
 ## Intent and why
 
-A portfolio project for an Associate Developer application at Nate Silver's
-Silver Bulletin. The audience reads rating systems and forecasts. The project
-should look like that work: ratings with stated assumptions, honest uncertainty,
-a methodology page, and a data pipeline that updates itself. It should show
-data visualization, statistical care and data engineering in one repo.
+A site for people interested in F1 statistics. The audience reads rating
+systems and forecasts. The project should look like that work: ratings with
+stated assumptions, honest uncertainty, a methodology page, and a data pipeline
+that updates itself. It should show data visualization, statistical care and
+data engineering in one repo.
 
 Data source: https://f1api.dev (free, no key, 100 requests per 10 minutes).
 
@@ -25,7 +25,7 @@ Data source: https://f1api.dev (free, no key, 100 requests per 10 minutes).
 ## Goals, non-goals, anti-goals
 
 Goals: correct, explainable ratings; charts that read well; a pipeline that
-runs unattended; a repo that reads well to a reviewer.
+runs unattended; a repo that is easy to read.
 
 Non-goals: live timing, race predictions or betting, user accounts, a
 database, full history in v1.
@@ -126,7 +126,7 @@ TypeScript throughout, run in CI with a TS runner such as `tsx`.
 - Ratings are published only when every race in `startYear..current` is
   present, so a half-finished backfill never produces a misleading chart.
 - Hosting: Vercel's git integration rebuilds the site on each commit. The repo
-  should be public (free Actions minutes, and a reviewer can read it).
+  should be public (free Actions minutes, and anyone can read it).
 
 ### Ratings model (my proposal; builder tunes and backtests)
 
