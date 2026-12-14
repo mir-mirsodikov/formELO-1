@@ -1,6 +1,7 @@
 import { BudgetExhausted, getPaged, type Client } from "./client";
 import { dueRounds } from "./due";
 import { normalizeRound, normalizeSeason } from "./normalize";
+import { qualyResponseSchema, raceResponseSchema } from "./schemas";
 import { storedRounds, writeRound, writeSeason } from "./store";
 
 export interface IngestSummary {
@@ -9,6 +10,20 @@ export interface IngestSummary {
   roundsWritten: number;
   roundsSkipped: number;
   stoppedByBudget: boolean;
+}
+
+function assertIdentity(
+  side: "race" | "qualy",
+  got: { round: number; raceId: string },
+  round: number,
+  raceId: string,
+): void {
+  if (got.round !== round) {
+    throw new Error(`${side} response round mismatch: expected ${round}, got ${got.round}`);
+  }
+  if (got.raceId !== raceId) {
+    throw new Error(`${side} response raceId mismatch: expected ${raceId}, got ${got.raceId}`);
+  }
 }
 
 export async function runIngest(opts: {
@@ -45,6 +60,9 @@ export async function runIngest(opts: {
           summary.roundsSkipped++;
           continue;
         }
+        const entry = season.rounds.find((r) => r.round === round)!;
+        assertIdentity("race", raceResponseSchema.pick({ races: true }).parse(race.first).races, round, entry.raceId);
+        assertIdentity("qualy", qualyResponseSchema.pick({ races: true }).parse(qualy.first).races, round, entry.raceId);
         const record = normalizeRound(year, race.rows, race.first, qualy.rows);
         if (writeRound(dataDir, record)) summary.roundsWritten++;
       }

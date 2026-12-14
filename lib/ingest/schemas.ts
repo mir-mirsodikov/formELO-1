@@ -49,6 +49,8 @@ export const raceResponseSchema = z.object({
 export const qualyResponseSchema = z.object({
   total: z.number(),
   races: z.object({
+    round: z.number(),
+    raceId: z.string(),
     results: z.array(qualyRowSchema),
   }),
 });

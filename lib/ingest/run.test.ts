@@ -68,6 +68,10 @@ describe("runIngest", () => {
     expect(fs.existsSync(roundFile())).toBe(true);
     expect(fs.existsSync(path.join(dir, "races", "2026", "2.json"))).toBe(false);
     expect(calls).toEqual(["/api/2026", "/api/2026/1/race", "/api/2026/1/qualy"]);
+    const written = JSON.parse(fs.readFileSync(roundFile(), "utf8"));
+    const raceFixture = fixture("race-2026-1.json");
+    expect(written.raceName).toBe(raceFixture.races.raceName);
+    expect(written.date).toBe(raceFixture.races.date);
   });
 
   it("is idempotent on a second run", async () => {
@@ -129,6 +133,28 @@ describe("runIngest", () => {
     routes["/api/2026/1/qualy"] = qualy;
     const summary = await runIngest(opts(fakeClient(routes).client));
     expect(summary.roundsSkipped).toBe(1);
+    expect(fs.existsSync(roundFile())).toBe(false);
+  });
+
+  it("rejects when the race response is for a different round", async () => {
+    const routes = defaultRoutes();
+    const race = fixture("race-2026-1.json");
+    race.races.round = 2;
+    routes["/api/2026/1/race"] = race;
+    await expect(runIngest(opts(fakeClient(routes).client))).rejects.toThrow(
+      /race.*round.*expected 1.*got 2/i,
+    );
+    expect(fs.existsSync(roundFile())).toBe(false);
+  });
+
+  it("rejects when the qualy response has a different raceId", async () => {
+    const routes = defaultRoutes();
+    const qualy = fixture("qualy-2026-1.json");
+    qualy.races.raceId = "other_2026";
+    routes["/api/2026/1/qualy"] = qualy;
+    await expect(runIngest(opts(fakeClient(routes).client))).rejects.toThrow(
+      /qualy.*raceId.*expected australian_2026.*got other_2026/i,
+    );
     expect(fs.existsSync(roundFile())).toBe(false);
   });
 
