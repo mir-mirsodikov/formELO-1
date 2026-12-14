@@ -144,8 +144,11 @@ the split model's.
 A coarse grid search over `kDriver`, `kTeam` and `scale` picks the published
 parameters. This is in-sample on 23 races, so `backtest.json` labels it
 in-sample and the methodology page must say so. To limit overfitting: a
-coarse grid, and prefer the simplest setting within a small tolerance of the
-best score (my call; builder picks the tolerance).
+coarse grid, and no widening of it. Selection picks the best setting by
+log-loss excluding round 1; exact ties go to the simplest (smallest kDriver +
+kTeam, then scale closest to 400). The tolerance is 0 on purpose: a 0.002
+tolerance chose kDriver 5 over the best-scoring 20 for a 0.001 log-loss
+difference, and that compressed driver ratings to a 15-point spread.
 
 ### Output (shape is the builder's; these fields are required)
 
@@ -210,9 +213,8 @@ pushes. Compute failure fails the run, after the ingest commit has been pushed.
 
 ## What the builder decides
 
-The final parameter values and grid; the tolerance for preferring the simpler
-setting; file field names and rounding; whether `matchups.ts` and `model.ts`
-stay separate files; how to reuse `store.ts`.
+The final parameter values and grid; file field names and rounding; whether
+`matchups.ts` and `model.ts` stay separate files; how to reuse `store.ts`.
 
 ## Open risks
 
@@ -224,27 +226,20 @@ stay separate files; how to reuse `store.ts`.
   classification dropped a driver for completing under 90% of the distance.
   This is a known mismatch with official results.
 - Results on the real 2026 data (23 races, 5,194 pairwise predictions,
-  in-sample): split log-loss 0.5347, single-rating 0.5353, coin flip 0.6931.
-  The single variant is tuned separately (its own best is kDriver 40, scale
-  200, kTeam fixed at 5), so it is now almost level with the split model: the
-  split wins by only 0.0007, well inside the 0.002 tolerance. Both beat the
-  coin flip clearly; the data do not show the driver/car split improving
-  predictions over a single rating. Selection scores settings without round 1.
-  On that basis the unconstrained best (kDriver 20, kTeam 40, scale 200,
-  0.5275 without round 1) is interior in kDriver but sits on the edge of the
-  grid in kTeam (maximum 40) and scale (minimum 200). The top four split
-  combinations are all kTeam 40 and scale 200 (0.5275 to 0.5287, kDriver 20,
-  10, 40, 5). The single variant's best sits on two grid edges (kDriver 40
-  maximum, scale 200 minimum). So the true optimum is probably outside the
-  grid for both. The grid was not widened.
-- The chosen parameters are kDriver 5, kTeam 40, scale 200 (the tolerance rule
-  picked the smaller kDriver over the best 20). The chosen kDriver of 5 is the
-  lower edge of the grid (5, 10, 20, 40), and kTeam and scale are on grid edges
-  as above, so the search may not have found the true minimum. The grid has not
-  been widened.
-- Driver ratings barely leave 1500 (final range about 1493 to 1507) because the
-  team term carries most of the signal in a single 23-race season. Team ratings
-  span about 1370 to 1619. Mercedes is the top team (1618.6, then Red Bull
-  1598.0 and McLaren 1595.9), but driver ratings are not a reliable ordering:
-  Antonelli is first among drivers (1507.5) while his teammate Russell is near
-  the bottom (1492.5).
+  in-sample): split log-loss 0.5336 (0.5275 without round 1), single-rating
+  0.5353, coin flip 0.6931. The single variant is tuned separately (its own
+  best is kDriver 40, scale 200, kTeam fixed at 5). The split wins by 0.0018,
+  so the conclusion is unchanged: both beat the coin flip clearly, but the
+  data show only a small gain from the driver/car split over a single rating.
+- The chosen parameters are kDriver 20, kTeam 40, scale 200, which is also the
+  best-scoring setting (tolerance 0). kTeam 40 is the grid maximum and scale
+  200 is the grid minimum, so the true optimum is probably outside the grid.
+  The single variant's best also sits on two grid edges (kDriver 40 maximum,
+  scale 200 minimum). The grid has not been widened.
+- Driver ratings now span about 1477 to 1525 (Lawson 1524.7 and Verstappen
+  1522.9 at the top, Russell 1478.0 and Lindblad 1476.9 at the bottom). Team
+  ratings span about 1370 to 1619. Mercedes is the top team (1619.2, then Red
+  Bull 1597.7 and McLaren 1595.2), the same order as before. Driver ratings are
+  still not a reliable ordering within a team given one short season.
+- A driver's overall strength is the driver plus the team rating; the driver
+  component alone is only the driver's edge over the car.

@@ -12,7 +12,10 @@ export const GRID = {
   scale: [200, 400, 800],
 };
 
-export const TOLERANCE = 0.002;
+// Zero: the best-scoring setting wins and only exact ties fall to the simplest.
+// A nonzero tolerance picked kDriver 5 over the best kDriver 20 for a 0.001
+// log-loss gain, which compressed driver ratings to a 15-point spread.
+export const TOLERANCE = 0;
 
 const EPS = 1e-12;
 

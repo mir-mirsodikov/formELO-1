@@ -64,18 +64,18 @@ describe("backtest", () => {
 describe("searchParams", () => {
   const rounds = [1, 2, 3, 4].map((n) => round(2025, n)).concat([1, 2, 3, 4].map((n) => round(2026, n)));
 
-  it("covers the whole grid and picks a setting within tolerance of the best", () => {
+  it("covers the whole grid and picks the best-scoring setting", () => {
     const s = searchParams(rounds);
     expect(s.results).toHaveLength(GRID.kDriver.length * GRID.kTeam.length * GRID.scale.length);
     expect(s.results).toHaveLength(48);
     const loss = (p: typeof s.best) =>
       s.results.find((r) => r.params.kDriver === p.kDriver && r.params.kTeam === p.kTeam && r.params.scale === p.scale)!.logLoss;
-    expect(loss(s.chosen) - loss(s.best)).toBeLessThanOrEqual(TOLERANCE);
+    expect(loss(s.chosen)).toBe(loss(s.best));
     const minLoss = Math.min(...s.results.map((r) => r.logLoss));
     expect(loss(s.best)).toBe(minLoss);
   });
 
-  it("chooses the smallest kDriver + kTeam within tolerance, ties by scale nearest 400", () => {
+  it("chooses the smallest kDriver + kTeam among the best-scoring settings, ties by scale nearest 400", () => {
     const s = searchParams(rounds);
     const best = Math.min(...s.results.map((r) => r.logLoss));
     const within = s.results.filter((r) => r.logLoss <= best + TOLERANCE);
@@ -94,7 +94,14 @@ describe("searchParams", () => {
     expect(s.results).toHaveLength(12);
     const loss = (p: typeof s.best) =>
       s.results.find((r) => r.params.kDriver === p.kDriver && r.params.scale === p.scale)!.logLoss;
-    expect(loss(s.chosen) - loss(s.best)).toBeLessThanOrEqual(TOLERANCE);
+    expect(loss(s.chosen)).toBe(loss(s.best));
+  });
+
+  it("breaks exact ties toward the smaller kDriver + kTeam", () => {
+    // One round is predicted at 0.5 whatever the parameters: every setting ties.
+    const s = searchParams([round(2026, 1)]);
+    expect(new Set(s.results.map((r) => r.logLoss)).size).toBe(1);
+    expect(s.chosen).toEqual({ kDriver: 5, kTeam: 5, scale: 400 });
   });
 
   it("scores each setting without round 1", () => {
