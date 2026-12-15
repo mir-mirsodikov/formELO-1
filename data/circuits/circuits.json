@@ -1,0 +1,897 @@
+{
+  "circuits": {
+    "albert_park": {
+      "circuitId": "albert_park",
+      "name": "Albert Park Circuit",
+      "layout": "hybrid",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "park-road",
+        "stop-start",
+        "flowing",
+        "walls",
+        "lakeside"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Albert_Park_Circuit"
+      ],
+      "confidence": "medium"
+    },
+    "sepang": {
+      "circuitId": "sepang",
+      "name": "Sepang International Circuit",
+      "layout": "permanent",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "easy",
+      "tags": [
+        "long-straights",
+        "wide-track",
+        "hot-humid",
+        "hairpins",
+        "tyre-wear",
+        "tropical-rain"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sepang_International_Circuit"
+      ],
+      "confidence": "medium"
+    },
+    "shanghai": {
+      "circuitId": "shanghai",
+      "name": "Shanghai International Circuit",
+      "layout": "permanent",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "long-back-straight",
+        "hairpin",
+        "snail-corners",
+        "front-tyre-wear",
+        "wide-track"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shanghai_International_Circuit"
+      ],
+      "confidence": "medium"
+    },
+    "bahrain": {
+      "circuitId": "bahrain",
+      "name": "Bahrain International Circuit",
+      "layout": "permanent",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "easy",
+      "tags": [
+        "stop-start",
+        "heavy-braking",
+        "abrasive",
+        "night-race",
+        "desert",
+        "rear-tyre-wear"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bahrain_International_Circuit"
+      ],
+      "confidence": "medium"
+    },
+    "yas_marina": {
+      "circuitId": "yas_marina",
+      "name": "Yas Marina Circuit",
+      "layout": "permanent",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "twilight-race",
+        "long-straight",
+        "hairpins",
+        "tyre-wear",
+        "2021-layout-change",
+        "marina"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yas_Marina_Circuit"
+      ],
+      "confidence": "medium"
+    },
+    "marina_bay": {
+      "circuitId": "marina_bay",
+      "name": "Marina Bay Street Circuit",
+      "layout": "street",
+      "speedProfile": "low-speed",
+      "downforce": "high",
+      "overtaking": "hard",
+      "tags": [
+        "night-race",
+        "bumpy",
+        "stop-start",
+        "tight-corners",
+        "humid",
+        "physical",
+        "walls"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit"
+      ],
+      "confidence": "high"
+    },
+    "suzuka": {
+      "circuitId": "suzuka",
+      "name": "Suzuka International Racing Course",
+      "layout": "permanent",
+      "speedProfile": "technical",
+      "downforce": "high",
+      "overtaking": "hard",
+      "tags": [
+        "figure-eight",
+        "flowing",
+        "esses",
+        "130R",
+        "driver-favourite",
+        "high-speed-corners"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Suzuka_International_Racing_Course"
+      ],
+      "confidence": "medium"
+    },
+    "yeongam": {
+      "circuitId": "yeongam",
+      "name": "Korea International Circuit",
+      "layout": "hybrid",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "long-straight",
+        "harbour-section",
+        "tight-switchbacks",
+        "walls",
+        "stop-start"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Korea_International_Circuit"
+      ],
+      "confidence": "medium"
+    },
+    "catalunya": {
+      "circuitId": "catalunya",
+      "name": "Circuit de Barcelona-Catalunya",
+      "layout": "permanent",
+      "speedProfile": "medium",
+      "downforce": "high",
+      "overtaking": "hard",
+      "tags": [
+        "long-straight",
+        "fast-corners",
+        "aero-dependent",
+        "tyre-wear",
+        "wind-sensitive"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya"
+      ],
+      "confidence": "medium"
+    },
+    "monaco": {
+      "circuitId": "monaco",
+      "name": "Circuit de Monaco",
+      "layout": "street",
+      "speedProfile": "low-speed",
+      "downforce": "high",
+      "overtaking": "hard",
+      "tags": [
+        "tight-corners",
+        "narrow",
+        "tunnel",
+        "qualifying-critical",
+        "walls",
+        "hairpin"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Circuit_de_Monaco"
+      ],
+      "confidence": "high"
+    },
+    "villeneuve": {
+      "circuitId": "villeneuve",
+      "name": "Circuit Gilles Villeneuve",
+      "layout": "hybrid",
+      "speedProfile": "high-speed",
+      "downforce": "low",
+      "overtaking": "moderate",
+      "tags": [
+        "stop-start",
+        "long-straights",
+        "heavy-braking",
+        "chicanes",
+        "park-road",
+        "wall-of-champions"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve"
+      ],
+      "confidence": "high"
+    },
+    "valencia": {
+      "circuitId": "valencia",
+      "name": "Valencia Street Circuit",
+      "layout": "street",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "hard",
+      "tags": [
+        "harbour",
+        "long-straights",
+        "walls",
+        "traction-zones",
+        "dusty",
+        "swing-bridge"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Valencia_Street_Circuit"
+      ],
+      "confidence": "medium"
+    },
+    "istanbul": {
+      "circuitId": "istanbul",
+      "name": "Istanbul Park",
+      "layout": "permanent",
+      "speedProfile": "high-speed",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "flowing",
+        "multi-apex-turn-8",
+        "elevation",
+        "tyre-wear",
+        "anticlockwise",
+        "bumpy"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Istanbul_Park"
+      ],
+      "confidence": "medium"
+    },
+    "hockenheimring": {
+      "circuitId": "hockenheimring",
+      "name": "Hockenheimring",
+      "layout": "permanent",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "stadium-section",
+        "hairpin",
+        "parabolika-straight",
+        "stop-start",
+        "tilke-redesign"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hockenheimring"
+      ],
+      "confidence": "medium"
+    },
+    "nurburgring": {
+      "circuitId": "nurburgring",
+      "name": "Nürburgring GP circuit",
+      "layout": "permanent",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "variable-weather",
+        "elevation",
+        "chicane-hairpin-mix",
+        "old-school",
+        "few-passing-zones"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/N%C3%BCrburgring"
+      ],
+      "confidence": "medium"
+    },
+    "hungaroring": {
+      "circuitId": "hungaroring",
+      "name": "Hungaroring",
+      "layout": "permanent",
+      "speedProfile": "technical",
+      "downforce": "high",
+      "overtaking": "hard",
+      "tags": [
+        "twisty",
+        "bumpy",
+        "dusty",
+        "hot",
+        "tight-corners",
+        "monaco-without-walls"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hungaroring"
+      ],
+      "confidence": "high"
+    },
+    "red_bull_ring": {
+      "circuitId": "red_bull_ring",
+      "name": "Red Bull Ring (Spielberg)",
+      "layout": "permanent",
+      "speedProfile": "high-speed",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "short-lap",
+        "few-corners",
+        "elevation",
+        "stop-start-straights",
+        "heavy-braking"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Red_Bull_Ring"
+      ],
+      "confidence": "medium"
+    },
+    "ricard": {
+      "circuitId": "ricard",
+      "name": "Circuit Paul Ricard",
+      "layout": "permanent",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "long-straights",
+        "flat",
+        "abrasive-runoff",
+        "mistral-straight",
+        "chicane"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Circuit_Paul_Ricard"
+      ],
+      "confidence": "medium"
+    },
+    "zandvoort": {
+      "circuitId": "zandvoort",
+      "name": "Circuit Zandvoort",
+      "layout": "permanent",
+      "speedProfile": "technical",
+      "downforce": "high",
+      "overtaking": "hard",
+      "tags": [
+        "banked-corners",
+        "flowing",
+        "elevation",
+        "narrow",
+        "sandy"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Circuit_Zandvoort"
+      ],
+      "confidence": "medium"
+    },
+    "imola": {
+      "circuitId": "imola",
+      "name": "Autodromo Enzo e Dino Ferrari (Imola)",
+      "layout": "permanent",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "hard",
+      "tags": [
+        "old-school",
+        "flowing",
+        "elevation",
+        "bumpy-kerbs",
+        "narrow"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Imola_Circuit"
+      ],
+      "confidence": "medium"
+    },
+    "silverstone": {
+      "circuitId": "silverstone",
+      "name": "Silverstone",
+      "layout": "permanent",
+      "speedProfile": "high-speed",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "flowing",
+        "high-speed-corners",
+        "esses",
+        "airfield",
+        "drs-zones"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Silverstone_Circuit"
+      ],
+      "confidence": "high"
+    },
+    "spa": {
+      "circuitId": "spa",
+      "name": "Spa-Francorchamps",
+      "layout": "permanent",
+      "speedProfile": "high-speed",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "long-lap",
+        "elevation",
+        "long-straights",
+        "changeable-weather",
+        "eau-rouge"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps"
+      ],
+      "confidence": "high"
+    },
+    "monza": {
+      "circuitId": "monza",
+      "name": "Monza",
+      "layout": "permanent",
+      "speedProfile": "high-speed",
+      "downforce": "low",
+      "overtaking": "moderate",
+      "tags": [
+        "long-straights",
+        "slipstream",
+        "chicanes",
+        "low-grip",
+        "engine-heavy"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Monza_Circuit"
+      ],
+      "confidence": "high"
+    },
+    "madring": {
+      "circuitId": "madring",
+      "name": "Madring (Madrid)",
+      "layout": "hybrid",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "semi-street",
+        "banked-corner",
+        "tunnels",
+        "mixed-fast-technical",
+        "straight-mode-zones"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Madring"
+      ],
+      "confidence": "low"
+    },
+    "interlagos": {
+      "circuitId": "interlagos",
+      "name": "Autódromo José Carlos Pace (Interlagos)",
+      "layout": "permanent",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "easy",
+      "tags": [
+        "short-lap",
+        "undulating",
+        "anti-clockwise",
+        "long-uphill-straight",
+        "abrasive",
+        "unpredictable-weather"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace"
+      ],
+      "confidence": "medium"
+    },
+    "americas": {
+      "circuitId": "americas",
+      "name": "Circuit of the Americas",
+      "layout": "permanent",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "flowing",
+        "esses",
+        "anti-clockwise",
+        "elevation-change",
+        "long-back-straight",
+        "bumpy"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Circuit_of_the_Americas"
+      ],
+      "confidence": "medium"
+    },
+    "rodriguez": {
+      "circuitId": "rodriguez",
+      "name": "Autódromo Hermanos Rodríguez",
+      "layout": "permanent",
+      "speedProfile": "medium",
+      "downforce": "high",
+      "overtaking": "moderate",
+      "tags": [
+        "high-altitude",
+        "long-straights",
+        "thin-air",
+        "stadium-section",
+        "cooling-demands",
+        "low-grip"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez"
+      ],
+      "confidence": "medium"
+    },
+    "miami": {
+      "circuitId": "miami",
+      "name": "Miami International Autodrome",
+      "layout": "hybrid",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "temporary",
+        "stadium-complex",
+        "long-straights",
+        "chicanes",
+        "hot-weather",
+        "low-grip-surface"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_International_Autodrome"
+      ],
+      "confidence": "medium"
+    },
+    "las_vegas": {
+      "circuitId": "las_vegas",
+      "name": "Las Vegas Strip Circuit",
+      "layout": "street",
+      "speedProfile": "high-speed",
+      "downforce": "low",
+      "overtaking": "easy",
+      "tags": [
+        "long-straights",
+        "night-race",
+        "cold-conditions",
+        "low-grip",
+        "slipstream",
+        "stop-start-final-sector"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit"
+      ],
+      "confidence": "high"
+    },
+    "buddh": {
+      "circuitId": "buddh",
+      "name": "Buddh International Circuit",
+      "layout": "permanent",
+      "speedProfile": "high-speed",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "long-main-straight",
+        "banked-multi-apex-corner",
+        "elevation-change",
+        "dusty",
+        "tilke-design"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Buddh_International_Circuit"
+      ],
+      "confidence": "medium"
+    },
+    "sochi": {
+      "circuitId": "sochi",
+      "name": "Sochi Autodrom",
+      "layout": "hybrid",
+      "speedProfile": "medium",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "olympic-park",
+        "long-turn-3",
+        "long-straights",
+        "low-abrasion",
+        "smooth-surface",
+        "semi-permanent"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sochi_Autodrom"
+      ],
+      "confidence": "medium"
+    },
+    "baku": {
+      "circuitId": "baku",
+      "name": "Baku City Circuit",
+      "layout": "street",
+      "speedProfile": "high-speed",
+      "downforce": "low",
+      "overtaking": "moderate",
+      "tags": [
+        "long-straights",
+        "narrow-castle-section",
+        "walls",
+        "slipstream",
+        "safety-cars",
+        "stop-start-corners"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Baku_City_Circuit"
+      ],
+      "confidence": "medium"
+    },
+    "losail": {
+      "circuitId": "losail",
+      "name": "Lusail International Circuit (Qatar)",
+      "layout": "permanent",
+      "speedProfile": "high-speed",
+      "downforce": "high",
+      "overtaking": "hard",
+      "tags": [
+        "flowing",
+        "fast-corners",
+        "night-race",
+        "hot-conditions",
+        "kerb-strikes",
+        "tyre-stress",
+        "sand"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lusail_International_Circuit"
+      ],
+      "confidence": "medium"
+    },
+    "jeddah": {
+      "circuitId": "jeddah",
+      "name": "Jeddah Corniche Circuit",
+      "layout": "street",
+      "speedProfile": "high-speed",
+      "downforce": "medium",
+      "overtaking": "moderate",
+      "tags": [
+        "fastest-street-circuit",
+        "night-race",
+        "walls",
+        "27-corners",
+        "multiple-drs-zones",
+        "blind-corners"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit"
+      ],
+      "confidence": "medium"
+    }
+  },
+  "raceToCircuit": {
+    "bahrain_2010": "bahrain",
+    "albert_park_2010": "albert_park",
+    "sepang_2010": "sepang",
+    "shanghai_2010": "shanghai",
+    "catalunya_2010": "catalunya",
+    "monaco_2010": "monaco",
+    "istanbul_2010": "istanbul",
+    "villeneuve_2010": "villeneuve",
+    "valencia_2010": "valencia",
+    "silverstone_2010": "silverstone",
+    "hockenheimring_2010": "hockenheimring",
+    "hungaroring_2010": "hungaroring",
+    "spa_2010": "spa",
+    "monza_2010": "monza",
+    "marina_bay_2010": "marina_bay",
+    "suzuka_2010": "suzuka",
+    "yeongam_2010": "yeongam",
+    "interlagos_2010": "interlagos",
+    "yas_marina_2010": "yas_marina",
+    "albert_park_2011": "albert_park",
+    "sepang_2011": "sepang",
+    "shanghai_2011": "shanghai",
+    "istanbul_2011": "istanbul",
+    "catalunya_2011": "catalunya",
+    "monaco_2011": "monaco",
+    "villeneuve_2011": "villeneuve",
+    "valencia_2011": "valencia",
+    "silverstone_2011": "silverstone",
+    "nurburgring_2011": "nurburgring",
+    "hungaroring_2011": "hungaroring",
+    "spa_2011": "spa",
+    "monza_2011": "monza",
+    "marina_bay_2011": "marina_bay",
+    "suzuka_2011": "suzuka",
+    "yeongam_2011": "yeongam",
+    "buddh_2011": "buddh",
+    "yas_marina_2011": "yas_marina",
+    "interlagos_2011": "interlagos",
+    "albert_park_2012": "albert_park",
+    "sepang_2012": "sepang",
+    "shanghai_2012": "shanghai",
+    "bahrain_2012": "bahrain",
+    "catalunya_2012": "catalunya",
+    "monaco_2012": "monaco",
+    "villeneuve_2012": "villeneuve",
+    "valencia_2012": "valencia",
+    "silverstone_2012": "silverstone",
+    "hockenheimring_2012": "hockenheimring",
+    "hungaroring_2012": "hungaroring",
+    "spa_2012": "spa",
+    "monza_2012": "monza",
+    "marina_bay_2012": "marina_bay",
+    "suzuka_2012": "suzuka",
+    "yeongam_2012": "yeongam",
+    "buddh_2012": "buddh",
+    "yas_marina_2012": "yas_marina",
+    "americas_2012": "americas",
+    "interlagos_2012": "interlagos",
+    "albert_park_2013": "albert_park",
+    "sepang_2013": "sepang",
+    "shanghai_2013": "shanghai",
+    "bahrain_2013": "bahrain",
+    "catalunya_2013": "catalunya",
+    "monaco_2013": "monaco",
+    "villeneuve_2013": "villeneuve",
+    "silverstone_2013": "silverstone",
+    "nurburgring_2013": "nurburgring",
+    "hungaroring_2013": "hungaroring",
+    "spa_2013": "spa",
+    "monza_2013": "monza",
+    "marina_bay_2013": "marina_bay",
+    "yeongam_2013": "yeongam",
+    "suzuka_2013": "suzuka",
+    "buddh_2013": "buddh",
+    "yas_marina_2013": "yas_marina",
+    "americas_2013": "americas",
+    "interlagos_2013": "interlagos",
+    "albert_park_2014": "albert_park",
+    "sepang_2014": "sepang",
+    "bahrain_2014": "bahrain",
+    "shanghai_2014": "shanghai",
+    "catalunya_2014": "catalunya",
+    "monaco_2014": "monaco",
+    "villeneuve_2014": "villeneuve",
+    "red_bull_ring_2014": "red_bull_ring",
+    "silverstone_2014": "silverstone",
+    "hockenheimring_2014": "hockenheimring",
+    "hungaroring_2014": "hungaroring",
+    "spa_2014": "spa",
+    "monza_2014": "monza",
+    "marina_bay_2014": "marina_bay",
+    "suzuka_2014": "suzuka",
+    "sochi_2014": "sochi",
+    "americas_2014": "americas",
+    "interlagos_2014": "interlagos",
+    "yas_marina_2014": "yas_marina",
+    "albert_park_2015": "albert_park",
+    "sepang_2015": "sepang",
+    "shanghai_2015": "shanghai",
+    "bahrain_2015": "bahrain",
+    "catalunya_2015": "catalunya",
+    "monaco_2015": "monaco",
+    "villeneuve_2015": "villeneuve",
+    "red_bull_ring_2015": "red_bull_ring",
+    "silverstone_2015": "silverstone",
+    "hungaroring_2015": "hungaroring",
+    "spa_2015": "spa",
+    "monza_2015": "monza",
+    "marina_bay_2015": "marina_bay",
+    "suzuka_2015": "suzuka",
+    "sochi_2015": "sochi",
+    "americas_2015": "americas",
+    "rodriguez_2015": "rodriguez",
+    "interlagos_2015": "interlagos",
+    "yas_marina_2015": "yas_marina",
+    "albert_park_2016": "albert_park",
+    "bahrain_2016": "bahrain",
+    "shanghai_2016": "shanghai",
+    "sochi_2016": "sochi",
+    "catalunya_2016": "catalunya",
+    "monaco_2016": "monaco",
+    "villeneuve_2016": "villeneuve",
+    "baku_2016": "baku",
+    "red_bull_ring_2016": "red_bull_ring",
+    "silverstone_2016": "silverstone",
+    "hungaroring_2016": "hungaroring",
+    "hockenheimring_2016": "hockenheimring",
+    "spa_2016": "spa",
+    "monza_2016": "monza",
+    "marina_bay_2016": "marina_bay",
+    "sepang_2016": "sepang",
+    "suzuka_2016": "suzuka",
+    "americas_2016": "americas",
+    "rodriguez_2016": "rodriguez",
+    "interlagos_2016": "interlagos",
+    "yas_marina_2016": "yas_marina",
+    "albert_park_2017": "albert_park",
+    "shanghai_2017": "shanghai",
+    "bahrain_2017": "bahrain",
+    "sochi_2017": "sochi",
+    "catalunya_2017": "catalunya",
+    "monaco_2017": "monaco",
+    "villeneuve_2017": "villeneuve",
+    "baku_2017": "baku",
+    "red_bull_ring_2017": "red_bull_ring",
+    "silverstone_2017": "silverstone",
+    "hungaroring_2017": "hungaroring",
+    "spa_2017": "spa",
+    "monza_2017": "monza",
+    "marina_bay_2017": "marina_bay",
+    "sepang_2017": "sepang",
+    "suzuka_2017": "suzuka",
+    "americas_2017": "americas",
+    "rodriguez_2017": "rodriguez",
+    "interlagos_2017": "interlagos",
+    "yas_marina_2017": "yas_marina",
+    "albert_park_2018": "albert_park",
+    "bahrain_2018": "bahrain",
+    "shanghai_2018": "shanghai",
+    "baku_2018": "baku",
+    "catalunya_2018": "catalunya",
+    "monaco_2018": "monaco",
+    "villeneuve_2018": "villeneuve",
+    "ricard_2018": "ricard",
+    "red_bull_ring_2018": "red_bull_ring",
+    "silverstone_2018": "silverstone",
+    "hockenheimring_2018": "hockenheimring",
+    "hungaroring_2018": "hungaroring",
+    "spa_2018": "spa",
+    "monza_2018": "monza",
+    "marina_bay_2018": "marina_bay",
+    "sochi_2018": "sochi",
+    "suzuka_2018": "suzuka",
+    "americas_2018": "americas",
+    "rodriguez_2018": "rodriguez",
+    "interlagos_2018": "interlagos",
+    "yas_marina_2018": "yas_marina",
+    "australian_2025": "albert_park",
+    "chinese_2025": "shanghai",
+    "japanese_2025": "suzuka",
+    "bahrain_2025": "bahrain",
+    "saudi_arabia_2025": "jeddah",
+    "miami_2025": "miami",
+    "emilia_romagna_2025": "imola",
+    "monaco_2025": "monaco",
+    "spanish_2025": "catalunya",
+    "canadian_2025": "villeneuve",
+    "austrian_2025": "red_bull_ring",
+    "british_2025": "silverstone",
+    "belgian_2025": "spa",
+    "hungarian_2025": "hungaroring",
+    "dutch_2025": "zandvoort",
+    "italian_2025": "monza",
+    "azerbaijan_2025": "baku",
+    "singapore_2025": "marina_bay",
+    "united_states_2025": "americas",
+    "mexican_2025": "rodriguez",
+    "brazilian_2025": "interlagos",
+    "las_vegas_2025": "las_vegas",
+    "qatar_2025": "losail",
+    "abu_dhabi_2025": "yas_marina",
+    "australian_2026": "albert_park",
+    "chinese_2026": "shanghai",
+    "japanese_2026": "suzuka",
+    "miami_2026": "miami",
+    "canadian_2026": "villeneuve",
+    "monaco_2026": "monaco",
+    "catalunya_2026": "catalunya",
+    "austrian_2026": "red_bull_ring",
+    "british_2026": "silverstone",
+    "belgian_2026": "spa",
+    "hungarian_2026": "hungaroring",
+    "dutch_2026": "zandvoort",
+    "italian_2026": "monza",
+    "spanish_2026": "madring",
+    "azerbaijan_2026": "baku",
+    "bahrain_2026": "bahrain",
+    "singapore_2026": "marina_bay",
+    "united_states_2026": "americas",
+    "mexican_2026": "rodriguez",
+    "brazilian_2026": "interlagos",
+    "las_vegas_2026": "las_vegas",
+    "qatar_2026": "losail",
+    "abu_dhabi_2026": "yas_marina"
+  }
+}

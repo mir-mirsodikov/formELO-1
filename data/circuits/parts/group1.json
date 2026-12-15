@@ -1,0 +1,90 @@
+[
+  {
+    "circuitId": "albert_park",
+    "name": "Albert Park Circuit",
+    "layout": "hybrid",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["park-road", "stop-start", "flowing", "walls", "lakeside"],
+    "sources": ["https://en.wikipedia.org/wiki/Albert_Park_Circuit"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "sepang",
+    "name": "Sepang International Circuit",
+    "layout": "permanent",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "easy",
+    "tags": ["long-straights", "wide-track", "hot-humid", "hairpins", "tyre-wear", "tropical-rain"],
+    "sources": ["https://en.wikipedia.org/wiki/Sepang_International_Circuit"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "shanghai",
+    "name": "Shanghai International Circuit",
+    "layout": "permanent",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["long-back-straight", "hairpin", "snail-corners", "front-tyre-wear", "wide-track"],
+    "sources": ["https://en.wikipedia.org/wiki/Shanghai_International_Circuit"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "bahrain",
+    "name": "Bahrain International Circuit",
+    "layout": "permanent",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "easy",
+    "tags": ["stop-start", "heavy-braking", "abrasive", "night-race", "desert", "rear-tyre-wear"],
+    "sources": ["https://en.wikipedia.org/wiki/Bahrain_International_Circuit"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "yas_marina",
+    "name": "Yas Marina Circuit",
+    "layout": "permanent",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["twilight-race", "long-straight", "hairpins", "tyre-wear", "2021-layout-change", "marina"],
+    "sources": ["https://en.wikipedia.org/wiki/Yas_Marina_Circuit"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "marina_bay",
+    "name": "Marina Bay Street Circuit",
+    "layout": "street",
+    "speedProfile": "low-speed",
+    "downforce": "high",
+    "overtaking": "hard",
+    "tags": ["night-race", "bumpy", "stop-start", "tight-corners", "humid", "physical", "walls"],
+    "sources": ["https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit"],
+    "confidence": "high"
+  },
+  {
+    "circuitId": "suzuka",
+    "name": "Suzuka International Racing Course",
+    "layout": "permanent",
+    "speedProfile": "technical",
+    "downforce": "high",
+    "overtaking": "hard",
+    "tags": ["figure-eight", "flowing", "esses", "130R", "driver-favourite", "high-speed-corners"],
+    "sources": ["https://en.wikipedia.org/wiki/Suzuka_International_Racing_Course"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "yeongam",
+    "name": "Korea International Circuit",
+    "layout": "hybrid",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["long-straight", "harbour-section", "tight-switchbacks", "walls", "stop-start"],
+    "sources": ["https://en.wikipedia.org/wiki/Korea_International_Circuit"],
+    "confidence": "medium"
+  }
+]

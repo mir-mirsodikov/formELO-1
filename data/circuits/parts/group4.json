@@ -1,0 +1,112 @@
+[
+  {
+    "circuitId": "interlagos",
+    "name": "Autódromo José Carlos Pace (Interlagos)",
+    "layout": "permanent",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "easy",
+    "tags": ["short-lap", "undulating", "anti-clockwise", "long-uphill-straight", "abrasive", "unpredictable-weather"],
+    "sources": ["https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "americas",
+    "name": "Circuit of the Americas",
+    "layout": "permanent",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["flowing", "esses", "anti-clockwise", "elevation-change", "long-back-straight", "bumpy"],
+    "sources": ["https://en.wikipedia.org/wiki/Circuit_of_the_Americas"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "rodriguez",
+    "name": "Autódromo Hermanos Rodríguez",
+    "layout": "permanent",
+    "speedProfile": "medium",
+    "downforce": "high",
+    "overtaking": "moderate",
+    "tags": ["high-altitude", "long-straights", "thin-air", "stadium-section", "cooling-demands", "low-grip"],
+    "sources": ["https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "miami",
+    "name": "Miami International Autodrome",
+    "layout": "hybrid",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["temporary", "stadium-complex", "long-straights", "chicanes", "hot-weather", "low-grip-surface"],
+    "sources": ["https://en.wikipedia.org/wiki/Miami_International_Autodrome"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "las_vegas",
+    "name": "Las Vegas Strip Circuit",
+    "layout": "street",
+    "speedProfile": "high-speed",
+    "downforce": "low",
+    "overtaking": "easy",
+    "tags": ["long-straights", "night-race", "cold-conditions", "low-grip", "slipstream", "stop-start-final-sector"],
+    "sources": ["https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit"],
+    "confidence": "high"
+  },
+  {
+    "circuitId": "buddh",
+    "name": "Buddh International Circuit",
+    "layout": "permanent",
+    "speedProfile": "high-speed",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["long-main-straight", "banked-multi-apex-corner", "elevation-change", "dusty", "tilke-design"],
+    "sources": ["https://en.wikipedia.org/wiki/Buddh_International_Circuit"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "sochi",
+    "name": "Sochi Autodrom",
+    "layout": "hybrid",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["olympic-park", "long-turn-3", "long-straights", "low-abrasion", "smooth-surface", "semi-permanent"],
+    "sources": ["https://en.wikipedia.org/wiki/Sochi_Autodrom"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "baku",
+    "name": "Baku City Circuit",
+    "layout": "street",
+    "speedProfile": "high-speed",
+    "downforce": "low",
+    "overtaking": "moderate",
+    "tags": ["long-straights", "narrow-castle-section", "walls", "slipstream", "safety-cars", "stop-start-corners"],
+    "sources": ["https://en.wikipedia.org/wiki/Baku_City_Circuit"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "losail",
+    "name": "Lusail International Circuit (Qatar)",
+    "layout": "permanent",
+    "speedProfile": "high-speed",
+    "downforce": "high",
+    "overtaking": "hard",
+    "tags": ["flowing", "fast-corners", "night-race", "hot-conditions", "kerb-strikes", "tyre-stress", "sand"],
+    "sources": ["https://en.wikipedia.org/wiki/Lusail_International_Circuit"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "jeddah",
+    "name": "Jeddah Corniche Circuit",
+    "layout": "street",
+    "speedProfile": "high-speed",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["fastest-street-circuit", "night-race", "walls", "27-corners", "multiple-drs-zones", "blind-corners"],
+    "sources": ["https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit"],
+    "confidence": "medium"
+  }
+]

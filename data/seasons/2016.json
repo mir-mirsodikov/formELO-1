@@ -1,0 +1,152 @@
+{
+  "year": 2016,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "albert_park_2016",
+      "raceName": "Australian Grand Prix",
+      "date": "2016-03-20",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "bahrain_2016",
+      "raceName": "Bahrain Grand Prix",
+      "date": "2016-04-03",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "shanghai_2016",
+      "raceName": "Chinese Grand Prix",
+      "date": "2016-04-17",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "sochi_2016",
+      "raceName": "Russian Grand Prix",
+      "date": "2016-05-01",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "catalunya_2016",
+      "raceName": "Spanish Grand Prix",
+      "date": "2016-05-15",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "monaco_2016",
+      "raceName": "Monaco Grand Prix",
+      "date": "2016-05-29",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "villeneuve_2016",
+      "raceName": "Canadian Grand Prix",
+      "date": "2016-06-12",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "baku_2016",
+      "raceName": "European Grand Prix",
+      "date": "2016-06-19",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "red_bull_ring_2016",
+      "raceName": "Austrian Grand Prix",
+      "date": "2016-07-03",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "silverstone_2016",
+      "raceName": "British Grand Prix",
+      "date": "2016-07-10",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "hungaroring_2016",
+      "raceName": "Hungarian Grand Prix",
+      "date": "2016-07-24",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "hockenheimring_2016",
+      "raceName": "German Grand Prix",
+      "date": "2016-07-31",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "spa_2016",
+      "raceName": "Belgian Grand Prix",
+      "date": "2016-08-28",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "monza_2016",
+      "raceName": "Italian Grand Prix",
+      "date": "2016-09-04",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "marina_bay_2016",
+      "raceName": "Singapore Grand Prix",
+      "date": "2016-09-18",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "sepang_2016",
+      "raceName": "Malaysian Grand Prix",
+      "date": "2016-10-02",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "suzuka_2016",
+      "raceName": "Japanese Grand Prix",
+      "date": "2016-10-09",
+      "hasSprint": false
+    },
+    {
+      "round": 18,
+      "raceId": "americas_2016",
+      "raceName": "United States Grand Prix",
+      "date": "2016-10-23",
+      "hasSprint": false
+    },
+    {
+      "round": 19,
+      "raceId": "rodriguez_2016",
+      "raceName": "Mexican Grand Prix",
+      "date": "2016-10-30",
+      "hasSprint": false
+    },
+    {
+      "round": 20,
+      "raceId": "interlagos_2016",
+      "raceName": "Brazilian Grand Prix",
+      "date": "2016-11-13",
+      "hasSprint": false
+    },
+    {
+      "round": 21,
+      "raceId": "yas_marina_2016",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2016-11-27",
+      "hasSprint": false
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "year": 2015,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "albert_park_2015",
+      "raceName": "Australian Grand Prix",
+      "date": "2015-03-15",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "sepang_2015",
+      "raceName": "Malaysian Grand Prix",
+      "date": "2015-03-29",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "shanghai_2015",
+      "raceName": "Chinese Grand Prix",
+      "date": "2015-04-12",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "bahrain_2015",
+      "raceName": "Bahrain Grand Prix",
+      "date": "2015-04-19",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "catalunya_2015",
+      "raceName": "Spanish Grand Prix",
+      "date": "2015-05-10",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "monaco_2015",
+      "raceName": "Monaco Grand Prix",
+      "date": "2015-05-24",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "villeneuve_2015",
+      "raceName": "Canadian Grand Prix",
+      "date": "2015-06-07",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "red_bull_ring_2015",
+      "raceName": "Austrian Grand Prix",
+      "date": "2015-06-21",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "silverstone_2015",
+      "raceName": "British Grand Prix",
+      "date": "2015-07-05",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "hungaroring_2015",
+      "raceName": "Hungarian Grand Prix",
+      "date": "2015-07-26",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "spa_2015",
+      "raceName": "Belgian Grand Prix",
+      "date": "2015-08-23",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "monza_2015",
+      "raceName": "Italian Grand Prix",
+      "date": "2015-09-06",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "marina_bay_2015",
+      "raceName": "Singapore Grand Prix",
+      "date": "2015-09-20",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "suzuka_2015",
+      "raceName": "Japanese Grand Prix",
+      "date": "2015-09-27",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "sochi_2015",
+      "raceName": "Russian Grand Prix",
+      "date": "2015-10-11",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "americas_2015",
+      "raceName": "United States Grand Prix",
+      "date": "2015-10-25",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "rodriguez_2015",
+      "raceName": "Mexican Grand Prix",
+      "date": "2015-11-01",
+      "hasSprint": false
+    },
+    {
+      "round": 18,
+      "raceId": "interlagos_2015",
+      "raceName": "Brazilian Grand Prix",
+      "date": "2015-11-15",
+      "hasSprint": false
+    },
+    {
+      "round": 19,
+      "raceId": "yas_marina_2015",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2015-11-29",
+      "hasSprint": false
+    }
+  ]
+}

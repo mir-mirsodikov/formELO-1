@@ -1,0 +1,90 @@
+[
+  {
+    "circuitId": "catalunya",
+    "name": "Circuit de Barcelona-Catalunya",
+    "layout": "permanent",
+    "speedProfile": "medium",
+    "downforce": "high",
+    "overtaking": "hard",
+    "tags": ["long-straight", "fast-corners", "aero-dependent", "tyre-wear", "wind-sensitive"],
+    "sources": ["https://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "monaco",
+    "name": "Circuit de Monaco",
+    "layout": "street",
+    "speedProfile": "low-speed",
+    "downforce": "high",
+    "overtaking": "hard",
+    "tags": ["tight-corners", "narrow", "tunnel", "qualifying-critical", "walls", "hairpin"],
+    "sources": ["https://en.wikipedia.org/wiki/Circuit_de_Monaco"],
+    "confidence": "high"
+  },
+  {
+    "circuitId": "villeneuve",
+    "name": "Circuit Gilles Villeneuve",
+    "layout": "hybrid",
+    "speedProfile": "high-speed",
+    "downforce": "low",
+    "overtaking": "moderate",
+    "tags": ["stop-start", "long-straights", "heavy-braking", "chicanes", "park-road", "wall-of-champions"],
+    "sources": ["https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve"],
+    "confidence": "high"
+  },
+  {
+    "circuitId": "valencia",
+    "name": "Valencia Street Circuit",
+    "layout": "street",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "hard",
+    "tags": ["harbour", "long-straights", "walls", "traction-zones", "dusty", "swing-bridge"],
+    "sources": ["https://en.wikipedia.org/wiki/Valencia_Street_Circuit"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "istanbul",
+    "name": "Istanbul Park",
+    "layout": "permanent",
+    "speedProfile": "high-speed",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["flowing", "multi-apex-turn-8", "elevation", "tyre-wear", "anticlockwise", "bumpy"],
+    "sources": ["https://en.wikipedia.org/wiki/Istanbul_Park"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "hockenheimring",
+    "name": "Hockenheimring",
+    "layout": "permanent",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["stadium-section", "hairpin", "parabolika-straight", "stop-start", "tilke-redesign"],
+    "sources": ["https://en.wikipedia.org/wiki/Hockenheimring"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "nurburgring",
+    "name": "Nürburgring GP circuit",
+    "layout": "permanent",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["variable-weather", "elevation", "chicane-hairpin-mix", "old-school", "few-passing-zones"],
+    "sources": ["https://en.wikipedia.org/wiki/N%C3%BCrburgring"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "hungaroring",
+    "name": "Hungaroring",
+    "layout": "permanent",
+    "speedProfile": "technical",
+    "downforce": "high",
+    "overtaking": "hard",
+    "tags": ["twisty", "bumpy", "dusty", "hot", "tight-corners", "monaco-without-walls"],
+    "sources": ["https://en.wikipedia.org/wiki/Hungaroring"],
+    "confidence": "high"
+  }
+]

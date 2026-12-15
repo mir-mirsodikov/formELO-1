@@ -1,0 +1,159 @@
+{
+  "year": 2021,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "Bahrain Grand Prix_2021",
+      "raceName": "Bahrain Grand Prix",
+      "date": "2021-03-28",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "Emilia Romagna Grand Prix_2021",
+      "raceName": "Emilia Romagna Grand Prix",
+      "date": "2021-04-18",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "Portuguese Grand Prix_2021",
+      "raceName": "Portuguese Grand Prix",
+      "date": "2021-05-02",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "Spanish Grand Prix_2021",
+      "raceName": "Spanish Grand Prix",
+      "date": "2021-05-09",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "Monaco Grand Prix_2021",
+      "raceName": "Monaco Grand Prix",
+      "date": "2021-05-23",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "Azerbaijan Grand Prix_2021",
+      "raceName": "Azerbaijan Grand Prix",
+      "date": "2021-06-06",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "French Grand Prix_2021",
+      "raceName": "French Grand Prix",
+      "date": "2021-06-20",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "Styrian Grand Prix_2021",
+      "raceName": "Styrian Grand Prix",
+      "date": "2021-06-27",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "Austrian Grand Prix_2021",
+      "raceName": "Austrian Grand Prix",
+      "date": "2021-07-04",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "British Grand Prix_2021",
+      "raceName": "British Grand Prix",
+      "date": "2021-07-18",
+      "hasSprint": true
+    },
+    {
+      "round": 11,
+      "raceId": "Hungarian Grand Prix_2021",
+      "raceName": "Hungarian Grand Prix",
+      "date": "2021-08-01",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "Belgian Grand Prix_2021",
+      "raceName": "Belgian Grand Prix",
+      "date": "2021-08-29",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "Dutch Grand Prix_2021",
+      "raceName": "Dutch Grand Prix",
+      "date": "2021-09-05",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "Italian Grand Prix_2021",
+      "raceName": "Italian Grand Prix",
+      "date": "2021-09-12",
+      "hasSprint": true
+    },
+    {
+      "round": 15,
+      "raceId": "Russian Grand Prix_2021",
+      "raceName": "Russian Grand Prix",
+      "date": "2021-09-26",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "Turkish Grand Prix_2021",
+      "raceName": "Turkish Grand Prix",
+      "date": "2021-10-10",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "United States Grand Prix_2021",
+      "raceName": "United States Grand Prix",
+      "date": "2021-10-24",
+      "hasSprint": false
+    },
+    {
+      "round": 18,
+      "raceId": "Mexico City Grand Prix_2021",
+      "raceName": "Mexico City Grand Prix",
+      "date": "2021-11-07",
+      "hasSprint": false
+    },
+    {
+      "round": 19,
+      "raceId": "São Paulo Grand Prix_2021",
+      "raceName": "São Paulo Grand Prix",
+      "date": "2021-11-14",
+      "hasSprint": true
+    },
+    {
+      "round": 20,
+      "raceId": "Qatar Grand Prix_2021",
+      "raceName": "Qatar Grand Prix",
+      "date": "2021-11-21",
+      "hasSprint": false
+    },
+    {
+      "round": 21,
+      "raceId": "Saudi Arabian Grand Prix_2021",
+      "raceName": "Saudi Arabian Grand Prix",
+      "date": "2021-12-05",
+      "hasSprint": false
+    },
+    {
+      "round": 22,
+      "raceId": "Abu Dhabi Grand Prix_2021",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2021-12-12",
+      "hasSprint": false
+    }
+  ]
+}

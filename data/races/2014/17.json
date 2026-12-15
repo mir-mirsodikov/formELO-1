@@ -1,0 +1,353 @@
+{
+  "year": 2014,
+  "round": 17,
+  "raceId": "americas_2014",
+  "raceName": "United States Grand Prix",
+  "date": "2014-11-02",
+  "results": [
+    {
+      "driverId": "hamilton",
+      "driverName": "Lewis Hamilton",
+      "teamId": "mercedes",
+      "teamName": "Mercedes Formula 1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 1,
+      "gridPosition": 2,
+      "points": 25
+    },
+    {
+      "driverId": "rosberg",
+      "driverName": "Nico Rosberg",
+      "teamId": "mercedes",
+      "teamName": "Mercedes Formula 1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 2,
+      "gridPosition": 1,
+      "points": 18
+    },
+    {
+      "driverId": "ricciardo",
+      "driverName": "Daniel Ricciardo",
+      "teamId": "red_bull",
+      "teamName": "Red Bull Racing",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 3,
+      "gridPosition": 5,
+      "points": 15
+    },
+    {
+      "driverId": "massa",
+      "driverName": "Felipe Massa",
+      "teamId": "williams",
+      "teamName": "Williams Racing",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 4,
+      "gridPosition": 4,
+      "points": 12
+    },
+    {
+      "driverId": "bottas",
+      "driverName": "Valtteri Bottas",
+      "teamId": "williams",
+      "teamName": "Williams Racing",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 5,
+      "gridPosition": 3,
+      "points": 10
+    },
+    {
+      "driverId": "alonso",
+      "driverName": "Fernando Alonso",
+      "teamId": "ferrari",
+      "teamName": "Scuderia Ferrari",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 6,
+      "gridPosition": 6,
+      "points": 8
+    },
+    {
+      "driverId": "vettel",
+      "driverName": "Sebastian Vettel",
+      "teamId": "red_bull",
+      "teamName": "Red Bull Racing",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 7,
+      "gridPosition": 18,
+      "points": 6
+    },
+    {
+      "driverId": "kevin_magnussen",
+      "driverName": "Kevin Magnussen",
+      "teamId": "mclaren",
+      "teamName": "McLaren Formula 1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 8,
+      "gridPosition": 7,
+      "points": 4
+    },
+    {
+      "driverId": "maldonado",
+      "driverName": "Pastor Maldonado",
+      "teamId": "lotus_f1",
+      "teamName": "Lotus F1",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 9,
+      "gridPosition": 10,
+      "points": 2
+    },
+    {
+      "driverId": "vergne",
+      "driverName": "Jean-Éric Vergne",
+      "teamId": "toro_rosso",
+      "teamName": "Toro Rosso",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 10,
+      "gridPosition": 14,
+      "points": 1
+    },
+    {
+      "driverId": "grosjean",
+      "driverName": "Romain Grosjean",
+      "teamId": "lotus_f1",
+      "teamName": "Lotus F1",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 11,
+      "gridPosition": 16,
+      "points": 0
+    },
+    {
+      "driverId": "button",
+      "driverName": "Jenson Button",
+      "teamId": "mclaren",
+      "teamName": "McLaren Formula 1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 12,
+      "gridPosition": 12,
+      "points": 0
+    },
+    {
+      "driverId": "raikkonen",
+      "driverName": "Kimi Räikkönen",
+      "teamId": "ferrari",
+      "teamName": "Scuderia Ferrari",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 13,
+      "gridPosition": 8,
+      "points": 0
+    },
+    {
+      "driverId": "gutierrez",
+      "driverName": "Esteban Gutiérrez",
+      "teamId": "sauber",
+      "teamName": "Sauber F1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 14,
+      "gridPosition": 15,
+      "points": 0
+    },
+    {
+      "driverId": "kvyat",
+      "driverName": "Daniil Kvyat",
+      "teamId": "toro_rosso",
+      "teamName": "Toro Rosso",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 15,
+      "gridPosition": 17,
+      "points": 0
+    },
+    {
+      "driverId": "hulkenberg",
+      "driverName": "Nico Hulkenberg",
+      "teamId": "force_india",
+      "teamName": "Force India",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 16,
+      "gridPosition": 13,
+      "points": 0
+    },
+    {
+      "driverId": "perez",
+      "driverName": "Sergio Pérez",
+      "teamId": "force_india",
+      "teamName": "Force India",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 17,
+      "gridPosition": 11,
+      "points": 0
+    },
+    {
+      "driverId": "sutil",
+      "driverName": "Adrian Sutil",
+      "teamId": "sauber",
+      "teamName": "Sauber F1 Team",
+      "status": "classified",
+      "lapsDown": null,
+      "position": 18,
+      "gridPosition": 9,
+      "points": 0
+    }
+  ],
+  "qualifying": [
+    {
+      "driverId": "rosberg",
+      "teamId": "mercedes",
+      "q1": "1:38.303",
+      "q2": "1:36.290",
+      "q3": "1:36.067",
+      "gridPosition": 1
+    },
+    {
+      "driverId": "hamilton",
+      "teamId": "mercedes",
+      "q1": "1:37.196",
+      "q2": "1:37.287",
+      "q3": "1:36.443",
+      "gridPosition": 2
+    },
+    {
+      "driverId": "bottas",
+      "teamId": "williams",
+      "q1": "1:38.249",
+      "q2": "1:37.499",
+      "q3": "1:36.906",
+      "gridPosition": 3
+    },
+    {
+      "driverId": "massa",
+      "teamId": "williams",
+      "q1": "1:37.877",
+      "q2": "1:37.347",
+      "q3": "1:37.205",
+      "gridPosition": 4
+    },
+    {
+      "driverId": "ricciardo",
+      "teamId": "red_bull",
+      "q1": "1:38.814",
+      "q2": "1:37.873",
+      "q3": "1:37.244",
+      "gridPosition": 5
+    },
+    {
+      "driverId": "alonso",
+      "teamId": "ferrari",
+      "q1": "1:38.349",
+      "q2": "1:38.010",
+      "q3": "1:37.610",
+      "gridPosition": 6
+    },
+    {
+      "driverId": "button",
+      "teamId": "mclaren",
+      "q1": "1:38.574",
+      "q2": "1:38.024",
+      "q3": "1:37.655",
+      "gridPosition": 7
+    },
+    {
+      "driverId": "kevin_magnussen",
+      "teamId": "mclaren",
+      "q1": "1:38.557",
+      "q2": "1:38.047",
+      "q3": "1:37.706",
+      "gridPosition": 8
+    },
+    {
+      "driverId": "raikkonen",
+      "teamId": "ferrari",
+      "q1": "1:38.669",
+      "q2": "1:38.263",
+      "q3": "1:37.804",
+      "gridPosition": 9
+    },
+    {
+      "driverId": "sutil",
+      "teamId": "sauber",
+      "q1": "1:38.855",
+      "q2": "1:38.378",
+      "q3": "1:38.810",
+      "gridPosition": 10
+    },
+    {
+      "driverId": "maldonado",
+      "teamId": "lotus_f1",
+      "q1": "1:38.608",
+      "q2": "1:38.467",
+      "q3": null,
+      "gridPosition": 11
+    },
+    {
+      "driverId": "perez",
+      "teamId": "force_india",
+      "q1": "1:39.200",
+      "q2": "1:38.554",
+      "q3": null,
+      "gridPosition": 12
+    },
+    {
+      "driverId": "hulkenberg",
+      "teamId": "force_india",
+      "q1": "1:38.931",
+      "q2": "1:38.598",
+      "q3": null,
+      "gridPosition": 13
+    },
+    {
+      "driverId": "kvyat",
+      "teamId": "toro_rosso",
+      "q1": "1:38.936",
+      "q2": "1:38.699",
+      "q3": null,
+      "gridPosition": 14
+    },
+    {
+      "driverId": "vergne",
+      "teamId": "toro_rosso",
+      "q1": "1:39.250",
+      "q2": null,
+      "q3": null,
+      "gridPosition": 15
+    },
+    {
+      "driverId": "gutierrez",
+      "teamId": "sauber",
+      "q1": "1:39.555",
+      "q2": null,
+      "q3": null,
+      "gridPosition": 16
+    },
+    {
+      "driverId": "vettel",
+      "teamId": "red_bull",
+      "q1": "1:39.621",
+      "q2": null,
+      "q3": null,
+      "gridPosition": 17
+    },
+    {
+      "driverId": "grosjean",
+      "teamId": "lotus_f1",
+      "q1": "1:39.679",
+      "q2": null,
+      "q3": null,
+      "gridPosition": 18
+    }
+  ]
+}

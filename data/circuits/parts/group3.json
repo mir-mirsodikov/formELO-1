@@ -1,0 +1,90 @@
+[
+  {
+    "circuitId": "red_bull_ring",
+    "name": "Red Bull Ring (Spielberg)",
+    "layout": "permanent",
+    "speedProfile": "high-speed",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["short-lap", "few-corners", "elevation", "stop-start-straights", "heavy-braking"],
+    "sources": ["https://en.wikipedia.org/wiki/Red_Bull_Ring"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "ricard",
+    "name": "Circuit Paul Ricard",
+    "layout": "permanent",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["long-straights", "flat", "abrasive-runoff", "mistral-straight", "chicane"],
+    "sources": ["https://en.wikipedia.org/wiki/Circuit_Paul_Ricard"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "zandvoort",
+    "name": "Circuit Zandvoort",
+    "layout": "permanent",
+    "speedProfile": "technical",
+    "downforce": "high",
+    "overtaking": "hard",
+    "tags": ["banked-corners", "flowing", "elevation", "narrow", "sandy"],
+    "sources": ["https://en.wikipedia.org/wiki/Circuit_Zandvoort"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "imola",
+    "name": "Autodromo Enzo e Dino Ferrari (Imola)",
+    "layout": "permanent",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "hard",
+    "tags": ["old-school", "flowing", "elevation", "bumpy-kerbs", "narrow"],
+    "sources": ["https://en.wikipedia.org/wiki/Imola_Circuit"],
+    "confidence": "medium"
+  },
+  {
+    "circuitId": "silverstone",
+    "name": "Silverstone",
+    "layout": "permanent",
+    "speedProfile": "high-speed",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["flowing", "high-speed-corners", "esses", "airfield", "drs-zones"],
+    "sources": ["https://en.wikipedia.org/wiki/Silverstone_Circuit"],
+    "confidence": "high"
+  },
+  {
+    "circuitId": "spa",
+    "name": "Spa-Francorchamps",
+    "layout": "permanent",
+    "speedProfile": "high-speed",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["long-lap", "elevation", "long-straights", "changeable-weather", "eau-rouge"],
+    "sources": ["https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps"],
+    "confidence": "high"
+  },
+  {
+    "circuitId": "monza",
+    "name": "Monza",
+    "layout": "permanent",
+    "speedProfile": "high-speed",
+    "downforce": "low",
+    "overtaking": "moderate",
+    "tags": ["long-straights", "slipstream", "chicanes", "low-grip", "engine-heavy"],
+    "sources": ["https://en.wikipedia.org/wiki/Monza_Circuit"],
+    "confidence": "high"
+  },
+  {
+    "circuitId": "madring",
+    "name": "Madring (Madrid)",
+    "layout": "hybrid",
+    "speedProfile": "medium",
+    "downforce": "medium",
+    "overtaking": "moderate",
+    "tags": ["semi-street", "banked-corner", "tunnels", "mixed-fast-technical", "straight-mode-zones"],
+    "sources": ["https://en.wikipedia.org/wiki/Madring"],
+    "confidence": "low"
+  }
+]

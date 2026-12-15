@@ -1,0 +1,124 @@
+{
+  "year": 2020,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "Austrian Grand Prix_2020",
+      "raceName": "Austrian Grand Prix",
+      "date": "2020-07-05",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "Styrian Grand Prix_2020",
+      "raceName": "Styrian Grand Prix",
+      "date": "2020-07-12",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "Hungarian Grand Prix_2020",
+      "raceName": "Hungarian Grand Prix",
+      "date": "2020-07-19",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "British Grand Prix_2020",
+      "raceName": "British Grand Prix",
+      "date": "2020-08-02",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "70th Anniversary Grand Prix_2020",
+      "raceName": "70th Anniversary Grand Prix",
+      "date": "2020-08-09",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "Spanish Grand Prix_2020",
+      "raceName": "Spanish Grand Prix",
+      "date": "2020-08-16",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "Belgian Grand Prix_2020",
+      "raceName": "Belgian Grand Prix",
+      "date": "2020-08-30",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "Italian Grand Prix_2020",
+      "raceName": "Italian Grand Prix",
+      "date": "2020-09-06",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "Tuscan Grand Prix_2020",
+      "raceName": "Tuscan Grand Prix",
+      "date": "2020-09-13",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "Russian Grand Prix_2020",
+      "raceName": "Russian Grand Prix",
+      "date": "2020-09-27",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "Eifel Grand Prix_2020",
+      "raceName": "Eifel Grand Prix",
+      "date": "2020-10-11",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "Portuguese Grand Prix_2020",
+      "raceName": "Portuguese Grand Prix",
+      "date": "2020-10-25",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "Emilia Romagna Grand Prix_2020",
+      "raceName": "Emilia Romagna Grand Prix",
+      "date": "2020-11-01",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "Turkish Grand Prix_2020",
+      "raceName": "Turkish Grand Prix",
+      "date": "2020-11-15",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "Bahrain Grand Prix_2020",
+      "raceName": "Bahrain Grand Prix",
+      "date": "2020-11-29",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "Sakhir Grand Prix_2020",
+      "raceName": "Sakhir Grand Prix",
+      "date": "2020-12-06",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "Abu Dhabi Grand Prix_2020",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2020-12-13",
+      "hasSprint": false
+    }
+  ]
+}
