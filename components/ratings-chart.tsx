@@ -147,6 +147,8 @@ export function RatingsChart({
   rounds,
   noun,
   defaultFocus = [],
+  season: seasonProp,
+  hideSeasonPicker = false,
 }: {
   items: EntitySeries[];
   rounds: RoundInfo[];
@@ -154,6 +156,10 @@ export function RatingsChart({
   noun: string;
   /** Ids selected on load; empty shows everyone. */
   defaultFocus?: string[];
+  /** When set, the chart shows this season instead of its own picker's. */
+  season?: number;
+  /** Hide the built-in season picker (for a parent that supplies `season`). */
+  hideSeasonPicker?: boolean;
 }) {
   // Entities in focus; empty means show everyone.
   const [selected, setSelected] = useState<Set<string>>(
@@ -163,7 +169,16 @@ export function RatingsChart({
   const theme = useTheme();
 
   const seasons = useMemo(() => [...new Set(rounds.map((r) => r.year))].sort((a, b) => a - b), [rounds]);
-  const [season, setSeason] = useState(() => seasons[seasons.length - 1]);
+  const [seasonState, setSeason] = useState(() => seasons[seasons.length - 1]);
+  const season = seasonProp ?? seasonState;
+
+  // When the season changes (picker or parent), keep only entities who raced in it.
+  const [prevSeason, setPrevSeason] = useState(season);
+  if (prevSeason !== season) {
+    setPrevSeason(season);
+    const present = new Set(items.filter((d) => d.points.some((p) => p.year === season)).map((d) => d.id));
+    setSelected((prev) => new Set([...prev].filter((id) => present.has(id))));
+  }
   const seasonRounds = useMemo(() => rounds.filter((r) => r.year === season), [rounds, season]);
 
   // Only those who raced this season, with their rating at its end.
@@ -277,18 +292,12 @@ export function RatingsChart({
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-2">
-        {seasons.length > 1 && (
+        {seasons.length > 1 && !hideSeasonPicker && (
           <Select
             value={String(season)}
             onValueChange={(v) => {
               if (!v) return;
-              const next = Number(v);
-              setSeason(next);
-              // Keep only drivers who raced in the new season.
-              setSelected((prev) => {
-                const present = new Set(items.filter((d) => d.points.some((p) => p.year === next)).map((d) => d.id));
-                return new Set([...prev].filter((id) => present.has(id)));
-              });
+              setSeason(Number(v));
             }}
             items={[...seasons].reverse().map((y) => ({ value: String(y), label: String(y) }))}
           >
