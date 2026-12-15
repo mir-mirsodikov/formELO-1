@@ -7,10 +7,15 @@ how much from the car.
 Data comes from the [f1api.dev](https://f1api.dev/docs#description/introduction)
 API.
 
-> **Status:** early development. Nothing below is built yet; this describes the
-> plan.
+> **Status:** early development. Driver and team ELO ratings and a backtest are
+> now computed from the 2026 data and written to `data/derived`; the charts,
+> teammate comparisons and methodology page below are not built yet. The math is
+> in [`docs/elo-and-teammate-math.md`](docs/elo-and-teammate-math.md).
 
 ## What it will show
+
+Computed today: driver and team ELO ratings, plus a backtest that scores the
+model's race predictions. The rest of this list is still planned.
 
 1. **Driver and team ELO ratings**, tracked race by race over time, with
    uncertainty shown instead of bare numbers.

@@ -1,0 +1,4175 @@
+{
+  "params": {
+    "kDriver": 20,
+    "kTeam": 40,
+    "scale": 200,
+    "startYear": 2026
+  },
+  "coverage": {
+    "first": {
+      "year": 2026,
+      "round": 1
+    },
+    "last": {
+      "year": 2026,
+      "round": 23
+    },
+    "rounds": 23
+  },
+  "rounds": [
+    {
+      "year": 2026,
+      "round": 1,
+      "raceName": "Formula 1 Qatar Airways Australian Grand Prix",
+      "date": "2026-03-08"
+    },
+    {
+      "year": 2026,
+      "round": 2,
+      "raceName": "Formula 1 Heineken Chinese Grand Prix 2026",
+      "date": "2026-03-15"
+    },
+    {
+      "year": 2026,
+      "round": 3,
+      "raceName": "Formula 1 Aramco Japanese Grand Prix 2026",
+      "date": "2026-03-29"
+    },
+    {
+      "year": 2026,
+      "round": 4,
+      "raceName": "Formula 1 Crypto.com Miami Grand Prix 2026",
+      "date": "2026-05-03"
+    },
+    {
+      "year": 2026,
+      "round": 5,
+      "raceName": "Formula 1 Lenovo Grand Prix Du Canada 2026",
+      "date": "2026-05-24"
+    },
+    {
+      "year": 2026,
+      "round": 6,
+      "raceName": "Formula 1 Louis Vuitton Grand Prix de Monaco 2026",
+      "date": "2026-06-07"
+    },
+    {
+      "year": 2026,
+      "round": 7,
+      "raceName": "Formula 1 MSC Cruises Gran Premio de Barcelona-Catalunya 2026",
+      "date": "2026-06-14"
+    },
+    {
+      "year": 2026,
+      "round": 8,
+      "raceName": "Formula 1 Lenovo Austrian Grand Prix 2026",
+      "date": "2026-06-28"
+    },
+    {
+      "year": 2026,
+      "round": 9,
+      "raceName": "Formula 1 Pirelli British Grand Prix 2026",
+      "date": "2026-07-05"
+    },
+    {
+      "year": 2026,
+      "round": 10,
+      "raceName": "Formula 1 Belgian Grand Prix 2026",
+      "date": "2026-07-19"
+    },
+    {
+      "year": 2026,
+      "round": 11,
+      "raceName": "Formula 1 AWS Hungarian Grand Prix 2026",
+      "date": "2026-07-26"
+    },
+    {
+      "year": 2026,
+      "round": 12,
+      "raceName": "Formula 1 Heineken Dutch Grand Prix 2026",
+      "date": "2026-08-23"
+    },
+    {
+      "year": 2026,
+      "round": 13,
+      "raceName": "Formula 1 Pirelli Gran D'Italia 2026",
+      "date": "2026-09-06"
+    },
+    {
+      "year": 2026,
+      "round": 14,
+      "raceName": "Formula 1 Tag Heuer Gran Premio de España 2026",
+      "date": "2026-09-13"
+    },
+    {
+      "year": 2026,
+      "round": 15,
+      "raceName": "Formula 1 Qatar Airways Azerbaijan Grand Prix 2026",
+      "date": "2026-09-26"
+    },
+    {
+      "year": 2026,
+      "round": 16,
+      "raceName": "Formula 1 Gulf Air Bahrain Grand Prix in Malaysia 2026",
+      "date": "2026-10-04"
+    },
+    {
+      "year": 2026,
+      "round": 17,
+      "raceName": "Formula 1 Singapore Airlanes Singapore Grand Prix 2026",
+      "date": "2026-10-11"
+    },
+    {
+      "year": 2026,
+      "round": 18,
+      "raceName": "Formula 1 MSC Cruises United States Grand Prix 2026",
+      "date": "2026-10-25"
+    },
+    {
+      "year": 2026,
+      "round": 19,
+      "raceName": "Formula 1 Gran Premio de La Ciudad de México 2026",
+      "date": "2026-11-01"
+    },
+    {
+      "year": 2026,
+      "round": 20,
+      "raceName": "Formula 1 MSC Cruises Grande Premio de Sao Paulo 2026",
+      "date": "2026-11-08"
+    },
+    {
+      "year": 2026,
+      "round": 21,
+      "raceName": "Formula 1 Heineken Las Vegas Grand Prix 2026",
+      "date": "2026-11-22"
+    },
+    {
+      "year": 2026,
+      "round": 22,
+      "raceName": "Formula 1 Qatar Airways Qatar Grand Prix 2026",
+      "date": "2026-11-29"
+    },
+    {
+      "year": 2026,
+      "round": 23,
+      "raceName": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026",
+      "date": "2026-12-06"
+    }
+  ],
+  "drivers": {
+    "albon": {
+      "name": "Alex Albon",
+      "races": 22,
+      "final": 1486.95,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1501.58
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1499.12
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1498.71
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1493.8
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1497.98
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1495.02
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1496.99
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1495.02
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1495.78
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1496.49
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1496.21
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1494.51
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1497.41
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1493.27
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1491.46
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1489.97
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1490.93
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1491.84
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1494.13
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1488.22
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1487.82
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1486.95
+        }
+      ]
+    },
+    "alonso": {
+      "name": "Fernando Alonso",
+      "races": 23,
+      "final": 1514.13,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1498.95
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1499.01
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1500.73
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1501.65
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1499.41
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1503.97
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1503.76
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1504.75
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1504.99
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1505.7
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1504.96
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1509.96
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1509.49
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1510.73
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1510.26
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1511.72
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1513.57
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1512.5
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1511.95
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1515.96
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1514.33
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1513.73
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1514.13
+        }
+      ]
+    },
+    "antonelli": {
+      "name": "Andrea Kimi Antonelli",
+      "races": 23,
+      "final": 1521.98,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1499.47
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1500.09
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1501.52
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1502.86
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1511.52
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1516.15
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1507.45
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1506.1
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1499.6
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1509.15
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1510.58
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1510.53
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1510.51
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1511.94
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1509.51
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1517.67
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1519.75
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1522.23
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1522.72
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1521.3
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1522.82
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1522.37
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1521.98
+        }
+      ]
+    },
+    "bearman": {
+      "name": "Oliver Bearman",
+      "races": 23,
+      "final": 1497.77,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1502.11
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1507.27
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1501.36
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1502.23
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1504.01
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1498.78
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1496.23
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1497.4
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1498.02
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1499.56
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1498.15
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1498.25
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1498.82
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1496.5
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1496.2
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1496.87
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1497.5
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1494.3
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1489.67
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1491.35
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1492.94
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1495.41
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1497.77
+        }
+      ]
+    },
+    "bortoleto": {
+      "name": "Gabriel Bortoleto",
+      "races": 22,
+      "final": 1492.19,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1500.79
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1499.79
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1503.84
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1503.14
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1503.9
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1507.24
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1507.3
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1513.31
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1514.95
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1513.17
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1510.06
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1509.99
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1508.02
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1505.68
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1502.04
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1495.74
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1495.01
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1498.11
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1495.35
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1495.1
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1496.29
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1492.19
+        }
+      ]
+    },
+    "bottas": {
+      "name": "Valtteri Bottas",
+      "races": 23,
+      "final": 1489.76,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1498.42
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1499.69
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1498.76
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1497.88
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1499.66
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1497.54
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1495.53
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1495.76
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1495.02
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1496.7
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1496.86
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1494.62
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1494.39
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1495.83
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1493.63
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1492.71
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1492.06
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1491.43
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1489.87
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1488.6
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1490.47
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1490.36
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1489.76
+        }
+      ]
+    },
+    "camara": {
+      "name": "Rafael Camara",
+      "races": 4,
+      "final": 1491.91,
+      "series": [
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1498.32
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1496.73
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1494.26
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1491.91
+        }
+      ]
+    },
+    "colapinto": {
+      "name": "Franco Colapinto",
+      "races": 23,
+      "final": 1491.18,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1497.89
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1495.67
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1491.64
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1498.56
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1499.6
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1496.29
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1496.03
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1495.3
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1496.05
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1496.74
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1495.5
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1493.84
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1493.22
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1495.97
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1496.18
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1497.81
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1493.17
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1488.28
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1489.83
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1490.82
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1490.79
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1491.73
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1491.18
+        }
+      ]
+    },
+    "gasly": {
+      "name": "Pierre Gasly",
+      "races": 23,
+      "final": 1508.82,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1502.11
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1504.33
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1508.36
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1501.44
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1500.4
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1503.71
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1503.97
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1504.7
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1503.95
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1503.26
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1504.5
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1506.16
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1506.78
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1504.03
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1503.82
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1502.19
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1506.83
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1511.72
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1510.17
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1509.18
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1509.21
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1508.27
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1508.82
+        }
+      ]
+    },
+    "hadjar": {
+      "name": "Isack Hadjar",
+      "races": 20,
+      "final": 1478.72,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1493.16
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1498.87
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1497.03
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1489.82
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1489.46
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1497.93
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1497.1
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1495.36
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1502.76
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1501.18
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1499.21
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1498.82
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1497.01
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1492.9
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1491.84
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1488.44
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1488.5
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1482.36
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1481.24
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1478.72
+        }
+      ]
+    },
+    "hamilton": {
+      "name": "Lewis Hamilton",
+      "races": 23,
+      "final": 1506.88,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1499.47
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1500.09
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1498.66
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1499.69
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1500.66
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1508.96
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1516.8
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1517.32
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1515.45
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1513.72
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1512.57
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1512.45
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1519.02
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1510.25
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1508.8
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1508.85
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1506.53
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1505.28
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1506.01
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1505.28
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1506.49
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1506.68
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1506.88
+        }
+      ]
+    },
+    "hirakawa": {
+      "name": "Ryo Hirakawa",
+      "races": 1,
+      "final": 1504.62,
+      "series": [
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1504.62
+        }
+      ]
+    },
+    "hulkenberg": {
+      "name": "Nico Hulkenberg",
+      "races": 22,
+      "final": 1507.66,
+      "series": [
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1499.06
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1500.06
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1496
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1496.71
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1495.94
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1492.6
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1492.54
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1486.53
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1484.9
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1486.68
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1489.78
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1489.86
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1491.83
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1494.16
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1497.8
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1504.1
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1504.84
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1501.73
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1504.5
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1504.74
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1503.55
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1507.66
+        }
+      ]
+    },
+    "lawson": {
+      "name": "Liam Lawson",
+      "races": 23,
+      "final": 1524.71,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1497.37
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1500.47
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1502.82
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1499.56
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1505.54
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1505.69
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1505.84
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1505.98
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1506.12
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1504.35
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1505.06
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1511.14
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1505.47
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1503.43
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1500.91
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1502.34
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1506.07
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1507.22
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1513.09
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1514.37
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1517.03
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1521.94
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1524.71
+        }
+      ]
+    },
+    "leclerc": {
+      "name": "Charles Leclerc",
+      "races": 23,
+      "final": 1493.12,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1500.53
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1499.91
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1501.34
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1500.31
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1499.34
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1491.04
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1483.2
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1482.68
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1484.55
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1486.28
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1487.43
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1487.55
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1480.98
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1489.75
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1491.2
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1491.15
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1493.47
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1494.72
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1493.99
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1494.72
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1493.51
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1493.32
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1493.12
+        }
+      ]
+    },
+    "lindblad": {
+      "name": "Arvid Lindblad",
+      "races": 23,
+      "final": 1476.91,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1502.63
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1499.53
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1497.18
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1500.44
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1494.46
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1494.31
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1494.16
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1494.02
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1493.88
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1495.65
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1494.94
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1494.6
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1495.71
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1498.19
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1500.71
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1499.28
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1495.55
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1494.4
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1488.53
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1487.25
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1484.58
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1479.68
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1476.91
+        }
+      ]
+    },
+    "max_verstappen": {
+      "name": "Max Verstappen",
+      "races": 23,
+      "final": 1522.9,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1506.84
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1501.13
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1502.97
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1510.18
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1510.54
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1502.07
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1502.9
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1504.64
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1497.24
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1498.82
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1500.79
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1494.71
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1500.38
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1502.41
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1502.81
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1504.62
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1508.72
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1509.78
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1513.19
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1513.12
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1519.27
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1520.39
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1522.9
+        }
+      ]
+    },
+    "norris": {
+      "name": "Lando Norris",
+      "races": 22,
+      "final": 1507.83,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1502.89
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1501.38
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1501.86
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1497.79
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1490.62
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1492.19
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1491.28
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1495.16
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1494.55
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1504.43
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1506.66
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1506.87
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1508.98
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1505.76
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1504.12
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1504.46
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1505.27
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1508.9
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1510.93
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1510.98
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1509.61
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1507.83
+        }
+      ]
+    },
+    "ocon": {
+      "name": "Esteban Ocon",
+      "races": 18,
+      "final": 1505.7,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1497.89
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1492.73
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1498.64
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1497.77
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1495.99
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1501.22
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1503.77
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1502.6
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1501.98
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1500.44
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1501.85
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1501.75
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1501.18
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1503.5
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1503.8
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1503.13
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1502.5
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1505.7
+        }
+      ]
+    },
+    "perez": {
+      "name": "Sergio Pérez",
+      "races": 23,
+      "final": 1510.24,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1501.58
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1500.31
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1501.24
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1502.12
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1500.34
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1502.46
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1504.47
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1504.24
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1504.98
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1503.3
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1503.14
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1505.38
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1505.61
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1504.17
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1506.37
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1507.29
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1507.94
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1508.57
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1510.13
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1511.4
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1509.53
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1509.64
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1510.24
+        }
+      ]
+    },
+    "piastri": {
+      "name": "Oscar Piastri",
+      "races": 21,
+      "final": 1495.06,
+      "series": [
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1501.51
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1501.03
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1505.11
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1512.28
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1510.71
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1511.62
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1507.73
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1508.35
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1498.46
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1496.24
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1496.03
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1493.91
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1497.13
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1498.78
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1498.43
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1497.63
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1494
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1491.96
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1491.92
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1493.28
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1495.06
+        }
+      ]
+    },
+    "russell": {
+      "name": "George Russell",
+      "races": 23,
+      "final": 1478.02,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1500.53
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1499.91
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1498.48
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1497.14
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1488.48
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1483.85
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1492.55
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1493.9
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1500.4
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1490.85
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1489.42
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1489.47
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1489.49
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1488.06
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1490.49
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1482.33
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1480.25
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1477.77
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1477.28
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1478.7
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1477.18
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1477.63
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1478.02
+        }
+      ]
+    },
+    "sainz": {
+      "name": "Carlos Sainz",
+      "races": 23,
+      "final": 1513.57,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1498.42
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1498.94
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1501.4
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1501.81
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1506.72
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1502.54
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1505.5
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1503.53
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1505.5
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1504.74
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1504.03
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1504.31
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1506.01
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1503.1
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1507.25
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1509.06
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1510.54
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1509.59
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1508.68
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1506.39
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1512.3
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1512.7
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1513.57
+        }
+      ]
+    },
+    "stroll": {
+      "name": "Lance Stroll",
+      "races": 23,
+      "final": 1485.87,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1501.05
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1500.99
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1499.27
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1498.35
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1500.59
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1496.03
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1496.24
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1495.25
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1495.01
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1494.3
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1495.04
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1490.04
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1490.51
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1489.27
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1489.74
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1488.28
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1486.43
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1487.5
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1488.05
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1484.04
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1485.67
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1486.27
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1485.87
+        }
+      ]
+    },
+    "tsunoda": {
+      "name": "Yuki Tsunoda",
+      "races": 3,
+      "final": 1496.76,
+      "series": [
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1500.34
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1499.23
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1496.76
+        }
+      ]
+    }
+  },
+  "teams": {
+    "alpine": {
+      "name": "Alpine F1 Team",
+      "races": 23,
+      "final": 1487.54,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1496.84
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1500.7
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1500.63
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1496.28
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1505.29
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1506.58
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1513.45
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1507.16
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1510.18
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1510.97
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1505.99
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1504.43
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1510.64
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1513.36
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1497.74
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1492.33
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1484.63
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1478.66
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1472.27
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1471.22
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1485.46
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1483.07
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1487.54
+        }
+      ]
+    },
+    "aston_martin": {
+      "name": "Aston Martin F1 Team",
+      "races": 23,
+      "final": 1391.52,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1484.21
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1468.42
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1456.45
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1452.92
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1447.35
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1447.13
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1439.79
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1431.76
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1425.87
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1417.65
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1422.51
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1424.94
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1414.66
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1409.55
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1404.37
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1416.75
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1411.81
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1412.92
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1405.21
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1404.27
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1400.9
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1392.09
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1391.52
+        }
+      ]
+    },
+    "audi": {
+      "name": "Audi Revolut F1 Team",
+      "races": 23,
+      "final": 1480.43,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1501.58
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1499.69
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1498.8
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1489.91
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1489.19
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1489.51
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1484.56
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1486.37
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1481.75
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1485.73
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1490.22
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1493.25
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1494.02
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1494.72
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1492.52
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1487.67
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1483.33
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1484.17
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1486.75
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1485.2
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1486.64
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1488.9
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1480.43
+        }
+      ]
+    },
+    "cadillac": {
+      "name": "Cadillac Formula 1 Team",
+      "races": 23,
+      "final": 1369.84,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1485.26
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1476.4
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1466.83
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1460.24
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1452.91
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1447.32
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1444.24
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1433.37
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1433.99
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1425.92
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1415.72
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1413.06
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1408.66
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1403.15
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1403.3
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1396.26
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1394.06
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1388.13
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1386.33
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1381.24
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1376.9
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1374.78
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1369.84
+        }
+      ]
+    },
+    "ferrari": {
+      "name": "Scuderia Ferrari",
+      "races": 23,
+      "final": 1593.16,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1514.74
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1527.01
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1537.17
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1541.43
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1552.86
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1548.32
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1546.18
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1550.54
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1563.09
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1572.49
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1578.18
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1583.39
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1571.04
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1562.34
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1568.34
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1576.62
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1583.2
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1591.16
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1598.49
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1594.78
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1591.49
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1592.31
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1593.16
+        }
+      ]
+    },
+    "haas": {
+      "name": "Haas F1 Team",
+      "races": 23,
+      "final": 1451.06,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1503.16
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1502.72
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1494.31
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1494.04
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1493.79
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1489.28
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1482.43
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1477.81
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1478.44
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1473.27
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1464.84
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1452.52
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1450
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1451.51
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1462.37
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1460.67
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1462.93
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1455.38
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1453.52
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1445.3
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1445.42
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1447.42
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1451.06
+        }
+      ]
+    },
+    "mclaren": {
+      "name": "McLaren Formula 1 Team",
+      "races": 22,
+      "final": 1595.16,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1505.79
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1520.18
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1534.8
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1523.48
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1520.13
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1531.93
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1539.58
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1542.65
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1548.28
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1543.86
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1554.24
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1561.7
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1566.57
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1551.06
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1553.27
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1561
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1565.18
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1563.3
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1572.11
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1582.11
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1588.38
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1595.16
+        }
+      ]
+    },
+    "mercedes": {
+      "name": "Mercedes Formula 1 Team",
+      "races": 23,
+      "final": 1619.21,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1518.95
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1535.42
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1548.41
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1559.99
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1555.62
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1558.89
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1554.71
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1566.7
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1565.16
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1559.07
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1565.12
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1575.4
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1586.65
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1594.07
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1600.93
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1591.97
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1593.39
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1597.64
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1601.64
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1605.36
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1605.07
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1614.36
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1619.21
+        }
+      ]
+    },
+    "rb": {
+      "name": "RB F1 Team",
+      "races": 23,
+      "final": 1487.67,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1500
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1499.94
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1499.97
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1489.03
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1486.97
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1499.92
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1503.75
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1507.15
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1515.89
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1516.04
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1519.07
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1517.3
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1520.49
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1518.61
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1520.44
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1523.97
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1522.38
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1521.92
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1515.79
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1518.83
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1505.4
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1498.09
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1487.67
+        }
+      ]
+    },
+    "red_bull": {
+      "name": "Red Bull Racing",
+      "races": 23,
+      "final": 1597.71,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1495.79
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1489.18
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1493.34
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1491.76
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1507
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1506.68
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1518.29
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1530.49
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1525.18
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1535.73
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1546.13
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1537.07
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1538.52
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1548.45
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1560.51
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1570.41
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1574.64
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1580.44
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1584.85
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1593.68
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1591.39
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1593.14
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1597.71
+        }
+      ]
+    },
+    "williams": {
+      "name": "Williams Racing",
+      "races": 23,
+      "final": 1426.69,
+      "series": [
+        {
+          "year": 2026,
+          "round": 1,
+          "rating": 1493.68
+        },
+        {
+          "year": 2026,
+          "round": 2,
+          "rating": 1494.72
+        },
+        {
+          "year": 2026,
+          "round": 3,
+          "rating": 1483.91
+        },
+        {
+          "year": 2026,
+          "round": 4,
+          "rating": 1489.59
+        },
+        {
+          "year": 2026,
+          "round": 5,
+          "rating": 1485.54
+        },
+        {
+          "year": 2026,
+          "round": 6,
+          "rating": 1486.24
+        },
+        {
+          "year": 2026,
+          "round": 7,
+          "rating": 1480.67
+        },
+        {
+          "year": 2026,
+          "round": 8,
+          "rating": 1469.08
+        },
+        {
+          "year": 2026,
+          "round": 9,
+          "rating": 1457.79
+        },
+        {
+          "year": 2026,
+          "round": 10,
+          "rating": 1454.84
+        },
+        {
+          "year": 2026,
+          "round": 11,
+          "rating": 1448.36
+        },
+        {
+          "year": 2026,
+          "round": 12,
+          "rating": 1444.4
+        },
+        {
+          "year": 2026,
+          "round": 13,
+          "rating": 1443.63
+        },
+        {
+          "year": 2026,
+          "round": 14,
+          "rating": 1437.66
+        },
+        {
+          "year": 2026,
+          "round": 15,
+          "rating": 1438.43
+        },
+        {
+          "year": 2026,
+          "round": 16,
+          "rating": 1430.05
+        },
+        {
+          "year": 2026,
+          "round": 17,
+          "rating": 1428.63
+        },
+        {
+          "year": 2026,
+          "round": 18,
+          "rating": 1424.39
+        },
+        {
+          "year": 2026,
+          "round": 19,
+          "rating": 1431.83
+        },
+        {
+          "year": 2026,
+          "round": 20,
+          "rating": 1428.02
+        },
+        {
+          "year": 2026,
+          "round": 21,
+          "rating": 1429.23
+        },
+        {
+          "year": 2026,
+          "round": 22,
+          "rating": 1427.45
+        },
+        {
+          "year": 2026,
+          "round": 23,
+          "rating": 1426.69
+        }
+      ]
+    }
+  }
+}
