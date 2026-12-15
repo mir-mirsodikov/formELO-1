@@ -1,7 +1,11 @@
-import { readFile } from "node:fs/promises";
+import Link from "next/link";
+import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { DriverTable, type DriverRow } from "@/components/driver-table";
 import { TeammateH2H, type TeamH2H } from "@/components/teammate-h2h";
+import { MostImproved, type SeasonRow } from "@/components/most-improved";
+import { seasonImprovement, START_RATING } from "@/lib/ratings/improvement";
+import { seasonTeams, type RaceTeams } from "@/lib/ratings/season-teams";
 import { RatingsChart, type EntitySeries, type RoundInfo } from "@/components/ratings-chart";
 
 type Entity = {
@@ -16,9 +20,6 @@ type RatingsFile = {
   drivers: Record<string, Entity>;
   teams: Record<string, Entity>;
 };
-
-/** Every driver enters at this rating; the model has no other starting point. */
-const START_RATING = 1500;
 
 const toSeries = (rows: Record<string, Entity>, short: (name: string) => string): EntitySeries[] =>
   Object.entries(rows).map(([id, d]) => ({
@@ -80,8 +81,36 @@ async function loadRatings() {
       trajectory: [START_RATING, ...allRounds.map((r) => byRound.get(`${r.year}-${r.round}`) ?? null)],
     };
   });
+  // Team per driver per season comes from the race files of seasons that are rated.
+  const years = [...new Set(allRounds.map((r) => r.year))].sort((a, b) => a - b);
+  const firstYear = years[0];
+  const raceDir = path.join(process.cwd(), "data/races");
+  const raceFiles = (
+    await Promise.all(
+      years.map(async (y) => (await readdir(path.join(raceDir, String(y)))).filter((f) => f.endsWith(".json")).map((f) => path.join(raceDir, String(y), f))),
+    )
+  ).flat();
+  const races = await Promise.all(
+    raceFiles.map(async (f) => JSON.parse(await readFile(f, "utf8")) as RaceTeams),
+  );
+  const teamBySeason = seasonTeams(races);
+  const inputs = Object.entries(data.drivers).map(([id, d]) => ({
+    id,
+    name: d.name,
+    color: d.color,
+    series: d.series,
+  }));
+  const rowsBySeason: Record<number, SeasonRow[]> = {};
+  for (const y of years) {
+    rowsBySeason[y] = seasonImprovement(inputs, y, firstYear).map((r) => {
+      const team = teamBySeason.get(`${y}:${r.id}`);
+      return { ...r, team: team ? teamShort(team) : "" };
+    });
+  }
   return {
     allRounds,
+    years,
+    rowsBySeason,
     driverRows,
     drivers: toSeries(data.drivers, surname),
     teams: toSeries(data.teams, teamShort),
@@ -90,13 +119,17 @@ async function loadRatings() {
 }
 
 export default async function Home() {
-  const { allRounds, driverRows, drivers, teams, teamH2H } = await loadRatings();
+  const { allRounds, years, rowsBySeason, driverRows, drivers, teams, teamH2H } = await loadRatings();
   return (
     <main className="mx-auto w-full max-w-5xl flex-1 space-y-14 px-4 py-10 sm:px-6">
       <header className="space-y-1">
         <h1 className="text-4xl font-semibold tracking-tight">FormELO 1</h1>
         <p className="text-muted-foreground">
-          Elo ratings for Formula 1 drivers and teams, and how teammates stack up.
+          Elo ratings for Formula 1 drivers and teams, and how teammates stack up.{" "}
+          <Link href="/methodology" className="underline underline-offset-4">
+            How the numbers work
+          </Link>
+          .
         </p>
       </header>
       <section className="space-y-1">
@@ -119,6 +152,16 @@ export default async function Home() {
           Ranked by peak rating, with the race it came after. Active drivers are highlighted yellow.
         </p>
         <DriverTable rows={driverRows} />
+      </section>
+      <section className="space-y-1">
+        <h2 className="text-2xl font-semibold tracking-tight">Most improved</h2>
+        <p className="mb-6 text-sm text-muted-foreground">
+          How far each driver&apos;s rating moved over a season. Ratings are relative to teammates,
+          so a gain can reflect a teammate leaving rather than the driver getting faster. Rookies
+          (a first season in the data) start at 1500. Drivers need at least 5 races in the season
+          to be listed.
+        </p>
+        <MostImproved seasons={years} rowsBySeason={rowsBySeason} items={drivers} rounds={allRounds} />
       </section>
       <section className="space-y-1">
         <h2 className="text-2xl font-semibold tracking-tight">Team Elo ratings</h2>
