@@ -1,0 +1,138 @@
+{
+  "year": 2010,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "bahrain_2010",
+      "raceName": "Bahrain Grand Prix",
+      "date": "2010-03-14",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "albert_park_2010",
+      "raceName": "Australian Grand Prix",
+      "date": "2010-03-28",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "sepang_2010",
+      "raceName": "Malaysian Grand Prix",
+      "date": "2010-04-04",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "shanghai_2010",
+      "raceName": "Chinese Grand Prix",
+      "date": "2010-04-18",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "catalunya_2010",
+      "raceName": "Spanish Grand Prix",
+      "date": "2010-05-09",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "monaco_2010",
+      "raceName": "Monaco Grand Prix",
+      "date": "2010-05-16",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "istanbul_2010",
+      "raceName": "Turkish Grand Prix",
+      "date": "2010-05-30",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "villeneuve_2010",
+      "raceName": "Canadian Grand Prix",
+      "date": "2010-06-13",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "valencia_2010",
+      "raceName": "European Grand Prix",
+      "date": "2010-06-27",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "silverstone_2010",
+      "raceName": "British Grand Prix",
+      "date": "2010-07-11",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "hockenheimring_2010",
+      "raceName": "German Grand Prix",
+      "date": "2010-07-25",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "hungaroring_2010",
+      "raceName": "Hungarian Grand Prix",
+      "date": "2010-08-01",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "spa_2010",
+      "raceName": "Belgian Grand Prix",
+      "date": "2010-08-29",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "monza_2010",
+      "raceName": "Italian Grand Prix",
+      "date": "2010-09-12",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "marina_bay_2010",
+      "raceName": "Singapore Grand Prix",
+      "date": "2010-09-26",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "suzuka_2010",
+      "raceName": "Japanese Grand Prix",
+      "date": "2010-10-10",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "yeongam_2010",
+      "raceName": "Korean Grand Prix",
+      "date": "2010-10-24",
+      "hasSprint": false
+    },
+    {
+      "round": 18,
+      "raceId": "interlagos_2010",
+      "raceName": "Brazilian Grand Prix",
+      "date": "2010-11-07",
+      "hasSprint": false
+    },
+    {
+      "round": 19,
+      "raceId": "yas_marina_2010",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2010-11-14",
+      "hasSprint": false
+    }
+  ]
+}

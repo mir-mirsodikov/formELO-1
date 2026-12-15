@@ -1,0 +1,138 @@
+{
+  "year": 2013,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "albert_park_2013",
+      "raceName": "Australian Grand Prix",
+      "date": "2013-03-17",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "sepang_2013",
+      "raceName": "Malaysian Grand Prix",
+      "date": "2013-03-24",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "shanghai_2013",
+      "raceName": "Chinese Grand Prix",
+      "date": "2013-04-14",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "bahrain_2013",
+      "raceName": "Bahrain Grand Prix",
+      "date": "2013-04-21",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "catalunya_2013",
+      "raceName": "Spanish Grand Prix",
+      "date": "2013-05-12",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "monaco_2013",
+      "raceName": "Monaco Grand Prix",
+      "date": "2013-05-26",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "villeneuve_2013",
+      "raceName": "Canadian Grand Prix",
+      "date": "2013-06-09",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "silverstone_2013",
+      "raceName": "British Grand Prix",
+      "date": "2013-06-30",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "nurburgring_2013",
+      "raceName": "German Grand Prix",
+      "date": "2013-07-07",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "hungaroring_2013",
+      "raceName": "Hungarian Grand Prix",
+      "date": "2013-07-28",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "spa_2013",
+      "raceName": "Belgian Grand Prix",
+      "date": "2013-08-25",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "monza_2013",
+      "raceName": "Italian Grand Prix",
+      "date": "2013-09-08",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "marina_bay_2013",
+      "raceName": "Singapore Grand Prix",
+      "date": "2013-09-22",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "yeongam_2013",
+      "raceName": "Korean Grand Prix",
+      "date": "2013-10-06",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "suzuka_2013",
+      "raceName": "Japanese Grand Prix",
+      "date": "2013-10-13",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "buddh_2013",
+      "raceName": "Indian Grand Prix",
+      "date": "2013-10-27",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "yas_marina_2013",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2013-11-03",
+      "hasSprint": false
+    },
+    {
+      "round": 18,
+      "raceId": "americas_2013",
+      "raceName": "United States Grand Prix",
+      "date": "2013-11-17",
+      "hasSprint": false
+    },
+    {
+      "round": 19,
+      "raceId": "interlagos_2013",
+      "raceName": "Brazilian Grand Prix",
+      "date": "2013-11-24",
+      "hasSprint": false
+    }
+  ]
+}

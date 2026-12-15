@@ -47,8 +47,6 @@ async function loadRatings() {
   const data = JSON.parse(raw) as RatingsFile;
   const allRounds: RoundInfo[] = data.rounds.map(({ year, round, raceName }) => ({ year, round, raceName }));
   const latestYear = Math.max(...allRounds.map((r) => r.year));
-  // The table covers the latest season; the charts let you pick any.
-  const rounds = allRounds.filter((r) => r.year === latestYear);
   const mates = JSON.parse(
     await readFile(path.join(process.cwd(), "data/derived/teammates.json"), "utf8"),
   ) as TeammatesFile;
@@ -56,30 +54,25 @@ async function loadRatings() {
   const teamH2H: TeamH2H[] = Object.entries(mates.teams)
     .map(([id, t]) => ({ id, name: teamShort(t.name), color: t.color, pairs: t.pairs }))
     .sort((a, b) => (data.teams[b.id]?.final ?? 0) - (data.teams[a.id]?.final ?? 0));
-  const driverRows: DriverRow[] = Object.entries(data.drivers).flatMap(([id, d]) => {
-    const thisSeason = d.series.filter((p) => p.year === latestYear);
-    if (thisSeason.length === 0) return [];
-    // Rating entering the season: their last rating before it, or the 1500 they debut at.
-    const before = d.series.filter((p) => p.year < latestYear).at(-1)?.rating ?? START_RATING;
-    const byRound = new Map(thisSeason.map((p) => [p.round, p.rating]));
+  // Every driver in the data. Active means they raced in the latest season.
+  const driverRows: DriverRow[] = Object.entries(data.drivers).map(([id, d]) => {
+    // Key by season and round, so rounds from different seasons never collide.
+    const byRound = new Map(d.series.map((p) => [`${p.year}-${p.round}`, p.rating]));
     const team = d.teamId ? data.teams[d.teamId]?.name : undefined;
-    return [
-      {
-        id,
-        name: d.name,
-        team: team ? teamShort(team) : "",
-        color: d.color,
-        races: thisSeason.length,
-        start: before,
-        final: d.final,
-        trajectory: [before, ...rounds.map((r) => byRound.get(r.round) ?? null)],
-      },
-    ];
+    return {
+      id,
+      name: d.name,
+      team: team ? teamShort(team) : "",
+      color: d.color,
+      races: d.series.length,
+      start: START_RATING,
+      final: d.final,
+      active: d.series.some((p) => p.year === latestYear),
+      trajectory: [START_RATING, ...allRounds.map((r) => byRound.get(`${r.year}-${r.round}`) ?? null)],
+    };
   });
   return {
-    rounds,
     allRounds,
-    latestYear,
     driverRows,
     drivers: toSeries(data.drivers, surname),
     teams: toSeries(data.teams, teamShort),
@@ -88,7 +81,7 @@ async function loadRatings() {
 }
 
 export default async function Home() {
-  const { rounds, allRounds, latestYear, driverRows, drivers, teams, teamH2H } = await loadRatings();
+  const { allRounds, driverRows, drivers, teams, teamH2H } = await loadRatings();
   return (
     <main className="mx-auto w-full max-w-5xl flex-1 space-y-14 px-4 py-10 sm:px-6">
       <header className="space-y-1">
@@ -112,11 +105,9 @@ export default async function Home() {
         />
       </section>
       <section className="space-y-1">
-        <h2 className="text-2xl font-semibold tracking-tight">All drivers, {latestYear}</h2>
+        <h2 className="text-2xl font-semibold tracking-tight">Lifetime leaderboard</h2>
         <p className="mb-6 text-sm text-muted-foreground">
-          Every driver, whatever the chart above shows. Change is the move from the 1500 everyone
-          enters the season with; the line traces each driver from there through all{" "}
-          {rounds.length} rounds.
+          Career rankings since 1950. Active drivers are highlighted yellow.
         </p>
         <DriverTable rows={driverRows} />
       </section>

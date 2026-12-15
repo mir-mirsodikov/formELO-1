@@ -1,0 +1,138 @@
+{
+  "year": 2014,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "albert_park_2014",
+      "raceName": "Australian Grand Prix",
+      "date": "2014-03-16",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "sepang_2014",
+      "raceName": "Malaysian Grand Prix",
+      "date": "2014-03-30",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "bahrain_2014",
+      "raceName": "Bahrain Grand Prix",
+      "date": "2014-04-06",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "shanghai_2014",
+      "raceName": "Chinese Grand Prix",
+      "date": "2014-04-20",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "catalunya_2014",
+      "raceName": "Spanish Grand Prix",
+      "date": "2014-05-11",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "monaco_2014",
+      "raceName": "Monaco Grand Prix",
+      "date": "2014-05-25",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "villeneuve_2014",
+      "raceName": "Canadian Grand Prix",
+      "date": "2014-06-08",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "red_bull_ring_2014",
+      "raceName": "Austrian Grand Prix",
+      "date": "2014-06-22",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "silverstone_2014",
+      "raceName": "British Grand Prix",
+      "date": "2014-07-06",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "hockenheimring_2014",
+      "raceName": "German Grand Prix",
+      "date": "2014-07-20",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "hungaroring_2014",
+      "raceName": "Hungarian Grand Prix",
+      "date": "2014-07-27",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "spa_2014",
+      "raceName": "Belgian Grand Prix",
+      "date": "2014-08-24",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "monza_2014",
+      "raceName": "Italian Grand Prix",
+      "date": "2014-09-07",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "marina_bay_2014",
+      "raceName": "Singapore Grand Prix",
+      "date": "2014-09-21",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "suzuka_2014",
+      "raceName": "Japanese Grand Prix",
+      "date": "2014-10-05",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "sochi_2014",
+      "raceName": "Russian Grand Prix",
+      "date": "2014-10-12",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "americas_2014",
+      "raceName": "United States Grand Prix",
+      "date": "2014-11-02",
+      "hasSprint": false
+    },
+    {
+      "round": 18,
+      "raceId": "interlagos_2014",
+      "raceName": "Brazilian Grand Prix",
+      "date": "2014-11-09",
+      "hasSprint": false
+    },
+    {
+      "round": 19,
+      "raceId": "yas_marina_2014",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2014-11-23",
+      "hasSprint": false
+    }
+  ]
+}

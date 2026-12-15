@@ -13,10 +13,13 @@ export type DriverRow = {
   team: string;
   color: string;
   races: number;
-  /** Rating on entering the season; the baseline for Change and the sparkline. */
+  /** Rating a driver debuts at; the baseline for Change and the sparkline. */
   start: number;
+  /** Rating after their last race on record. */
   final: number;
-  /** One value per round of the season, null where the driver did not race. */
+  /** Raced in the latest season, so still driving. */
+  active: boolean;
+  /** One value per round on record, null where the driver did not race. */
   trajectory: (number | null)[];
 };
 
@@ -132,7 +135,12 @@ export function DriverTable({ rows }: { rows: DriverRow[] }) {
                 <TableCell className="font-medium whitespace-nowrap">
                   <span className="flex items-center gap-2">
                     <span aria-hidden className="h-0.5 w-3 shrink-0 rounded-full" style={{ background: r.color }} />
-                    {r.name}
+                    <span
+                      data-active={r.active}
+                      className={r.active ? "rounded bg-yellow-200 px-1.5 py-0.5 dark:bg-yellow-400/25" : undefined}
+                    >
+                      {r.name}
+                    </span>
                   </span>
                 </TableCell>
                 <TableCell className="whitespace-nowrap text-muted-foreground">{r.team}</TableCell>
