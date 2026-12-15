@@ -1,10 +1,12 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
+import { DriverTable, type DriverRow } from "@/components/driver-table";
 import { TeammateH2H, type TeamH2H } from "@/components/teammate-h2h";
 import { RatingsChart, type EntitySeries, type RoundInfo } from "@/components/ratings-chart";
 
 type Entity = {
   name: string;
+  teamId?: string;
   final: number;
   color: string;
   series: { round: number; rating: number }[];
@@ -14,6 +16,9 @@ type RatingsFile = {
   drivers: Record<string, Entity>;
   teams: Record<string, Entity>;
 };
+
+/** Every driver enters at this rating; the model has no other starting point. */
+const START_RATING = 1500;
 
 const toSeries = (rows: Record<string, Entity>, short: (name: string) => string): EntitySeries[] =>
   Object.entries(rows).map(([id, d]) => ({
@@ -48,8 +53,23 @@ async function loadRatings() {
   const teamH2H: TeamH2H[] = Object.entries(mates.teams)
     .map(([id, t]) => ({ id, name: teamShort(t.name), color: t.color, pairs: t.pairs }))
     .sort((a, b) => (data.teams[b.id]?.final ?? 0) - (data.teams[a.id]?.final ?? 0));
+  const driverRows: DriverRow[] = Object.entries(data.drivers).map(([id, d]) => {
+    const byRound = new Map(d.series.map((p) => [p.round, p.rating]));
+    const team = d.teamId ? data.teams[d.teamId]?.name : undefined;
+    return {
+      id,
+      name: d.name,
+      team: team ? teamShort(team) : "",
+      color: d.color,
+      races: d.series.length,
+      start: START_RATING,
+      final: d.final,
+      trajectory: [START_RATING, ...rounds.map((r) => byRound.get(r.round) ?? null)],
+    };
+  });
   return {
     rounds,
+    driverRows,
     drivers: toSeries(data.drivers, surname),
     teams: toSeries(data.teams, teamShort),
     teamH2H,
@@ -57,7 +77,7 @@ async function loadRatings() {
 }
 
 export default async function Home() {
-  const { rounds, drivers, teams, teamH2H } = await loadRatings();
+  const { rounds, driverRows, drivers, teams, teamH2H } = await loadRatings();
   return (
     <main className="mx-auto w-full max-w-5xl flex-1 space-y-14 px-4 py-10 sm:px-6">
       <section className="space-y-1">
@@ -72,6 +92,14 @@ export default async function Home() {
           noun="driver"
           defaultFocus={["max_verstappen", "antonelli"]}
         />
+      </section>
+      <section className="space-y-1">
+        <h2 className="text-2xl font-semibold tracking-tight">All drivers, 2026</h2>
+        <p className="mb-6 text-sm text-muted-foreground">
+          Every driver, whatever the chart above shows. Start is the rating everyone enters the
+          season with; the line traces each driver from there through all {rounds.length} rounds.
+        </p>
+        <DriverTable rows={driverRows} />
       </section>
       <section className="space-y-1">
         <h2 className="text-2xl font-semibold tracking-tight">Team Elo ratings, 2026</h2>
