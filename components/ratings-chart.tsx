@@ -13,11 +13,12 @@ import {
 } from "chart.js";
 import { useEffect, useMemo, useState } from "react";
 import { Line } from "react-chartjs-2";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { EntityMultiSelect } from "./entity-multiselect";
 
 ChartJS.register(CategoryScale, LinearScale, LineElement, PointElement, Tooltip);
 
-export type RatingPoint = { round: number; rating: number };
+export type RatingPoint = { year: number; round: number; rating: number };
 export type EntitySeries = {
   id: string;
   name: string;
@@ -27,7 +28,7 @@ export type EntitySeries = {
   color: string;
   points: RatingPoint[];
 };
-export type RoundInfo = { round: number; raceName: string };
+export type RoundInfo = { year: number; round: number; raceName: string };
 
 type Theme = { text: string; muted: string; grid: string; popover: string; border: string; bg: string; font: string };
 type Dataset = ChartDataset<"line", (number | null)[]> & { short: string; entityId: string };
@@ -161,14 +162,28 @@ export function RatingsChart({
   const [hoverId, setHoverId] = useState<string | null>(null);
   const theme = useTheme();
 
+  const seasons = useMemo(() => [...new Set(rounds.map((r) => r.year))].sort((a, b) => a - b), [rounds]);
+  const [season, setSeason] = useState(() => seasons[seasons.length - 1]);
+  const seasonRounds = useMemo(() => rounds.filter((r) => r.year === season), [rounds, season]);
+
+  // Only those who raced this season, with their rating at its end.
+  const seasonItems = useMemo(
+    () =>
+      items.flatMap((d) => {
+        const points = d.points.filter((p) => p.year === season);
+        return points.length ? [{ ...d, points, final: points[points.length - 1].rating }] : [];
+      }),
+    [items, season],
+  );
+
   const focusing = selected.size > 0;
   const visible = useMemo(
-    () => (focusing ? items.filter((d) => selected.has(d.id)) : items),
-    [items, focusing, selected],
+    () => (focusing ? seasonItems.filter((d) => selected.has(d.id)) : seasonItems),
+    [seasonItems, focusing, selected],
   );
 
   const data = useMemo(() => {
-    const roundNumbers = rounds.map((r) => r.round);
+    const roundNumbers = seasonRounds.map((r) => r.round);
     const datasets: Dataset[] = visible.map((d) => {
       const byRound = new Map(d.points.map((p) => [p.round, p.rating]));
       // With everyone showing, fade all but the line under the pointer.
@@ -192,7 +207,7 @@ export function RatingsChart({
       };
     });
     return { labels: roundNumbers.map(String), datasets };
-  }, [visible, rounds, focusing, hoverId, theme.bg]);
+  }, [visible, seasonRounds, focusing, hoverId, theme.bg]);
 
   const options = useMemo<ChartOptions<"line">>(
     () => ({
@@ -214,7 +229,7 @@ export function RatingsChart({
           border: { display: false },
           grid: { display: false },
           ticks: { color: theme.muted, maxRotation: 0, autoSkip: true, font: { family: theme.font, size: 11 } },
-          title: { display: true, text: "Round (2026 season)", color: theme.muted, font: { family: theme.font, size: 10 } },
+          title: { display: true, text: `Round (${season} season)`, color: theme.muted, font: { family: theme.font, size: 10 } },
         },
         y: {
           grace: "6%",
@@ -238,7 +253,7 @@ export function RatingsChart({
           bodyFont: { family: theme.font, size: 12 },
           callbacks: {
             title: (ctx) => {
-              const r = rounds[ctx[0]?.dataIndex ?? 0];
+              const r = seasonRounds[ctx[0]?.dataIndex ?? 0];
               return r ? `R${r.round} · ${shortRace(r.raceName)}` : "";
             },
             label: (ctx) => `${ctx.dataset.label}: ${(ctx.parsed.y ?? 0).toFixed(0)}`,
@@ -251,7 +266,7 @@ export function RatingsChart({
         },
       },
     }),
-    [focusing, data, rounds, theme],
+    [focusing, data, seasonRounds, season, theme],
   );
 
   const plugins = useMemo(
@@ -261,16 +276,47 @@ export function RatingsChart({
 
   return (
     <div className="space-y-4">
-      <EntityMultiSelect
-        items={[...items].sort((x, y) => y.final - x.final)}
-        noun={noun}
-        value={[...selected]}
-        onChange={(ids) => setSelected(new Set(ids))}
-      />
+      <div className="flex flex-wrap items-center gap-2">
+        {seasons.length > 1 && (
+          <Select
+            value={String(season)}
+            onValueChange={(v) => {
+              if (!v) return;
+              const next = Number(v);
+              setSeason(next);
+              // Keep only drivers who raced in the new season.
+              setSelected((prev) => {
+                const present = new Set(items.filter((d) => d.points.some((p) => p.year === next)).map((d) => d.id));
+                return new Set([...prev].filter((id) => present.has(id)));
+              });
+            }}
+            items={[...seasons].reverse().map((y) => ({ value: String(y), label: String(y) }))}
+          >
+            <SelectTrigger className="w-28" aria-label="Season">
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent>
+              {[...seasons].reverse().map((y) => (
+                <SelectItem key={y} value={String(y)}>
+                  {y}
+                </SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+        )}
+        <EntityMultiSelect
+          items={[...seasonItems].sort((x, y) => y.final - x.final)}
+          noun={noun}
+          value={[...selected]}
+          onChange={(ids) => setSelected(new Set(ids))}
+        />
+      </div>
       <p className="text-xs text-muted-foreground">
-        {focusing
-          ? `Showing ${selected.size} of ${items.length} ${noun}s. Choose “Show all” to see everyone.`
-          : `Showing all ${items.length} ${noun}s. Hover to identify a line.`}
+        {focusing && visible.length === 0
+          ? `None of the selected ${noun}s raced in ${season}. Pick others or choose “Show all”.`
+          : focusing
+            ? `Showing ${visible.length} of ${seasonItems.length} ${noun}s in ${season}. Choose “Show all” to see everyone.`
+            : `Showing all ${seasonItems.length} ${noun}s in ${season}. Hover to identify a line.`}
       </p>
 
       <div

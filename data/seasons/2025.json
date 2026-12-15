@@ -1,0 +1,173 @@
+{
+  "year": 2025,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "australian_2025",
+      "raceName": "Louis Vuitton Australian Grand Prix 2025",
+      "date": "2025-03-16",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "chinese_2025",
+      "raceName": "Heineken Chinese Grand Prix 2025",
+      "date": "2025-03-23",
+      "hasSprint": true
+    },
+    {
+      "round": 3,
+      "raceId": "japanese_2025",
+      "raceName": "Lenovo Japanese Grand Prix 2025",
+      "date": "2025-04-06",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "bahrain_2025",
+      "raceName": "Bahrain Grand Prix 2025",
+      "date": "2025-04-13",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "saudi_arabia_2025",
+      "raceName": "STC Saudi Arabian Grand Prix 2025",
+      "date": "2025-04-20",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "miami_2025",
+      "raceName": "CRYPTO.COM Miami Grand Prix 2025",
+      "date": "2025-05-04",
+      "hasSprint": true
+    },
+    {
+      "round": 7,
+      "raceId": "emilia_romagna_2025",
+      "raceName": "AWS Gran Premio del Made in Italy e Dell Emilia-Romagna 2025",
+      "date": "2025-05-18",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "monaco_2025",
+      "raceName": "Grand Prix de Monaco 2025",
+      "date": "2025-05-25",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "spanish_2025",
+      "raceName": "Aramco Gran Premio de España 2025",
+      "date": "2025-06-01",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "canadian_2025",
+      "raceName": "Pirelli Grand Prix Du Canada 2025",
+      "date": "2025-06-15",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "austrian_2025",
+      "raceName": "MSC Cruises Austrian Grand Prix 2025",
+      "date": "2025-06-29",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "british_2025",
+      "raceName": "Qatar Airways British Grand Prix 2025",
+      "date": "2025-07-06",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "belgian_2025",
+      "raceName": "Belgian Grand Prix 2025",
+      "date": "2025-07-27",
+      "hasSprint": true
+    },
+    {
+      "round": 14,
+      "raceId": "hungarian_2025",
+      "raceName": "Lenovo Hungarian Grand Prix 2025",
+      "date": "2025-08-03",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "dutch_2025",
+      "raceName": "Heineken Dutch Grand Prix 2025",
+      "date": "2025-08-31",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "italian_2025",
+      "raceName": "Pirelli Gran D'Italia 2025",
+      "date": "2025-09-07",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "azerbaijan_2025",
+      "raceName": "Qatar Airways Azerbaijan Grand Prix 2025",
+      "date": "2025-09-21",
+      "hasSprint": false
+    },
+    {
+      "round": 18,
+      "raceId": "singapore_2025",
+      "raceName": "Singapore Airlines Singapore Grand Prix 2025",
+      "date": "2025-10-05",
+      "hasSprint": false
+    },
+    {
+      "round": 19,
+      "raceId": "united_states_2025",
+      "raceName": "MSC Cruises United States Grand Prix 2025",
+      "date": "2025-10-19",
+      "hasSprint": true
+    },
+    {
+      "round": 20,
+      "raceId": "mexican_2025",
+      "raceName": "Gran Premio de La Ciudad de México 2025",
+      "date": "2025-10-26",
+      "hasSprint": false
+    },
+    {
+      "round": 21,
+      "raceId": "brazilian_2025",
+      "raceName": "MSC Cruises Grande Premio de Sao Paulo 2025",
+      "date": "2025-11-09",
+      "hasSprint": true
+    },
+    {
+      "round": 22,
+      "raceId": "las_vegas_2025",
+      "raceName": "Heineken Las Vegas Grand Prix 2025",
+      "date": "2025-11-23",
+      "hasSprint": false
+    },
+    {
+      "round": 23,
+      "raceId": "qatar_2025",
+      "raceName": "Qatar Airways Qatar Grand Prix 2025",
+      "date": "2025-11-30",
+      "hasSprint": true
+    },
+    {
+      "round": 24,
+      "raceId": "abu_dhabi_2025",
+      "raceName": "Etihad Airways Abu Dhabi Grand Prix 2025",
+      "date": "2025-12-07",
+      "hasSprint": false
+    }
+  ]
+}

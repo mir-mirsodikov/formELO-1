@@ -13,7 +13,7 @@ export type DriverRow = {
   team: string;
   color: string;
   races: number;
-  /** Rating on entering the season. */
+  /** Rating on entering the season; the baseline for Change and the sparkline. */
   start: number;
   final: number;
   /** One value per round of the season, null where the driver did not race. */
@@ -110,8 +110,7 @@ export function DriverTable({ rows }: { rows: DriverRow[] }) {
             <TableHead className="w-8 text-right">#</TableHead>
             {head("name", "Driver")}
             {head("team", "Team")}
-            <TableHead className="text-right">Start</TableHead>
-            {head("final", "Final", "right")}
+            {head("final", "ELO", "right")}
             {head("change", "Change", "right")}
             {head("races", "Races", "right")}
             <TableHead>Trajectory</TableHead>
@@ -120,7 +119,7 @@ export function DriverTable({ rows }: { rows: DriverRow[] }) {
         <TableBody>
           {visible.length === 0 && (
             <TableRow>
-              <TableCell colSpan={8} className="py-8 text-center text-muted-foreground">
+              <TableCell colSpan={7} className="py-8 text-center text-muted-foreground">
                 No drivers match “{query}”.
               </TableCell>
             </TableRow>
@@ -137,7 +136,6 @@ export function DriverTable({ rows }: { rows: DriverRow[] }) {
                   </span>
                 </TableCell>
                 <TableCell className="whitespace-nowrap text-muted-foreground">{r.team}</TableCell>
-                <TableCell className="text-right tabular-nums text-muted-foreground">{r.start.toFixed(0)}</TableCell>
                 <TableCell className="text-right font-medium tabular-nums">{r.final.toFixed(0)}</TableCell>
                 <TableCell className="text-right tabular-nums">
                   {delta > 0 ? "+" : delta < 0 ? "−" : ""}
