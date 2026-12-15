@@ -1,6 +1,7 @@
 import { BudgetExhausted, getPaged, type Client } from "./client";
 import { dueRounds } from "./due";
 import { normalizeRound, normalizeSeason } from "./normalize";
+import { applyRaceOverrides } from "./overrides";
 import { qualyResponseSchema, raceResponseSchema } from "./schemas";
 import { storedRounds, writeRound, writeSeason } from "./store";
 
@@ -77,7 +78,8 @@ export async function runIngest(opts: {
           const qualyMeta = qualyResponseSchema.pick({ races: true }).parse(qualy.first);
           assertIdentity("race", raceMeta.races, round, entry.raceId);
           assertIdentity("qualy", qualyMeta.races, round, entry.raceId);
-          return normalizeRound(year, race.rows, race.first, qualy.rows);
+          const raceRows = applyRaceOverrides(dataDir, year, round, race.rows);
+          return normalizeRound(year, raceRows, race.first, qualy.rows);
         });
         if (writeRound(dataDir, record)) summary.roundsWritten++;
       }

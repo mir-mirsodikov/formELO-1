@@ -1,0 +1,173 @@
+{
+  "year": 2024,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "bahrein_2024",
+      "raceName": "Gulf Air Bahrain Grand Prix 2024",
+      "date": "2024-03-02",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "jeddah_2024",
+      "raceName": "STC Saudi Arabian Grand Prix 2024",
+      "date": "2024-03-09",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "australia_2024",
+      "raceName": "Rolex Australian Grand Prix 2024",
+      "date": "2024-03-24",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "japan_2024",
+      "raceName": "MSC Cruises Japanese Grand Prix 2024",
+      "date": "2024-04-07",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "china_2024",
+      "raceName": "Lenovo Chinese Grand Prix 2024",
+      "date": "2024-04-21",
+      "hasSprint": true
+    },
+    {
+      "round": 6,
+      "raceId": "miami_2024",
+      "raceName": "Crypto.com Miami Grand Prix 2024",
+      "date": "2024-05-05",
+      "hasSprint": true
+    },
+    {
+      "round": 7,
+      "raceId": "imola_2024",
+      "raceName": "Dell Emilia Romagna Grand Prix 2024",
+      "date": "2024-05-19",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "monaco_2024",
+      "raceName": "Monaco 2024 Formula One Grand Prix",
+      "date": "2024-05-26",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "canada_2024",
+      "raceName": "AWS Grand Prix Du Canada 2024",
+      "date": "2024-06-09",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "spain_2024",
+      "raceName": "Aramco Gran Premio de España 2024",
+      "date": "2024-06-23",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "austria_2024",
+      "raceName": "Qatar Airways Austrian Grand Prix 2024",
+      "date": "2024-06-30",
+      "hasSprint": true
+    },
+    {
+      "round": 12,
+      "raceId": "british_2024",
+      "raceName": "Qatar Airways British Grand Prix 2024",
+      "date": "2024-07-07",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "hungary_2024",
+      "raceName": "Hungarian Grand Prix 2024",
+      "date": "2024-07-21",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "belgium_2024",
+      "raceName": "Rolex Belgian Grand Prix 2024",
+      "date": "2024-07-28",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "dutch_2024",
+      "raceName": "Heineken Dutch Grand Prix 2024",
+      "date": "2024-08-25",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "italian_2024",
+      "raceName": "Pirelli Gran Premio D`Italia 2024",
+      "date": "2024-09-01",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "azerbaijan_2024",
+      "raceName": "Qatar Airways Azerbaijan Grand Prix 2024",
+      "date": "2024-09-15",
+      "hasSprint": false
+    },
+    {
+      "round": 18,
+      "raceId": "singapore_2024",
+      "raceName": "Singapore Airlines Singapore Grand Prix 2024",
+      "date": "2024-09-22",
+      "hasSprint": false
+    },
+    {
+      "round": 19,
+      "raceId": "united_states_2024",
+      "raceName": "Pirelli United States Grand Prix 2024",
+      "date": "2024-10-20",
+      "hasSprint": true
+    },
+    {
+      "round": 20,
+      "raceId": "mexican_2024",
+      "raceName": "Gran Premio de la Ciudad de Mexico 2024",
+      "date": "2024-10-27",
+      "hasSprint": false
+    },
+    {
+      "round": 21,
+      "raceId": "brazilian_2024",
+      "raceName": "Lenovo Grande Premio de Sao Paulo 2024",
+      "date": "2024-11-03",
+      "hasSprint": true
+    },
+    {
+      "round": 22,
+      "raceId": "las_vegas_2024",
+      "raceName": "Heineken Silver Las Vegas Grand Prix 2024",
+      "date": "2024-11-24",
+      "hasSprint": false
+    },
+    {
+      "round": 23,
+      "raceId": "qatar_2024",
+      "raceName": "Qatar Airways Qatar Grand Prix 2024",
+      "date": "2024-12-01",
+      "hasSprint": true
+    },
+    {
+      "round": 24,
+      "raceId": "abu_dhabi_2024",
+      "raceName": "Etihad Airways Abu Dhabi Grand Prix 2024",
+      "date": "2024-12-08",
+      "hasSprint": false
+    }
+  ]
+}

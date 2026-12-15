@@ -1,0 +1,22 @@
+{
+  "reason": "f1api.dev returns two Perez rows for the 2024 Abu Dhabi GP. The second (grid 9, DNF (38)) is Liam Lawson (RB, classified 17th, 55 laps). The API also lists Colapinto as DNF (0), i.e. did not start, but he completed 26 laps. Lawson's grid slot is his qualifying position (12); the official results page has no grid column, so that slot is unverified.",
+  "source": "https://www.formula1.com/en/results/2024/races/1252/abu-dhabi/race-result",
+  "race": [
+    {
+      "match": { "driverId": "perez", "gridPosition": 9 },
+      "set": {
+        "driverId": "lawson",
+        "teamId": "rb",
+        "position": 17,
+        "gridPosition": 12,
+        "time": "DNF (55)",
+        "driver": { "name": "Liam", "surname": "Lawson" },
+        "team": { "teamName": "RB F1 Team" }
+      }
+    },
+    {
+      "match": { "driverId": "colapinto" },
+      "set": { "time": "DNF (26)" }
+    }
+  ]
+}

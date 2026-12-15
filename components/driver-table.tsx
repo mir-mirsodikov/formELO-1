@@ -17,6 +17,12 @@ export type DriverRow = {
   start: number;
   /** Rating after their last race on record. */
   final: number;
+  /** Highest rating they reached, and the race it came after. */
+  peak: number;
+  peakRace: string;
+  /** First and last season they raced; for active drivers the last is the latest season. */
+  firstYear: number;
+  lastYear: number;
   /** Raced in the latest season, so still driving. */
   active: boolean;
   /** One value per round on record, null where the driver did not race. */
@@ -28,28 +34,25 @@ const PAGE_SIZE = 10;
 /** Lower-case and strip accents so "perez" finds "Pérez". */
 const fold = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 
-type SortKey = "name" | "team" | "final" | "change" | "races";
-
-const change = (r: DriverRow) => r.final - r.start;
+type SortKey = "name" | "team" | "peak" | "races";
 
 const sorters: Record<SortKey, (a: DriverRow, b: DriverRow) => number> = {
   name: (a, b) => a.name.localeCompare(b.name),
   team: (a, b) => a.team.localeCompare(b.team) || a.name.localeCompare(b.name),
-  final: (a, b) => a.final - b.final,
-  change: (a, b) => change(a) - change(b),
+  peak: (a, b) => a.peak - b.peak,
   races: (a, b) => a.races - b.races,
 };
 
 /** Every driver, whatever the chart above has selected. Search, click a heading to sort, 10 per page. */
 export function DriverTable({ rows }: { rows: DriverRow[] }) {
-  const [sort, setSort] = useState<{ key: SortKey; dir: 1 | -1 }>({ key: "final", dir: -1 });
+  const [sort, setSort] = useState<{ key: SortKey; dir: 1 | -1 }>({ key: "peak", dir: -1 });
 
   const [query, setQuery] = useState("");
   const [page, setPage] = useState(0);
 
-  // Rank is by final rating and stays put while sorting or searching.
+  // Rank is by peak rating and stays put while sorting or searching.
   const rank = useMemo(
-    () => new Map([...rows].sort((a, b) => b.final - a.final).map((r, i) => [r.id, i + 1])),
+    () => new Map([...rows].sort((a, b) => b.peak - a.peak).map((r, i) => [r.id, i + 1])),
     [rows],
   );
 
@@ -113,8 +116,9 @@ export function DriverTable({ rows }: { rows: DriverRow[] }) {
             <TableHead className="w-8 text-right">#</TableHead>
             {head("name", "Driver")}
             {head("team", "Team")}
-            {head("final", "ELO", "right")}
-            {head("change", "Change", "right")}
+            {head("peak", "Peak ELO", "right")}
+            <TableHead>Peak after</TableHead>
+            <TableHead>Years</TableHead>
             {head("races", "Races", "right")}
             <TableHead>Trajectory</TableHead>
           </TableRow>
@@ -122,13 +126,12 @@ export function DriverTable({ rows }: { rows: DriverRow[] }) {
         <TableBody>
           {visible.length === 0 && (
             <TableRow>
-              <TableCell colSpan={7} className="py-8 text-center text-muted-foreground">
+              <TableCell colSpan={8} className="py-8 text-center text-muted-foreground">
                 No drivers match “{query}”.
               </TableCell>
             </TableRow>
           )}
           {visible.map((r) => {
-            const delta = change(r);
             return (
               <TableRow key={r.id}>
                 <TableCell className="text-right text-muted-foreground tabular-nums">{rank.get(r.id)}</TableCell>
@@ -144,10 +147,10 @@ export function DriverTable({ rows }: { rows: DriverRow[] }) {
                   </span>
                 </TableCell>
                 <TableCell className="whitespace-nowrap text-muted-foreground">{r.team}</TableCell>
-                <TableCell className="text-right font-medium tabular-nums">{r.final.toFixed(0)}</TableCell>
-                <TableCell className="text-right tabular-nums">
-                  {delta > 0 ? "+" : delta < 0 ? "−" : ""}
-                  {Math.abs(delta).toFixed(0)}
+                <TableCell className="text-right font-medium tabular-nums">{r.peak.toFixed(0)}</TableCell>
+                <TableCell className="whitespace-nowrap text-muted-foreground">{r.peakRace}</TableCell>
+                <TableCell className="whitespace-nowrap text-muted-foreground tabular-nums">
+                  {r.firstYear === r.lastYear ? r.firstYear : `${r.firstYear}–${r.lastYear}`}
                 </TableCell>
                 <TableCell className="text-right tabular-nums text-muted-foreground">{r.races}</TableCell>
                 <TableCell>

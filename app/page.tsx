@@ -46,6 +46,9 @@ async function loadRatings() {
   const raw = await readFile(path.join(process.cwd(), "data/derived/ratings.json"), "utf8");
   const data = JSON.parse(raw) as RatingsFile;
   const allRounds: RoundInfo[] = data.rounds.map(({ year, round, raceName }) => ({ year, round, raceName }));
+  const names = new Map(data.rounds.map((r) => [`${r.year}-${r.round}`, r.raceName]));
+  const raceLabel = (p: { year: number; round: number }) =>
+    `${p.year} ${(names.get(`${p.year}-${p.round}`) ?? `Round ${p.round}`).replace(/ Grand Prix$/, " GP")}`;
   const latestYear = Math.max(...allRounds.map((r) => r.year));
   const mates = JSON.parse(
     await readFile(path.join(process.cwd(), "data/derived/teammates.json"), "utf8"),
@@ -59,6 +62,8 @@ async function loadRatings() {
     // Key by season and round, so rounds from different seasons never collide.
     const byRound = new Map(d.series.map((p) => [`${p.year}-${p.round}`, p.rating]));
     const team = d.teamId ? data.teams[d.teamId]?.name : undefined;
+    let peak = d.series[0];
+    for (const p of d.series) if (p.rating > peak.rating) peak = p;
     return {
       id,
       name: d.name,
@@ -67,6 +72,10 @@ async function loadRatings() {
       races: d.series.length,
       start: START_RATING,
       final: d.final,
+      peak: peak.rating,
+      peakRace: raceLabel(peak),
+      firstYear: d.series[0].year,
+      lastYear: d.series[d.series.length - 1].year,
       active: d.series.some((p) => p.year === latestYear),
       trajectory: [START_RATING, ...allRounds.map((r) => byRound.get(`${r.year}-${r.round}`) ?? null)],
     };
@@ -107,7 +116,7 @@ export default async function Home() {
       <section className="space-y-1">
         <h2 className="text-2xl font-semibold tracking-tight">Lifetime leaderboard</h2>
         <p className="mb-6 text-sm text-muted-foreground">
-          Career rankings since 1950. Active drivers are highlighted yellow.
+          Ranked by peak rating, with the race it came after. Active drivers are highlighted yellow.
         </p>
         <DriverTable rows={driverRows} />
       </section>

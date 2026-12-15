@@ -1,8 +1,369 @@
 {
   "teams": {
+    "alfa": {
+      "name": "Alfa Romeo",
+      "pairs": [
+        {
+          "a": {
+            "id": "bottas",
+            "name": "Valtteri Bottas",
+            "color": "#949aa2"
+          },
+          "b": {
+            "id": "zhou",
+            "name": "Guanyu Zhou",
+            "color": "#61646a"
+          },
+          "rounds": 44,
+          "race": {
+            "a": 28,
+            "b": 16,
+            "draws": 0,
+            "share": {
+              "p": 0.6363636363636364,
+              "lo": 0.48866107278891047,
+              "hi": 0.7621666587250857
+            }
+          },
+          "qualy": {
+            "a": 30,
+            "b": 14,
+            "draws": 0,
+            "n": 44,
+            "gapPct": -0.3104,
+            "share": {
+              "p": 0.6818181818181818,
+              "lo": 0.5344282746687306,
+              "hi": 0.8000087006832644
+            }
+          },
+          "points": {
+            "a": 57,
+            "b": 12
+          }
+        },
+        {
+          "a": {
+            "id": "giovinazzi",
+            "name": "Antonio Giovinazzi",
+            "color": "#b3b6bc"
+          },
+          "b": {
+            "id": "kubica",
+            "name": "Robert Kubica",
+            "color": "#61646a"
+          },
+          "rounds": 2,
+          "race": {
+            "a": 2,
+            "b": 0,
+            "draws": 0,
+            "share": {
+              "p": 1,
+              "lo": 0.34237195288961925,
+              "hi": 1
+            }
+          },
+          "qualy": {
+            "a": 2,
+            "b": 0,
+            "draws": 0,
+            "n": 2,
+            "gapPct": -1.6849,
+            "share": {
+              "p": 1,
+              "lo": 0.34237195288961925,
+              "hi": 1
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "giovinazzi",
+            "name": "Antonio Giovinazzi",
+            "color": "#b3b6bc"
+          },
+          "b": {
+            "id": "raikkonen",
+            "name": "Kimi Räikkönen",
+            "color": "#8a8f98"
+          },
+          "rounds": 58,
+          "race": {
+            "a": 19,
+            "b": 39,
+            "draws": 0,
+            "share": {
+              "p": 0.3275862068965517,
+              "lo": 0.22083123880342104,
+              "hi": 0.4557618635742664
+            }
+          },
+          "qualy": {
+            "a": 32,
+            "b": 25,
+            "draws": 0,
+            "n": 57,
+            "gapPct": -0.0066,
+            "share": {
+              "p": 0.5614035087719298,
+              "lo": 0.43277781142939187,
+              "hi": 0.6822750471410599
+            }
+          },
+          "points": {
+            "a": 21,
+            "b": 57
+          }
+        }
+      ]
+    },
+    "alphatauri": {
+      "name": "AlphaTauri",
+      "pairs": [
+        {
+          "a": {
+            "id": "de_vries",
+            "name": "Nyck de Vries",
+            "color": "#b3b6bc"
+          },
+          "b": {
+            "id": "tsunoda",
+            "name": "Yuki Tsunoda",
+            "color": "#9cb8ff"
+          },
+          "rounds": 10,
+          "race": {
+            "a": 2,
+            "b": 8,
+            "draws": 0,
+            "share": {
+              "p": 0.2,
+              "lo": 0.056680947980693314,
+              "hi": 0.5098431532792765
+            }
+          },
+          "qualy": {
+            "a": 2,
+            "b": 8,
+            "draws": 0,
+            "n": 10,
+            "gapPct": 0.2594,
+            "share": {
+              "p": 0.2,
+              "lo": 0.056680947980693314,
+              "hi": 0.5098431532792765
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 2
+          }
+        },
+        {
+          "a": {
+            "id": "gasly",
+            "name": "Pierre Gasly",
+            "color": "#ff87bc"
+          },
+          "b": {
+            "id": "kvyat",
+            "name": "Daniil Kvyat",
+            "color": "#8a8f98"
+          },
+          "rounds": 17,
+          "race": {
+            "a": 9,
+            "b": 8,
+            "draws": 0,
+            "share": {
+              "p": 0.5294117647058824,
+              "lo": 0.30962897311549487,
+              "hi": 0.738351988039119
+            }
+          },
+          "qualy": {
+            "a": 13,
+            "b": 4,
+            "draws": 0,
+            "n": 17,
+            "gapPct": -0.3959,
+            "share": {
+              "p": 0.7647058823529411,
+              "lo": 0.5273775411082839,
+              "hi": 0.9044511092832406
+            }
+          },
+          "points": {
+            "a": 75,
+            "b": 32
+          }
+        },
+        {
+          "a": {
+            "id": "gasly",
+            "name": "Pierre Gasly",
+            "color": "#ff87bc"
+          },
+          "b": {
+            "id": "tsunoda",
+            "name": "Yuki Tsunoda",
+            "color": "#9cb8ff"
+          },
+          "rounds": 44,
+          "race": {
+            "a": 31,
+            "b": 13,
+            "draws": 0,
+            "share": {
+              "p": 0.7045454545454546,
+              "lo": 0.5577952061434273,
+              "hi": 0.818446391127567
+            }
+          },
+          "qualy": {
+            "a": 34,
+            "b": 10,
+            "draws": 0,
+            "n": 44,
+            "gapPct": -0.514,
+            "share": {
+              "p": 0.7727272727272727,
+              "lo": 0.6300735713298432,
+              "hi": 0.8715818916981491
+            }
+          },
+          "points": {
+            "a": 133,
+            "b": 44
+          }
+        },
+        {
+          "a": {
+            "id": "lawson",
+            "name": "Liam Lawson",
+            "color": "#4766b3"
+          },
+          "b": {
+            "id": "tsunoda",
+            "name": "Yuki Tsunoda",
+            "color": "#9cb8ff"
+          },
+          "rounds": 5,
+          "race": {
+            "a": 4,
+            "b": 1,
+            "draws": 0,
+            "share": {
+              "p": 0.8,
+              "lo": 0.3755282641185388,
+              "hi": 0.9637768390302125
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 5,
+            "draws": 0,
+            "n": 5,
+            "gapPct": 0.6912,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.43449149475208104
+            }
+          },
+          "points": {
+            "a": 2,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "ricciardo",
+            "name": "Daniel Ricciardo",
+            "color": "#6692ff"
+          },
+          "b": {
+            "id": "tsunoda",
+            "name": "Yuki Tsunoda",
+            "color": "#9cb8ff"
+          },
+          "rounds": 7,
+          "race": {
+            "a": 3,
+            "b": 4,
+            "draws": 0,
+            "share": {
+              "p": 0.42857142857142855,
+              "lo": 0.15821692226262685,
+              "hi": 0.7495457695909742
+            }
+          },
+          "qualy": {
+            "a": 3,
+            "b": 4,
+            "draws": 0,
+            "n": 7,
+            "gapPct": 0.0932,
+            "share": {
+              "p": 0.42857142857142855,
+              "lo": 0.15821692226262685,
+              "hi": 0.7495457695909742
+            }
+          },
+          "points": {
+            "a": 6,
+            "b": 12
+          }
+        }
+      ]
+    },
     "alpine": {
       "name": "Alpine F1 Team",
       "pairs": [
+        {
+          "a": {
+            "id": "alonso",
+            "name": "Fernando Alonso",
+            "color": "#229971"
+          },
+          "b": {
+            "id": "ocon",
+            "name": "Esteban Ocon",
+            "color": "#8f949a"
+          },
+          "rounds": 44,
+          "race": {
+            "a": 21,
+            "b": 23,
+            "draws": 0,
+            "share": {
+              "p": 0.4772727272727273,
+              "lo": 0.3375475794427176,
+              "hi": 0.620647798638283
+            }
+          },
+          "qualy": {
+            "a": 24,
+            "b": 20,
+            "draws": 0,
+            "n": 44,
+            "gapPct": -0.0333,
+            "share": {
+              "p": 0.5454545454545454,
+              "lo": 0.4006593217065349,
+              "hi": 0.6829499221314639
+            }
+          },
+          "points": {
+            "a": 162,
+            "b": 163
+          }
+        },
         {
           "a": {
             "id": "colapinto",
@@ -53,32 +414,71 @@
             "name": "Pierre Gasly",
             "color": "#ff87bc"
           },
-          "rounds": 4,
+          "rounds": 5,
           "race": {
             "a": 1,
-            "b": 3,
+            "b": 4,
             "draws": 0,
             "share": {
-              "p": 0.25,
-              "lo": 0.045586062644636216,
-              "hi": 0.6993639475573634
+              "p": 0.2,
+              "lo": 0.03622316096978745,
+              "hi": 0.6244717358814613
             }
           },
           "qualy": {
             "a": 1,
-            "b": 3,
+            "b": 4,
             "draws": 0,
-            "n": 4,
-            "gapPct": 0.307,
+            "n": 5,
+            "gapPct": 0.3789,
             "share": {
-              "p": 0.25,
-              "lo": 0.045586062644636216,
-              "hi": 0.6993639475573634
+              "p": 0.2,
+              "lo": 0.03622316096978745,
+              "hi": 0.6244717358814613
             }
           },
           "points": {
             "a": 0,
-            "b": 6
+            "b": 12
+          }
+        },
+        {
+          "a": {
+            "id": "gasly",
+            "name": "Pierre Gasly",
+            "color": "#ff87bc"
+          },
+          "b": {
+            "id": "ocon",
+            "name": "Esteban Ocon",
+            "color": "#8f949a"
+          },
+          "rounds": 43,
+          "race": {
+            "a": 20,
+            "b": 23,
+            "draws": 0,
+            "share": {
+              "p": 0.46511627906976744,
+              "lo": 0.3251082626391856,
+              "hi": 0.6108461027112723
+            }
+          },
+          "qualy": {
+            "a": 24,
+            "b": 18,
+            "draws": 0,
+            "n": 42,
+            "gapPct": 0.0237,
+            "share": {
+              "p": 0.5714285714285714,
+              "lo": 0.4220597791187447,
+              "hi": 0.7088257048085179
+            }
+          },
+          "points": {
+            "a": 78,
+            "b": 79
           }
         }
       ],
@@ -96,34 +496,112 @@
           "b": {
             "id": "stroll",
             "name": "Lance Stroll",
-            "color": "#6fbda3"
+            "color": "#186b4f"
           },
-          "rounds": 45,
+          "rounds": 90,
           "race": {
-            "a": 26,
-            "b": 13,
+            "a": 61,
+            "b": 23,
             "draws": 6,
             "share": {
-              "p": 0.6666666666666666,
-              "lo": 0.5097710432024052,
-              "hi": 0.7936723389308484
+              "p": 0.7261904761904762,
+              "lo": 0.6225237946430133,
+              "hi": 0.810073061516255
             }
           },
           "qualy": {
-            "a": 43,
-            "b": 2,
+            "a": 80,
+            "b": 10,
             "draws": 0,
-            "n": 45,
-            "gapPct": -0.4626,
+            "n": 90,
+            "gapPct": -0.4822,
             "share": {
-              "p": 0.9555555555555556,
-              "lo": 0.8517222081611939,
-              "hi": 0.9877261309595557
+              "p": 0.8888888888888888,
+              "lo": 0.8074203653741283,
+              "hi": 0.9385174702978976
             }
           },
           "points": {
-            "a": 54,
-            "b": 29
+            "a": 322,
+            "b": 121
+          }
+        },
+        {
+          "a": {
+            "id": "hulkenberg",
+            "name": "Nico Hulkenberg",
+            "color": "#8a1538"
+          },
+          "b": {
+            "id": "stroll",
+            "name": "Lance Stroll",
+            "color": "#186b4f"
+          },
+          "rounds": 2,
+          "race": {
+            "a": 1,
+            "b": 1,
+            "draws": 0,
+            "share": {
+              "p": 0.5,
+              "lo": 0.09452865480086614,
+              "hi": 0.9054713451991339
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 1,
+            "draws": 0,
+            "n": 2,
+            "gapPct": 0.0219,
+            "share": {
+              "p": 0.5,
+              "lo": 0.09452865480086614,
+              "hi": 0.9054713451991339
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "stroll",
+            "name": "Lance Stroll",
+            "color": "#186b4f"
+          },
+          "b": {
+            "id": "vettel",
+            "name": "Sebastian Vettel",
+            "color": "#6fbda3"
+          },
+          "rounds": 42,
+          "race": {
+            "a": 23,
+            "b": 19,
+            "draws": 0,
+            "share": {
+              "p": 0.5476190476190477,
+              "lo": 0.39948862747122693,
+              "hi": 0.6877683618136149
+            }
+          },
+          "qualy": {
+            "a": 15,
+            "b": 27,
+            "draws": 0,
+            "n": 42,
+            "gapPct": 0.5364,
+            "share": {
+              "p": 0.35714285714285715,
+              "lo": 0.22988992501626865,
+              "hi": 0.5083391071292063
+            }
+          },
+          "points": {
+            "a": 52,
+            "b": 80
           }
         }
       ],
@@ -136,12 +614,12 @@
           "a": {
             "id": "bortoleto",
             "name": "Gabriel Bortoleto",
-            "color": "#8a1538"
+            "color": "#b3677e"
           },
           "b": {
             "id": "hulkenberg",
             "name": "Nico Hulkenberg",
-            "color": "#b3677e"
+            "color": "#8a1538"
           },
           "rounds": 21,
           "race": {
@@ -181,12 +659,12 @@
           "a": {
             "id": "bottas",
             "name": "Valtteri Bottas",
-            "color": "#5b6470"
+            "color": "#949aa2"
           },
           "b": {
             "id": "perez",
             "name": "Sergio Pérez",
-            "color": "#949aa2"
+            "color": "#5b6470"
           },
           "rounds": 23,
           "race": {
@@ -219,9 +697,326 @@
       ],
       "color": "#5b6470"
     },
+    "caterham": {
+      "name": "Caterham",
+      "pairs": [
+        {
+          "a": {
+            "id": "ericsson",
+            "name": "Marcus Ericsson",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "kobayashi",
+            "name": "Kamui Kobayashi",
+            "color": "#8a8f98"
+          },
+          "rounds": 15,
+          "race": {
+            "a": 6,
+            "b": 9,
+            "draws": 0,
+            "share": {
+              "p": 0.4,
+              "lo": 0.19824228082594664,
+              "hi": 0.642535572434923
+            }
+          },
+          "qualy": {
+            "a": 4,
+            "b": 11,
+            "draws": 0,
+            "n": 15,
+            "gapPct": 0.7946,
+            "share": {
+              "p": 0.26666666666666666,
+              "lo": 0.1089727610318281,
+              "hi": 0.5195088965768675
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "ericsson",
+            "name": "Marcus Ericsson",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "lotterer",
+            "name": "André Lotterer",
+            "color": "#3e4044"
+          },
+          "rounds": 1,
+          "race": {
+            "a": 1,
+            "b": 0,
+            "draws": 0,
+            "share": {
+              "p": 1,
+              "lo": 0.20654329147389294,
+              "hi": 1
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "n": 1,
+            "gapPct": 0.726,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "garde",
+            "name": "Giedo van der Garde",
+            "color": "#c5c7cc"
+          },
+          "b": {
+            "id": "pic",
+            "name": "Charles Pic",
+            "color": "#61646a"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 7,
+            "b": 12,
+            "draws": 0,
+            "share": {
+              "p": 0.3684210526315789,
+              "lo": 0.19149272376273843,
+              "hi": 0.5896084250184328
+            }
+          },
+          "qualy": {
+            "a": 8,
+            "b": 11,
+            "draws": 0,
+            "n": 19,
+            "gapPct": -0.0482,
+            "share": {
+              "p": 0.42105263157894735,
+              "lo": 0.2314162039203038,
+              "hi": 0.6372444853483988
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "kobayashi",
+            "name": "Kamui Kobayashi",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "stevens",
+            "name": "Will Stevens",
+            "color": "#8a8f98"
+          },
+          "rounds": 1,
+          "race": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 0,
+            "draws": 0,
+            "n": 1,
+            "gapPct": -0.5281,
+            "share": {
+              "p": 1,
+              "lo": 0.20654329147389294,
+              "hi": 1
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "kovalainen",
+            "name": "Heikki Kovalainen",
+            "color": "#b3b6bc"
+          },
+          "b": {
+            "id": "petrov",
+            "name": "Vitaly Petrov",
+            "color": "#b3b6bc"
+          },
+          "rounds": 20,
+          "race": {
+            "a": 10,
+            "b": 10,
+            "draws": 0,
+            "share": {
+              "p": 0.5,
+              "lo": 0.2992949144298199,
+              "hi": 0.7007050855701801
+            }
+          },
+          "qualy": {
+            "a": 13,
+            "b": 7,
+            "draws": 0,
+            "n": 20,
+            "gapPct": -0.2506,
+            "share": {
+              "p": 0.65,
+              "lo": 0.43285051021946463,
+              "hi": 0.8188104521320554
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      ]
+    },
     "ferrari": {
       "name": "Scuderia Ferrari",
       "pairs": [
+        {
+          "a": {
+            "id": "alonso",
+            "name": "Fernando Alonso",
+            "color": "#229971"
+          },
+          "b": {
+            "id": "massa",
+            "name": "Felipe Massa",
+            "color": "#699de8"
+          },
+          "rounds": 77,
+          "race": {
+            "a": 65,
+            "b": 12,
+            "draws": 0,
+            "share": {
+              "p": 0.8441558441558441,
+              "lo": 0.7470608794364706,
+              "hi": 0.9085421764159618
+            }
+          },
+          "qualy": {
+            "a": 58,
+            "b": 19,
+            "draws": 0,
+            "n": 77,
+            "gapPct": -0.3165,
+            "share": {
+              "p": 0.7532467532467533,
+              "lo": 0.6464643724401389,
+              "hi": 0.8359605177154248
+            }
+          },
+          "points": {
+            "a": 1029,
+            "b": 496
+          }
+        },
+        {
+          "a": {
+            "id": "alonso",
+            "name": "Fernando Alonso",
+            "color": "#229971"
+          },
+          "b": {
+            "id": "raikkonen",
+            "name": "Kimi Räikkönen",
+            "color": "#8a8f98"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 16,
+            "b": 3,
+            "draws": 0,
+            "share": {
+              "p": 0.8421052631578947,
+              "lo": 0.6243407235682331,
+              "hi": 0.9447962896007217
+            }
+          },
+          "qualy": {
+            "a": 16,
+            "b": 3,
+            "draws": 0,
+            "n": 19,
+            "gapPct": -0.5622,
+            "share": {
+              "p": 0.8421052631578947,
+              "lo": 0.6243407235682331,
+              "hi": 0.9447962896007217
+            }
+          },
+          "points": {
+            "a": 161,
+            "b": 55
+          }
+        },
+        {
+          "a": {
+            "id": "bearman",
+            "name": "Oliver Bearman",
+            "color": "#404345"
+          },
+          "b": {
+            "id": "leclerc",
+            "name": "Charles Leclerc",
+            "color": "#f05977"
+          },
+          "rounds": 1,
+          "race": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "n": 1,
+            "gapPct": null,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "points": {
+            "a": 6,
+            "b": 16
+          }
+        },
         {
           "a": {
             "id": "hamilton",
@@ -260,9 +1055,326 @@
             "a": 393,
             "b": 451
           }
+        },
+        {
+          "a": {
+            "id": "leclerc",
+            "name": "Charles Leclerc",
+            "color": "#f05977"
+          },
+          "b": {
+            "id": "sainz",
+            "name": "Carlos Sainz",
+            "color": "#1868db"
+          },
+          "rounds": 89,
+          "race": {
+            "a": 53,
+            "b": 36,
+            "draws": 0,
+            "share": {
+              "p": 0.5955056179775281,
+              "lo": 0.491640345784806,
+              "hi": 0.6914672266827087
+            }
+          },
+          "qualy": {
+            "a": 54,
+            "b": 35,
+            "draws": 0,
+            "n": 89,
+            "gapPct": -0.359,
+            "share": {
+              "p": 0.6067415730337079,
+              "lo": 0.5028634843406101,
+              "hi": 0.7017861554760239
+            }
+          },
+          "points": {
+            "a": 946,
+            "b": 831.5
+          }
+        },
+        {
+          "a": {
+            "id": "leclerc",
+            "name": "Charles Leclerc",
+            "color": "#f05977"
+          },
+          "b": {
+            "id": "vettel",
+            "name": "Sebastian Vettel",
+            "color": "#6fbda3"
+          },
+          "rounds": 38,
+          "race": {
+            "a": 21,
+            "b": 17,
+            "draws": 0,
+            "share": {
+              "p": 0.5526315789473685,
+              "lo": 0.3970602917908942,
+              "hi": 0.6985383468844911
+            }
+          },
+          "qualy": {
+            "a": 25,
+            "b": 13,
+            "draws": 0,
+            "n": 38,
+            "gapPct": -0.1887,
+            "share": {
+              "p": 0.6578947368421053,
+              "lo": 0.49891811629074545,
+              "hi": 0.7878777997354105
+            }
+          },
+          "points": {
+            "a": 362,
+            "b": 273
+          }
+        },
+        {
+          "a": {
+            "id": "raikkonen",
+            "name": "Kimi Räikkönen",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "vettel",
+            "name": "Sebastian Vettel",
+            "color": "#6fbda3"
+          },
+          "rounds": 81,
+          "race": {
+            "a": 23,
+            "b": 58,
+            "draws": 0,
+            "share": {
+              "p": 0.2839506172839506,
+              "lo": 0.19728595019327255,
+              "hi": 0.3901805756619682
+            }
+          },
+          "qualy": {
+            "a": 24,
+            "b": 57,
+            "draws": 0,
+            "n": 81,
+            "gapPct": 0.275,
+            "share": {
+              "p": 0.2962962962962963,
+              "lo": 0.20791816656368298,
+              "hi": 0.4031217006712582
+            }
+          },
+          "points": {
+            "a": 792,
+            "b": 1127
+          }
         }
       ],
       "color": "#e8002d"
+    },
+    "force_india": {
+      "name": "Force India",
+      "pairs": [
+        {
+          "a": {
+            "id": "hulkenberg",
+            "name": "Nico Hulkenberg",
+            "color": "#8a1538"
+          },
+          "b": {
+            "id": "perez",
+            "name": "Sergio Pérez",
+            "color": "#5b6470"
+          },
+          "rounds": 59,
+          "race": {
+            "a": 26,
+            "b": 33,
+            "draws": 0,
+            "share": {
+              "p": 0.4406779661016949,
+              "lo": 0.3215001223396273,
+              "hi": 0.5671086972957734
+            }
+          },
+          "qualy": {
+            "a": 35,
+            "b": 24,
+            "draws": 0,
+            "n": 59,
+            "gapPct": -0.2449,
+            "share": {
+              "p": 0.5932203389830508,
+              "lo": 0.46593171365564306,
+              "hi": 0.7091115697744415
+            }
+          },
+          "points": {
+            "a": 226,
+            "b": 238
+          }
+        },
+        {
+          "a": {
+            "id": "hulkenberg",
+            "name": "Nico Hulkenberg",
+            "color": "#8a1538"
+          },
+          "b": {
+            "id": "resta",
+            "name": "Paul di Resta",
+            "color": "#0b2f63"
+          },
+          "rounds": 20,
+          "race": {
+            "a": 11,
+            "b": 9,
+            "draws": 0,
+            "share": {
+              "p": 0.55,
+              "lo": 0.3420820083075997,
+              "hi": 0.7418049791429071
+            }
+          },
+          "qualy": {
+            "a": 12,
+            "b": 7,
+            "draws": 0,
+            "n": 19,
+            "gapPct": -0.2844,
+            "share": {
+              "p": 0.631578947368421,
+              "lo": 0.4103915749815672,
+              "hi": 0.8085072762372616
+            }
+          },
+          "points": {
+            "a": 63,
+            "b": 46
+          }
+        },
+        {
+          "a": {
+            "id": "liuzzi",
+            "name": "Vitantonio Liuzzi",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "sutil",
+            "name": "Adrian Sutil",
+            "color": "#b3b6bc"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 7,
+            "b": 12,
+            "draws": 0,
+            "share": {
+              "p": 0.3684210526315789,
+              "lo": 0.19149272376273843,
+              "hi": 0.5896084250184328
+            }
+          },
+          "qualy": {
+            "a": 3,
+            "b": 16,
+            "draws": 0,
+            "n": 19,
+            "gapPct": 0.7646,
+            "share": {
+              "p": 0.15789473684210525,
+              "lo": 0.055203710399278266,
+              "hi": 0.3756592764317668
+            }
+          },
+          "points": {
+            "a": 21,
+            "b": 47
+          }
+        },
+        {
+          "a": {
+            "id": "ocon",
+            "name": "Esteban Ocon",
+            "color": "#8f949a"
+          },
+          "b": {
+            "id": "perez",
+            "name": "Sergio Pérez",
+            "color": "#5b6470"
+          },
+          "rounds": 41,
+          "race": {
+            "a": 18,
+            "b": 23,
+            "draws": 0,
+            "share": {
+              "p": 0.43902439024390244,
+              "lo": 0.2988990477210983,
+              "hi": 0.5895973484824271
+            }
+          },
+          "qualy": {
+            "a": 23,
+            "b": 18,
+            "draws": 0,
+            "n": 41,
+            "gapPct": -0.2031,
+            "share": {
+              "p": 0.5609756097560976,
+              "lo": 0.41040265151757305,
+              "hi": 0.7011009522789017
+            }
+          },
+          "points": {
+            "a": 136,
+            "b": 162
+          }
+        },
+        {
+          "a": {
+            "id": "resta",
+            "name": "Paul di Resta",
+            "color": "#0b2f63"
+          },
+          "b": {
+            "id": "sutil",
+            "name": "Adrian Sutil",
+            "color": "#b3b6bc"
+          },
+          "rounds": 38,
+          "race": {
+            "a": 19,
+            "b": 19,
+            "draws": 0,
+            "share": {
+              "p": 0.5,
+              "lo": 0.3484967553286069,
+              "hi": 0.6515032446713931
+            }
+          },
+          "qualy": {
+            "a": 20,
+            "b": 18,
+            "draws": 0,
+            "n": 38,
+            "gapPct": 0.1172,
+            "share": {
+              "p": 0.5263157894736842,
+              "lo": 0.37258710742710854,
+              "hi": 0.6752122119105841
+            }
+          },
+          "points": {
+            "a": 75,
+            "b": 71
+          }
+        }
+      ]
     },
     "haas": {
       "name": "Haas F1 Team",
@@ -271,12 +1383,12 @@
           "a": {
             "id": "bearman",
             "name": "Oliver Bearman",
-            "color": "#8f949a"
+            "color": "#404345"
           },
           "b": {
             "id": "camara",
             "name": "Rafael Camara",
-            "color": "#64686c"
+            "color": "#404345"
           },
           "rounds": 4,
           "race": {
@@ -310,12 +1422,12 @@
           "a": {
             "id": "bearman",
             "name": "Oliver Bearman",
-            "color": "#8f949a"
+            "color": "#404345"
           },
           "b": {
             "id": "hirakawa",
             "name": "Ryo Hirakawa",
-            "color": "#c7cacd"
+            "color": "#404345"
           },
           "rounds": 1,
           "race": {
@@ -349,12 +1461,51 @@
           "a": {
             "id": "bearman",
             "name": "Oliver Bearman",
-            "color": "#8f949a"
+            "color": "#404345"
+          },
+          "b": {
+            "id": "hulkenberg",
+            "name": "Nico Hulkenberg",
+            "color": "#8a1538"
+          },
+          "rounds": 2,
+          "race": {
+            "a": 2,
+            "b": 0,
+            "draws": 0,
+            "share": {
+              "p": 1,
+              "lo": 0.34237195288961925,
+              "hi": 1
+            }
+          },
+          "qualy": {
+            "a": 2,
+            "b": 0,
+            "draws": 0,
+            "n": 2,
+            "gapPct": -0.3231,
+            "share": {
+              "p": 1,
+              "lo": 0.34237195288961925,
+              "hi": 1
+            }
+          },
+          "points": {
+            "a": 1,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "bearman",
+            "name": "Oliver Bearman",
+            "color": "#404345"
           },
           "b": {
             "id": "ocon",
             "name": "Esteban Ocon",
-            "color": "#b6b9bd"
+            "color": "#8f949a"
           },
           "rounds": 42,
           "race": {
@@ -383,13 +1534,1286 @@
             "a": 58,
             "b": 41
           }
+        },
+        {
+          "a": {
+            "id": "grosjean",
+            "name": "Romain Grosjean",
+            "color": "#64686c"
+          },
+          "b": {
+            "id": "gutierrez",
+            "name": "Esteban Gutiérrez",
+            "color": "#c7cacd"
+          },
+          "rounds": 21,
+          "race": {
+            "a": 9,
+            "b": 12,
+            "draws": 0,
+            "share": {
+              "p": 0.42857142857142855,
+              "lo": 0.24469699486521043,
+              "hi": 0.6345378370296754
+            }
+          },
+          "qualy": {
+            "a": 12,
+            "b": 9,
+            "draws": 0,
+            "n": 21,
+            "gapPct": -0.1429,
+            "share": {
+              "p": 0.5714285714285714,
+              "lo": 0.3654621629703244,
+              "hi": 0.7553030051347894
+            }
+          },
+          "points": {
+            "a": 29,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "grosjean",
+            "name": "Romain Grosjean",
+            "color": "#64686c"
+          },
+          "b": {
+            "id": "kevin_magnussen",
+            "name": "Kevin Magnussen",
+            "color": "#b6b9bd"
+          },
+          "rounds": 77,
+          "race": {
+            "a": 38,
+            "b": 39,
+            "draws": 0,
+            "share": {
+              "p": 0.4935064935064935,
+              "lo": 0.38482830636471144,
+              "hi": 0.6028018246569409
+            }
+          },
+          "qualy": {
+            "a": 39,
+            "b": 38,
+            "draws": 0,
+            "n": 77,
+            "gapPct": -0.0164,
+            "share": {
+              "p": 0.5064935064935064,
+              "lo": 0.39719817534305907,
+              "hi": 0.6151716936352885
+            }
+          },
+          "points": {
+            "a": 75,
+            "b": 96
+          }
+        },
+        {
+          "a": {
+            "id": "hulkenberg",
+            "name": "Nico Hulkenberg",
+            "color": "#8a1538"
+          },
+          "b": {
+            "id": "kevin_magnussen",
+            "name": "Kevin Magnussen",
+            "color": "#b6b9bd"
+          },
+          "rounds": 44,
+          "race": {
+            "a": 30,
+            "b": 14,
+            "draws": 0,
+            "share": {
+              "p": 0.6818181818181818,
+              "lo": 0.5344282746687306,
+              "hi": 0.8000087006832644
+            }
+          },
+          "qualy": {
+            "a": 21,
+            "b": 10,
+            "draws": 0,
+            "n": 31,
+            "gapPct": -0.3137,
+            "share": {
+              "p": 0.6774193548387096,
+              "lo": 0.5014068555995079,
+              "hi": 0.8143076925268695
+            }
+          },
+          "points": {
+            "a": 42,
+            "b": 17
+          }
+        },
+        {
+          "a": {
+            "id": "kevin_magnussen",
+            "name": "Kevin Magnussen",
+            "color": "#b6b9bd"
+          },
+          "b": {
+            "id": "mick_schumacher",
+            "name": "Mick Schumacher",
+            "color": "#404345"
+          },
+          "rounds": 22,
+          "race": {
+            "a": 8,
+            "b": 14,
+            "draws": 0,
+            "share": {
+              "p": 0.36363636363636365,
+              "lo": 0.19732972772607899,
+              "hi": 0.5704865065628195
+            }
+          },
+          "qualy": {
+            "a": 16,
+            "b": 6,
+            "draws": 0,
+            "n": 22,
+            "gapPct": -0.4126,
+            "share": {
+              "p": 0.7272727272727273,
+              "lo": 0.5184787630099802,
+              "hi": 0.8684941798418556
+            }
+          },
+          "points": {
+            "a": 21,
+            "b": 12
+          }
+        },
+        {
+          "a": {
+            "id": "kevin_magnussen",
+            "name": "Kevin Magnussen",
+            "color": "#b6b9bd"
+          },
+          "b": {
+            "id": "pietro_fittipaldi",
+            "name": "Pietro Fittipaldi",
+            "color": "#404345"
+          },
+          "rounds": 2,
+          "race": {
+            "a": 2,
+            "b": 0,
+            "draws": 0,
+            "share": {
+              "p": 1,
+              "lo": 0.34237195288961925,
+              "hi": 1
+            }
+          },
+          "qualy": {
+            "a": 2,
+            "b": 0,
+            "draws": 0,
+            "n": 2,
+            "gapPct": -0.8083,
+            "share": {
+              "p": 1,
+              "lo": 0.34237195288961925,
+              "hi": 1
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "mazepin",
+            "name": "Nikita Mazepin",
+            "color": "#404345"
+          },
+          "b": {
+            "id": "mick_schumacher",
+            "name": "Mick Schumacher",
+            "color": "#404345"
+          },
+          "rounds": 22,
+          "race": {
+            "a": 6,
+            "b": 16,
+            "draws": 0,
+            "share": {
+              "p": 0.2727272727272727,
+              "lo": 0.1315058201581444,
+              "hi": 0.4815212369900198
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 20,
+            "draws": 0,
+            "n": 21,
+            "gapPct": 1.0178,
+            "share": {
+              "p": 0.047619047619047616,
+              "lo": 0.008455769471923294,
+              "hi": 0.22669816586235464
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
         }
       ],
       "color": "#8f949a"
     },
+    "hrt": {
+      "name": "HRT",
+      "pairs": [
+        {
+          "a": {
+            "id": "bruno_senna",
+            "name": "Bruno Senna",
+            "color": "#0b2f63"
+          },
+          "b": {
+            "id": "chandhok",
+            "name": "Karun Chandhok",
+            "color": "#b3b6bc"
+          },
+          "rounds": 9,
+          "race": {
+            "a": 2,
+            "b": 7,
+            "draws": 0,
+            "share": {
+              "p": 0.2222222222222222,
+              "lo": 0.06322376231222723,
+              "hi": 0.5474166563271946
+            }
+          },
+          "qualy": {
+            "a": 6,
+            "b": 3,
+            "draws": 0,
+            "n": 9,
+            "gapPct": -1.2964,
+            "share": {
+              "p": 0.6666666666666666,
+              "lo": 0.35419734749908977,
+              "hi": 0.879418401317257
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "bruno_senna",
+            "name": "Bruno Senna",
+            "color": "#0b2f63"
+          },
+          "b": {
+            "id": "klien",
+            "name": "Christian Klien",
+            "color": "#3e4044"
+          },
+          "rounds": 3,
+          "race": {
+            "a": 2,
+            "b": 1,
+            "draws": 0,
+            "share": {
+              "p": 0.6666666666666666,
+              "lo": 0.2076549551264879,
+              "hi": 0.9385096847238394
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 2,
+            "draws": 0,
+            "n": 3,
+            "gapPct": 0.5817,
+            "share": {
+              "p": 0.3333333333333333,
+              "lo": 0.0614903152761605,
+              "hi": 0.7923450448735121
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "bruno_senna",
+            "name": "Bruno Senna",
+            "color": "#0b2f63"
+          },
+          "b": {
+            "id": "yamamoto",
+            "name": "Sakon Yamamoto",
+            "color": "#c5c7cc"
+          },
+          "rounds": 6,
+          "race": {
+            "a": 4,
+            "b": 2,
+            "draws": 0,
+            "share": {
+              "p": 0.6666666666666666,
+              "lo": 0.29998832134152864,
+              "hi": 0.9032306674407831
+            }
+          },
+          "qualy": {
+            "a": 5,
+            "b": 1,
+            "draws": 0,
+            "n": 6,
+            "gapPct": -0.2304,
+            "share": {
+              "p": 0.8333333333333334,
+              "lo": 0.43649056343635395,
+              "hi": 0.9699474141282697
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "chandhok",
+            "name": "Karun Chandhok",
+            "color": "#b3b6bc"
+          },
+          "b": {
+            "id": "yamamoto",
+            "name": "Sakon Yamamoto",
+            "color": "#c5c7cc"
+          },
+          "rounds": 1,
+          "race": {
+            "a": 1,
+            "b": 0,
+            "draws": 0,
+            "share": {
+              "p": 1,
+              "lo": 0.20654329147389294,
+              "hi": 1
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 0,
+            "draws": 0,
+            "n": 1,
+            "gapPct": -0.4043,
+            "share": {
+              "p": 1,
+              "lo": 0.20654329147389294,
+              "hi": 1
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "karthikeyan",
+            "name": "Narain Karthikeyan",
+            "color": "#61646a"
+          },
+          "b": {
+            "id": "liuzzi",
+            "name": "Vitantonio Liuzzi",
+            "color": "#8a8f98"
+          },
+          "rounds": 8,
+          "race": {
+            "a": 2,
+            "b": 6,
+            "draws": 0,
+            "share": {
+              "p": 0.25,
+              "lo": 0.07147768885802763,
+              "hi": 0.5907301208974108
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 7,
+            "draws": 0,
+            "n": 8,
+            "gapPct": 0.6677,
+            "share": {
+              "p": 0.125,
+              "lo": 0.02241690886329617,
+              "hi": 0.4708948057698615
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "karthikeyan",
+            "name": "Narain Karthikeyan",
+            "color": "#61646a"
+          },
+          "b": {
+            "id": "ricciardo",
+            "name": "Daniel Ricciardo",
+            "color": "#6692ff"
+          },
+          "rounds": 1,
+          "race": {
+            "a": 1,
+            "b": 0,
+            "draws": 0,
+            "share": {
+              "p": 1,
+              "lo": 0.20654329147389294,
+              "hi": 1
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "n": 1,
+            "gapPct": 0.0244,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "karthikeyan",
+            "name": "Narain Karthikeyan",
+            "color": "#61646a"
+          },
+          "b": {
+            "id": "rosa",
+            "name": "Pedro de la Rosa",
+            "color": "#b3b6bc"
+          },
+          "rounds": 20,
+          "race": {
+            "a": 4,
+            "b": 16,
+            "draws": 0,
+            "share": {
+              "p": 0.2,
+              "lo": 0.0806563532712,
+              "hi": 0.41602172202575993
+            }
+          },
+          "qualy": {
+            "a": 3,
+            "b": 16,
+            "draws": 0,
+            "n": 19,
+            "gapPct": 0.6916,
+            "share": {
+              "p": 0.15789473684210525,
+              "lo": 0.055203710399278266,
+              "hi": 0.3756592764317668
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "liuzzi",
+            "name": "Vitantonio Liuzzi",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "ricciardo",
+            "name": "Daniel Ricciardo",
+            "color": "#6692ff"
+          },
+          "rounds": 10,
+          "race": {
+            "a": 3,
+            "b": 7,
+            "draws": 0,
+            "share": {
+              "p": 0.3,
+              "lo": 0.10778928748621183,
+              "hi": 0.6032267800204347
+            }
+          },
+          "qualy": {
+            "a": 6,
+            "b": 4,
+            "draws": 0,
+            "n": 10,
+            "gapPct": -0.1463,
+            "share": {
+              "p": 0.6,
+              "lo": 0.3126695474501864,
+              "hi": 0.8318224187964902
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      ]
+    },
+    "lotus_f1": {
+      "name": "Lotus F1",
+      "pairs": [
+        {
+          "a": {
+            "id": "ambrosio",
+            "name": "Jérôme d'Ambrosio",
+            "color": "#61646a"
+          },
+          "b": {
+            "id": "raikkonen",
+            "name": "Kimi Räikkönen",
+            "color": "#8a8f98"
+          },
+          "rounds": 1,
+          "race": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "n": 1,
+            "gapPct": 0.7859,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 10
+          }
+        },
+        {
+          "a": {
+            "id": "grosjean",
+            "name": "Romain Grosjean",
+            "color": "#64686c"
+          },
+          "b": {
+            "id": "kovalainen",
+            "name": "Heikki Kovalainen",
+            "color": "#b3b6bc"
+          },
+          "rounds": 2,
+          "race": {
+            "a": 1,
+            "b": 1,
+            "draws": 0,
+            "share": {
+              "p": 0.5,
+              "lo": 0.09452865480086614,
+              "hi": 0.9054713451991339
+            }
+          },
+          "qualy": {
+            "a": 2,
+            "b": 0,
+            "draws": 0,
+            "n": 2,
+            "gapPct": -1.0269,
+            "share": {
+              "p": 1,
+              "lo": 0.34237195288961925,
+              "hi": 1
+            }
+          },
+          "points": {
+            "a": 18,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "grosjean",
+            "name": "Romain Grosjean",
+            "color": "#64686c"
+          },
+          "b": {
+            "id": "maldonado",
+            "name": "Pastor Maldonado",
+            "color": "#8a8f98"
+          },
+          "rounds": 38,
+          "race": {
+            "a": 25,
+            "b": 13,
+            "draws": 0,
+            "share": {
+              "p": 0.6578947368421053,
+              "lo": 0.49891811629074545,
+              "hi": 0.7878777997354105
+            }
+          },
+          "qualy": {
+            "a": 33,
+            "b": 5,
+            "draws": 0,
+            "n": 38,
+            "gapPct": -0.5246,
+            "share": {
+              "p": 0.868421052631579,
+              "lo": 0.7267282994850112,
+              "hi": 0.9424621712426856
+            }
+          },
+          "points": {
+            "a": 59,
+            "b": 29
+          }
+        },
+        {
+          "a": {
+            "id": "grosjean",
+            "name": "Romain Grosjean",
+            "color": "#64686c"
+          },
+          "b": {
+            "id": "raikkonen",
+            "name": "Kimi Räikkönen",
+            "color": "#8a8f98"
+          },
+          "rounds": 36,
+          "race": {
+            "a": 8,
+            "b": 28,
+            "draws": 0,
+            "share": {
+              "p": 0.2222222222222222,
+              "lo": 0.11716192974839595,
+              "hi": 0.38085019827859085
+            }
+          },
+          "qualy": {
+            "a": 18,
+            "b": 18,
+            "draws": 0,
+            "n": 36,
+            "gapPct": 0.1313,
+            "share": {
+              "p": 0.5,
+              "lo": 0.34474067624730526,
+              "hi": 0.6552593237526947
+            }
+          },
+          "points": {
+            "a": 210,
+            "b": 380
+          }
+        }
+      ]
+    },
+    "lotus_racing": {
+      "name": "Lotus",
+      "pairs": [
+        {
+          "a": {
+            "id": "chandhok",
+            "name": "Karun Chandhok",
+            "color": "#b3b6bc"
+          },
+          "b": {
+            "id": "kovalainen",
+            "name": "Heikki Kovalainen",
+            "color": "#b3b6bc"
+          },
+          "rounds": 1,
+          "race": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "n": 1,
+            "gapPct": 0.8609,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "kovalainen",
+            "name": "Heikki Kovalainen",
+            "color": "#b3b6bc"
+          },
+          "b": {
+            "id": "trulli",
+            "name": "Jarno Trulli",
+            "color": "#8a8f98"
+          },
+          "rounds": 37,
+          "race": {
+            "a": 25,
+            "b": 12,
+            "draws": 0,
+            "share": {
+              "p": 0.6756756756756757,
+              "lo": 0.5146336850482394,
+              "hi": 0.8036692217918453
+            }
+          },
+          "qualy": {
+            "a": 24,
+            "b": 13,
+            "draws": 0,
+            "n": 37,
+            "gapPct": -0.1677,
+            "share": {
+              "p": 0.6486486486486487,
+              "lo": 0.48758729517569566,
+              "hi": 0.7817459336889914
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      ]
+    },
+    "manor": {
+      "name": "Manor Marussia",
+      "pairs": [
+        {
+          "a": {
+            "id": "haryanto",
+            "name": "Rio Haryanto",
+            "color": "#61646a"
+          },
+          "b": {
+            "id": "wehrlein",
+            "name": "Pascal Wehrlein",
+            "color": "#3e4044"
+          },
+          "rounds": 12,
+          "race": {
+            "a": 2,
+            "b": 10,
+            "draws": 0,
+            "share": {
+              "p": 0.16666666666666666,
+              "lo": 0.04696414761482223,
+              "hi": 0.44803635738467273
+            }
+          },
+          "qualy": {
+            "a": 5,
+            "b": 7,
+            "draws": 0,
+            "n": 12,
+            "gapPct": 0.6382,
+            "share": {
+              "p": 0.4166666666666667,
+              "lo": 0.19325746190524656,
+              "hi": 0.6804926643446272
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 1
+          }
+        },
+        {
+          "a": {
+            "id": "merhi",
+            "name": "Roberto Merhi",
+            "color": "#b3b6bc"
+          },
+          "b": {
+            "id": "stevens",
+            "name": "Will Stevens",
+            "color": "#8a8f98"
+          },
+          "rounds": 13,
+          "race": {
+            "a": 7,
+            "b": 6,
+            "draws": 0,
+            "share": {
+              "p": 0.5384615384615384,
+              "lo": 0.2914343243183205,
+              "hi": 0.7679424569851186
+            }
+          },
+          "qualy": {
+            "a": 3,
+            "b": 7,
+            "draws": 0,
+            "n": 10,
+            "gapPct": 0.3972,
+            "share": {
+              "p": 0.3,
+              "lo": 0.10778928748621183,
+              "hi": 0.6032267800204347
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "ocon",
+            "name": "Esteban Ocon",
+            "color": "#8f949a"
+          },
+          "b": {
+            "id": "wehrlein",
+            "name": "Pascal Wehrlein",
+            "color": "#3e4044"
+          },
+          "rounds": 9,
+          "race": {
+            "a": 6,
+            "b": 3,
+            "draws": 0,
+            "share": {
+              "p": 0.6666666666666666,
+              "lo": 0.35419734749908977,
+              "hi": 0.879418401317257
+            }
+          },
+          "qualy": {
+            "a": 2,
+            "b": 6,
+            "draws": 0,
+            "n": 8,
+            "gapPct": 0.247,
+            "share": {
+              "p": 0.25,
+              "lo": 0.07147768885802763,
+              "hi": 0.5907301208974108
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "rossi",
+            "name": "Alexander Rossi",
+            "color": "#c5c7cc"
+          },
+          "b": {
+            "id": "stevens",
+            "name": "Will Stevens",
+            "color": "#8a8f98"
+          },
+          "rounds": 5,
+          "race": {
+            "a": 4,
+            "b": 1,
+            "draws": 0,
+            "share": {
+              "p": 0.8,
+              "lo": 0.3755282641185388,
+              "hi": 0.9637768390302125
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 2,
+            "draws": 0,
+            "n": 2,
+            "gapPct": 4.4429,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.6576280471103807
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      ]
+    },
+    "marussia": {
+      "name": "Marussia",
+      "pairs": [
+        {
+          "a": {
+            "id": "chilton",
+            "name": "Max Chilton",
+            "color": "#b3b6bc"
+          },
+          "b": {
+            "id": "jules_bianchi",
+            "name": "Jules Bianchi",
+            "color": "#61646a"
+          },
+          "rounds": 34,
+          "race": {
+            "a": 11,
+            "b": 23,
+            "draws": 0,
+            "share": {
+              "p": 0.3235294117647059,
+              "lo": 0.19131451326458573,
+              "hi": 0.4915741595188061
+            }
+          },
+          "qualy": {
+            "a": 5,
+            "b": 29,
+            "draws": 0,
+            "n": 34,
+            "gapPct": 0.6378,
+            "share": {
+              "p": 0.14705882352941177,
+              "lo": 0.06449346382626417,
+              "hi": 0.30128388174051957
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 2
+          }
+        },
+        {
+          "a": {
+            "id": "glock",
+            "name": "Timo Glock",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "pic",
+            "name": "Charles Pic",
+            "color": "#61646a"
+          },
+          "rounds": 20,
+          "race": {
+            "a": 13,
+            "b": 7,
+            "draws": 0,
+            "share": {
+              "p": 0.65,
+              "lo": 0.43285051021946463,
+              "hi": 0.8188104521320554
+            }
+          },
+          "qualy": {
+            "a": 13,
+            "b": 6,
+            "draws": 0,
+            "n": 19,
+            "gapPct": -0.4005,
+            "share": {
+              "p": 0.6842105263157895,
+              "lo": 0.4601001017506463,
+              "hi": 0.846358289955714
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        }
+      ]
+    },
     "mclaren": {
       "name": "McLaren Formula 1 Team",
       "pairs": [
+        {
+          "a": {
+            "id": "alonso",
+            "name": "Fernando Alonso",
+            "color": "#229971"
+          },
+          "b": {
+            "id": "button",
+            "name": "Jenson Button",
+            "color": "#ffac59"
+          },
+          "rounds": 38,
+          "race": {
+            "a": 18,
+            "b": 20,
+            "draws": 0,
+            "share": {
+              "p": 0.47368421052631576,
+              "lo": 0.3247877880894159,
+              "hi": 0.6274128925728913
+            }
+          },
+          "qualy": {
+            "a": 23,
+            "b": 12,
+            "draws": 0,
+            "n": 35,
+            "gapPct": 0.2936,
+            "share": {
+              "p": 0.6571428571428571,
+              "lo": 0.4915164687273671,
+              "hi": 0.7916850471731106
+            }
+          },
+          "points": {
+            "a": 65,
+            "b": 37
+          }
+        },
+        {
+          "a": {
+            "id": "alonso",
+            "name": "Fernando Alonso",
+            "color": "#229971"
+          },
+          "b": {
+            "id": "vandoorne",
+            "name": "Stoffel Vandoorne",
+            "color": "#ffc080"
+          },
+          "rounds": 40,
+          "race": {
+            "a": 22,
+            "b": 18,
+            "draws": 0,
+            "share": {
+              "p": 0.55,
+              "lo": 0.39828829888440775,
+              "hi": 0.6929492471905531
+            }
+          },
+          "qualy": {
+            "a": 36,
+            "b": 4,
+            "draws": 0,
+            "n": 40,
+            "gapPct": -0.3994,
+            "share": {
+              "p": 0.9,
+              "lo": 0.7694792561952611,
+              "hi": 0.9604211124044252
+            }
+          },
+          "points": {
+            "a": 67,
+            "b": 25
+          }
+        },
+        {
+          "a": {
+            "id": "button",
+            "name": "Jenson Button",
+            "color": "#ffac59"
+          },
+          "b": {
+            "id": "hamilton",
+            "name": "Lewis Hamilton",
+            "color": "#e8002d"
+          },
+          "rounds": 58,
+          "race": {
+            "a": 26,
+            "b": 32,
+            "draws": 0,
+            "share": {
+              "p": 0.4482758620689655,
+              "lo": 0.32749651292941145,
+              "hi": 0.5754814177838947
+            }
+          },
+          "qualy": {
+            "a": 14,
+            "b": 44,
+            "draws": 0,
+            "n": 58,
+            "gapPct": 0.2248,
+            "share": {
+              "p": 0.2413793103448276,
+              "lo": 0.14958739726966278,
+              "hi": 0.3653022562968685
+            }
+          },
+          "points": {
+            "a": 672,
+            "b": 657
+          }
+        },
+        {
+          "a": {
+            "id": "button",
+            "name": "Jenson Button",
+            "color": "#ffac59"
+          },
+          "b": {
+            "id": "kevin_magnussen",
+            "name": "Kevin Magnussen",
+            "color": "#b6b9bd"
+          },
+          "rounds": 20,
+          "race": {
+            "a": 16,
+            "b": 4,
+            "draws": 0,
+            "share": {
+              "p": 0.8,
+              "lo": 0.5839782779742401,
+              "hi": 0.9193436467288
+            }
+          },
+          "qualy": {
+            "a": 11,
+            "b": 9,
+            "draws": 0,
+            "n": 20,
+            "gapPct": 0.1113,
+            "share": {
+              "p": 0.55,
+              "lo": 0.3420820083075997,
+              "hi": 0.7418049791429071
+            }
+          },
+          "points": {
+            "a": 126,
+            "b": 55
+          }
+        },
+        {
+          "a": {
+            "id": "button",
+            "name": "Jenson Button",
+            "color": "#ffac59"
+          },
+          "b": {
+            "id": "perez",
+            "name": "Sergio Pérez",
+            "color": "#5b6470"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 13,
+            "b": 6,
+            "draws": 0,
+            "share": {
+              "p": 0.6842105263157895,
+              "lo": 0.4601001017506463,
+              "hi": 0.846358289955714
+            }
+          },
+          "qualy": {
+            "a": 9,
+            "b": 10,
+            "draws": 0,
+            "n": 19,
+            "gapPct": -0.2146,
+            "share": {
+              "p": 0.47368421052631576,
+              "lo": 0.27329505487448547,
+              "hi": 0.6829251748817489
+            }
+          },
+          "points": {
+            "a": 73,
+            "b": 49
+          }
+        },
+        {
+          "a": {
+            "id": "button",
+            "name": "Jenson Button",
+            "color": "#ffac59"
+          },
+          "b": {
+            "id": "vandoorne",
+            "name": "Stoffel Vandoorne",
+            "color": "#ffc080"
+          },
+          "rounds": 2,
+          "race": {
+            "a": 0,
+            "b": 2,
+            "draws": 0,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.6576280471103807
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 2,
+            "draws": 0,
+            "n": 2,
+            "gapPct": 0.1741,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.6576280471103807
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 1
+          }
+        },
         {
           "a": {
             "id": "norris",
@@ -399,34 +2823,112 @@
           "b": {
             "id": "piastri",
             "name": "Oscar Piastri",
-            "color": "#ffac59"
+            "color": "#b35a00"
           },
-          "rounds": 44,
+          "rounds": 90,
           "race": {
-            "a": 24,
-            "b": 19,
+            "a": 57,
+            "b": 32,
             "draws": 1,
             "share": {
-              "p": 0.5581395348837209,
-              "lo": 0.4110735806551171,
-              "hi": 0.6956691437607867
+              "p": 0.6404494382022472,
+              "lo": 0.5368521850687317,
+              "hi": 0.7324236567952603
             }
           },
           "qualy": {
-            "a": 28,
-            "b": 16,
+            "a": 65,
+            "b": 25,
             "draws": 0,
-            "n": 44,
-            "gapPct": -0.1403,
+            "n": 90,
+            "gapPct": -0.2028,
             "share": {
-              "p": 0.6363636363636364,
-              "lo": 0.48866107278891047,
-              "hi": 0.7621666587250857
+              "p": 0.7222222222222222,
+              "lo": 0.6220457832888489,
+              "hi": 0.8042044085237374
             }
           },
           "points": {
-            "a": 629,
-            "b": 560
+            "a": 1157,
+            "b": 909
+          }
+        },
+        {
+          "a": {
+            "id": "norris",
+            "name": "Lando Norris",
+            "color": "#ff8000"
+          },
+          "b": {
+            "id": "ricciardo",
+            "name": "Daniel Ricciardo",
+            "color": "#6692ff"
+          },
+          "rounds": 44,
+          "race": {
+            "a": 32,
+            "b": 12,
+            "draws": 0,
+            "share": {
+              "p": 0.7272727272727273,
+              "lo": 0.581508453144907,
+              "hi": 0.8365377660450867
+            }
+          },
+          "qualy": {
+            "a": 36,
+            "b": 8,
+            "draws": 0,
+            "n": 44,
+            "gapPct": 0.1455,
+            "share": {
+              "p": 0.8181818181818182,
+              "lo": 0.6803916324485767,
+              "hi": 0.9048730744174144
+            }
+          },
+          "points": {
+            "a": 276,
+            "b": 148
+          }
+        },
+        {
+          "a": {
+            "id": "norris",
+            "name": "Lando Norris",
+            "color": "#ff8000"
+          },
+          "b": {
+            "id": "sainz",
+            "name": "Carlos Sainz",
+            "color": "#1868db"
+          },
+          "rounds": 38,
+          "race": {
+            "a": 17,
+            "b": 21,
+            "draws": 0,
+            "share": {
+              "p": 0.4473684210526316,
+              "lo": 0.3014616531155089,
+              "hi": 0.6029397082091058
+            }
+          },
+          "qualy": {
+            "a": 19,
+            "b": 19,
+            "draws": 0,
+            "n": 38,
+            "gapPct": -0.3414,
+            "share": {
+              "p": 0.5,
+              "lo": 0.3484967553286069,
+              "hi": 0.6515032446713931
+            }
+          },
+          "points": {
+            "a": 146,
+            "b": 201
           }
         }
       ],
@@ -439,7 +2941,7 @@
           "a": {
             "id": "antonelli",
             "name": "Andrea Kimi Antonelli",
-            "color": "#73f8e2"
+            "color": "#93fae9"
           },
           "b": {
             "id": "russell",
@@ -473,9 +2975,326 @@
             "a": 546,
             "b": 539
           }
+        },
+        {
+          "a": {
+            "id": "bottas",
+            "name": "Valtteri Bottas",
+            "color": "#949aa2"
+          },
+          "b": {
+            "id": "hamilton",
+            "name": "Lewis Hamilton",
+            "color": "#e8002d"
+          },
+          "rounds": 100,
+          "race": {
+            "a": 25,
+            "b": 75,
+            "draws": 0,
+            "share": {
+              "p": 0.25,
+              "lo": 0.1754509400372426,
+              "hi": 0.3430464637007583
+            }
+          },
+          "qualy": {
+            "a": 30,
+            "b": 70,
+            "draws": 0,
+            "n": 100,
+            "gapPct": 0.2534,
+            "share": {
+              "p": 0.3,
+              "lo": 0.21894753866228117,
+              "hi": 0.39585038432811953
+            }
+          },
+          "points": {
+            "a": 1316,
+            "b": 1916.5
+          }
+        },
+        {
+          "a": {
+            "id": "bottas",
+            "name": "Valtteri Bottas",
+            "color": "#949aa2"
+          },
+          "b": {
+            "id": "russell",
+            "name": "George Russell",
+            "color": "#27f4d2"
+          },
+          "rounds": 1,
+          "race": {
+            "a": 1,
+            "b": 0,
+            "draws": 0,
+            "share": {
+              "p": 1,
+              "lo": 0.20654329147389294,
+              "hi": 1
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 0,
+            "draws": 0,
+            "n": 1,
+            "gapPct": -0.0487,
+            "share": {
+              "p": 1,
+              "lo": 0.20654329147389294,
+              "hi": 1
+            }
+          },
+          "points": {
+            "a": 4,
+            "b": 3
+          }
+        },
+        {
+          "a": {
+            "id": "hamilton",
+            "name": "Lewis Hamilton",
+            "color": "#e8002d"
+          },
+          "b": {
+            "id": "rosberg",
+            "name": "Nico Rosberg",
+            "color": "#73f8e2"
+          },
+          "rounds": 78,
+          "race": {
+            "a": 45,
+            "b": 33,
+            "draws": 0,
+            "share": {
+              "p": 0.5769230769230769,
+              "lo": 0.46621355164287304,
+              "hi": 0.680411147776493
+            }
+          },
+          "qualy": {
+            "a": 42,
+            "b": 36,
+            "draws": 0,
+            "n": 78,
+            "gapPct": 0.2168,
+            "share": {
+              "p": 0.5384615384615384,
+              "lo": 0.42863448388730346,
+              "hi": 0.6446778658223795
+            }
+          },
+          "points": {
+            "a": 1334,
+            "b": 1195
+          }
+        },
+        {
+          "a": {
+            "id": "hamilton",
+            "name": "Lewis Hamilton",
+            "color": "#e8002d"
+          },
+          "b": {
+            "id": "russell",
+            "name": "George Russell",
+            "color": "#27f4d2"
+          },
+          "rounds": 68,
+          "race": {
+            "a": 34,
+            "b": 34,
+            "draws": 0,
+            "share": {
+              "p": 0.5,
+              "lo": 0.3843786388809909,
+              "hi": 0.6156213611190091
+            }
+          },
+          "qualy": {
+            "a": 29,
+            "b": 39,
+            "draws": 0,
+            "n": 68,
+            "gapPct": 0.5233,
+            "share": {
+              "p": 0.4264705882352941,
+              "lo": 0.31597057562082875,
+              "hi": 0.5448343062303549
+            }
+          },
+          "points": {
+            "a": 657,
+            "b": 645
+          }
+        },
+        {
+          "a": {
+            "id": "michael_schumacher",
+            "name": "Michael Schumacher",
+            "color": "#1bab93"
+          },
+          "b": {
+            "id": "rosberg",
+            "name": "Nico Rosberg",
+            "color": "#73f8e2"
+          },
+          "rounds": 58,
+          "race": {
+            "a": 22,
+            "b": 36,
+            "draws": 0,
+            "share": {
+              "p": 0.3793103448275862,
+              "lo": 0.2656408890260369,
+              "hi": 0.5079742826383442
+            }
+          },
+          "qualy": {
+            "a": 19,
+            "b": 38,
+            "draws": 0,
+            "n": 57,
+            "gapPct": 0.1699,
+            "share": {
+              "p": 0.3333333333333333,
+              "lo": 0.2249363598222627,
+              "hi": 0.4627773097722252
+            }
+          },
+          "points": {
+            "a": 197,
+            "b": 324
+          }
         }
       ],
       "color": "#27f4d2"
+    },
+    "racing_point": {
+      "name": "Racing Point",
+      "pairs": [
+        {
+          "a": {
+            "id": "hulkenberg",
+            "name": "Nico Hulkenberg",
+            "color": "#8a1538"
+          },
+          "b": {
+            "id": "perez",
+            "name": "Sergio Pérez",
+            "color": "#5b6470"
+          },
+          "rounds": 1,
+          "race": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "n": 1,
+            "gapPct": 1.0342,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "points": {
+            "a": 4,
+            "b": 12
+          }
+        },
+        {
+          "a": {
+            "id": "hulkenberg",
+            "name": "Nico Hulkenberg",
+            "color": "#8a1538"
+          },
+          "b": {
+            "id": "stroll",
+            "name": "Lance Stroll",
+            "color": "#186b4f"
+          },
+          "rounds": 2,
+          "race": {
+            "a": 0,
+            "b": 2,
+            "draws": 0,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.6576280471103807
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 1,
+            "draws": 0,
+            "n": 2,
+            "gapPct": -0.1626,
+            "share": {
+              "p": 0.5,
+              "lo": 0.09452865480086614,
+              "hi": 0.9054713451991339
+            }
+          },
+          "points": {
+            "a": 6,
+            "b": 10
+          }
+        },
+        {
+          "a": {
+            "id": "perez",
+            "name": "Sergio Pérez",
+            "color": "#5b6470"
+          },
+          "b": {
+            "id": "stroll",
+            "name": "Lance Stroll",
+            "color": "#186b4f"
+          },
+          "rounds": 35,
+          "race": {
+            "a": 25,
+            "b": 10,
+            "draws": 0,
+            "share": {
+              "p": 0.7142857142857143,
+              "lo": 0.5494475193017891,
+              "hi": 0.8367363660170444
+            }
+          },
+          "qualy": {
+            "a": 29,
+            "b": 6,
+            "draws": 0,
+            "n": 35,
+            "gapPct": -0.0983,
+            "share": {
+              "p": 0.8285714285714286,
+              "lo": 0.6731739236041119,
+              "hi": 0.9189747005514328
+            }
+          },
+          "points": {
+            "a": 165,
+            "b": 86
+          }
+        }
+      ]
     },
     "rb": {
       "name": "RB F1 Team",
@@ -484,12 +3303,12 @@
           "a": {
             "id": "hadjar",
             "name": "Isack Hadjar",
-            "color": "#7ca3da"
+            "color": "#264f8b"
           },
           "b": {
             "id": "lawson",
             "name": "Liam Lawson",
-            "color": "#6692ff"
+            "color": "#4766b3"
           },
           "rounds": 21,
           "race": {
@@ -523,7 +3342,7 @@
           "a": {
             "id": "hadjar",
             "name": "Isack Hadjar",
-            "color": "#7ca3da"
+            "color": "#264f8b"
           },
           "b": {
             "id": "tsunoda",
@@ -562,12 +3381,12 @@
           "a": {
             "id": "lawson",
             "name": "Liam Lawson",
-            "color": "#6692ff"
+            "color": "#4766b3"
           },
           "b": {
             "id": "lindblad",
             "name": "Arvid Lindblad",
-            "color": "#4766b3"
+            "color": "#b3c9ff"
           },
           "rounds": 20,
           "race": {
@@ -599,9 +3418,48 @@
         },
         {
           "a": {
+            "id": "lawson",
+            "name": "Liam Lawson",
+            "color": "#4766b3"
+          },
+          "b": {
+            "id": "tsunoda",
+            "name": "Yuki Tsunoda",
+            "color": "#9cb8ff"
+          },
+          "rounds": 5,
+          "race": {
+            "a": 1,
+            "b": 4,
+            "draws": 0,
+            "share": {
+              "p": 0.2,
+              "lo": 0.03622316096978745,
+              "hi": 0.6244717358814613
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 4,
+            "draws": 0,
+            "n": 5,
+            "gapPct": 0.2665,
+            "share": {
+              "p": 0.2,
+              "lo": 0.03622316096978745,
+              "hi": 0.6244717358814613
+            }
+          },
+          "points": {
+            "a": 4,
+            "b": 6
+          }
+        },
+        {
+          "a": {
             "id": "lindblad",
             "name": "Arvid Lindblad",
-            "color": "#4766b3"
+            "color": "#b3c9ff"
           },
           "b": {
             "id": "tsunoda",
@@ -635,6 +3493,45 @@
             "a": 6,
             "b": 1
           }
+        },
+        {
+          "a": {
+            "id": "ricciardo",
+            "name": "Daniel Ricciardo",
+            "color": "#6692ff"
+          },
+          "b": {
+            "id": "tsunoda",
+            "name": "Yuki Tsunoda",
+            "color": "#9cb8ff"
+          },
+          "rounds": 18,
+          "race": {
+            "a": 9,
+            "b": 9,
+            "draws": 0,
+            "share": {
+              "p": 0.5,
+              "lo": 0.2903070395897999,
+              "hi": 0.7096929604102
+            }
+          },
+          "qualy": {
+            "a": 6,
+            "b": 12,
+            "draws": 0,
+            "n": 18,
+            "gapPct": 0.04,
+            "share": {
+              "p": 0.3333333333333333,
+              "lo": 0.1627855436366286,
+              "hi": 0.5625093065574964
+            }
+          },
+          "points": {
+            "a": 7,
+            "b": 21
+          }
         }
       ],
       "color": "#6692ff"
@@ -644,9 +3541,87 @@
       "pairs": [
         {
           "a": {
+            "id": "albon",
+            "name": "Alex Albon",
+            "color": "#114999"
+          },
+          "b": {
+            "id": "max_verstappen",
+            "name": "Max Verstappen",
+            "color": "#3671c6"
+          },
+          "rounds": 26,
+          "race": {
+            "a": 9,
+            "b": 17,
+            "draws": 0,
+            "share": {
+              "p": 0.34615384615384615,
+              "lo": 0.19412014972852126,
+              "hi": 0.5377977099036699
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 24,
+            "draws": 1,
+            "n": 26,
+            "gapPct": 0.9439,
+            "share": {
+              "p": 0.04,
+              "lo": 0.007096050386699165,
+              "hi": 0.19544472405022525
+            }
+          },
+          "points": {
+            "a": 181,
+            "b": 311
+          }
+        },
+        {
+          "a": {
+            "id": "gasly",
+            "name": "Pierre Gasly",
+            "color": "#ff87bc"
+          },
+          "b": {
+            "id": "max_verstappen",
+            "name": "Max Verstappen",
+            "color": "#3671c6"
+          },
+          "rounds": 12,
+          "race": {
+            "a": 1,
+            "b": 11,
+            "draws": 0,
+            "share": {
+              "p": 0.08333333333333333,
+              "lo": 0.014864709450773478,
+              "hi": 0.35388592179859524
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 11,
+            "draws": 0,
+            "n": 12,
+            "gapPct": 0.5379,
+            "share": {
+              "p": 0.08333333333333333,
+              "lo": 0.014864709450773478,
+              "hi": 0.35388592179859524
+            }
+          },
+          "points": {
+            "a": 63,
+            "b": 181
+          }
+        },
+        {
+          "a": {
             "id": "hadjar",
             "name": "Isack Hadjar",
-            "color": "#7ca3da"
+            "color": "#264f8b"
           },
           "b": {
             "id": "max_verstappen",
@@ -683,9 +3658,48 @@
         },
         {
           "a": {
+            "id": "kvyat",
+            "name": "Daniil Kvyat",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "ricciardo",
+            "name": "Daniel Ricciardo",
+            "color": "#6692ff"
+          },
+          "rounds": 23,
+          "race": {
+            "a": 11,
+            "b": 12,
+            "draws": 0,
+            "share": {
+              "p": 0.4782608695652174,
+              "lo": 0.2923686953994572,
+              "hi": 0.6703757013578151
+            }
+          },
+          "qualy": {
+            "a": 6,
+            "b": 17,
+            "draws": 0,
+            "n": 23,
+            "gapPct": 0.3071,
+            "share": {
+              "p": 0.2608695652173913,
+              "lo": 0.1254844588924897,
+              "hi": 0.4647039054375056
+            }
+          },
+          "points": {
+            "a": 116,
+            "b": 128
+          }
+        },
+        {
+          "a": {
             "id": "lawson",
             "name": "Liam Lawson",
-            "color": "#6692ff"
+            "color": "#4766b3"
           },
           "b": {
             "id": "max_verstappen",
@@ -727,6 +3741,84 @@
             "color": "#3671c6"
           },
           "b": {
+            "id": "perez",
+            "name": "Sergio Pérez",
+            "color": "#5b6470"
+          },
+          "rounds": 89,
+          "race": {
+            "a": 78,
+            "b": 11,
+            "draws": 0,
+            "share": {
+              "p": 0.8764044943820225,
+              "lo": 0.7920937020326948,
+              "hi": 0.9295655541628038
+            }
+          },
+          "qualy": {
+            "a": 81,
+            "b": 8,
+            "draws": 0,
+            "n": 89,
+            "gapPct": -1.1953,
+            "share": {
+              "p": 0.9101123595505618,
+              "lo": 0.8325373339659181,
+              "hi": 0.9537481242769386
+            }
+          },
+          "points": {
+            "a": 1742.5,
+            "b": 879
+          }
+        },
+        {
+          "a": {
+            "id": "max_verstappen",
+            "name": "Max Verstappen",
+            "color": "#3671c6"
+          },
+          "b": {
+            "id": "ricciardo",
+            "name": "Daniel Ricciardo",
+            "color": "#6692ff"
+          },
+          "rounds": 58,
+          "race": {
+            "a": 34,
+            "b": 24,
+            "draws": 0,
+            "share": {
+              "p": 0.5862068965517241,
+              "lo": 0.4579817755925391,
+              "hi": 0.7037216732186171
+            }
+          },
+          "qualy": {
+            "a": 33,
+            "b": 25,
+            "draws": 0,
+            "n": 58,
+            "gapPct": -0.0161,
+            "share": {
+              "p": 0.5689655172413793,
+              "lo": 0.44117876705727427,
+              "hi": 0.6881839919916508
+            }
+          },
+          "points": {
+            "a": 608,
+            "b": 590
+          }
+        },
+        {
+          "a": {
+            "id": "max_verstappen",
+            "name": "Max Verstappen",
+            "color": "#3671c6"
+          },
+          "b": {
             "id": "tsunoda",
             "name": "Yuki Tsunoda",
             "color": "#9cb8ff"
@@ -758,9 +3850,404 @@
             "a": 359,
             "b": 21
           }
+        },
+        {
+          "a": {
+            "id": "ricciardo",
+            "name": "Daniel Ricciardo",
+            "color": "#6692ff"
+          },
+          "b": {
+            "id": "vettel",
+            "name": "Sebastian Vettel",
+            "color": "#6fbda3"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 13,
+            "b": 6,
+            "draws": 0,
+            "share": {
+              "p": 0.6842105263157895,
+              "lo": 0.4601001017506463,
+              "hi": 0.846358289955714
+            }
+          },
+          "qualy": {
+            "a": 11,
+            "b": 7,
+            "draws": 0,
+            "n": 18,
+            "gapPct": -0.0536,
+            "share": {
+              "p": 0.6111111111111112,
+              "lo": 0.3861866858065617,
+              "hi": 0.7969500807306884
+            }
+          },
+          "points": {
+            "a": 238,
+            "b": 167
+          }
+        },
+        {
+          "a": {
+            "id": "vettel",
+            "name": "Sebastian Vettel",
+            "color": "#6fbda3"
+          },
+          "b": {
+            "id": "webber",
+            "name": "Mark Webber",
+            "color": "#7ca3da"
+          },
+          "rounds": 77,
+          "race": {
+            "a": 59,
+            "b": 18,
+            "draws": 0,
+            "share": {
+              "p": 0.7662337662337663,
+              "lo": 0.6604596119506299,
+              "hi": 0.8467050161616292
+            }
+          },
+          "qualy": {
+            "a": 56,
+            "b": 21,
+            "draws": 0,
+            "n": 77,
+            "gapPct": -0.2931,
+            "share": {
+              "p": 0.7272727272727273,
+              "lo": 0.6187889696433608,
+              "hi": 0.8141564445988116
+            }
+          },
+          "points": {
+            "a": 1326,
+            "b": 878
+          }
         }
       ],
       "color": "#3671c6"
+    },
+    "renault": {
+      "name": "Renault",
+      "pairs": [
+        {
+          "a": {
+            "id": "bruno_senna",
+            "name": "Bruno Senna",
+            "color": "#0b2f63"
+          },
+          "b": {
+            "id": "petrov",
+            "name": "Vitaly Petrov",
+            "color": "#b3b6bc"
+          },
+          "rounds": 8,
+          "race": {
+            "a": 3,
+            "b": 5,
+            "draws": 0,
+            "share": {
+              "p": 0.375,
+              "lo": 0.13684175946152105,
+              "hi": 0.6942621454161981
+            }
+          },
+          "qualy": {
+            "a": 3,
+            "b": 5,
+            "draws": 0,
+            "n": 8,
+            "gapPct": -0.1555,
+            "share": {
+              "p": 0.375,
+              "lo": 0.13684175946152105,
+              "hi": 0.6942621454161981
+            }
+          },
+          "points": {
+            "a": 2,
+            "b": 5
+          }
+        },
+        {
+          "a": {
+            "id": "heidfeld",
+            "name": "Nick Heidfeld",
+            "color": "#b3b6bc"
+          },
+          "b": {
+            "id": "petrov",
+            "name": "Vitaly Petrov",
+            "color": "#b3b6bc"
+          },
+          "rounds": 11,
+          "race": {
+            "a": 6,
+            "b": 5,
+            "draws": 0,
+            "share": {
+              "p": 0.5454545454545454,
+              "lo": 0.28008775568998817,
+              "hi": 0.7872904245601196
+            }
+          },
+          "qualy": {
+            "a": 3,
+            "b": 7,
+            "draws": 0,
+            "n": 10,
+            "gapPct": 0.5569,
+            "share": {
+              "p": 0.3,
+              "lo": 0.10778928748621183,
+              "hi": 0.6032267800204347
+            }
+          },
+          "points": {
+            "a": 34,
+            "b": 32
+          }
+        },
+        {
+          "a": {
+            "id": "hulkenberg",
+            "name": "Nico Hulkenberg",
+            "color": "#8a1538"
+          },
+          "b": {
+            "id": "jolyon_palmer",
+            "name": "Jolyon Palmer",
+            "color": "#8a8f98"
+          },
+          "rounds": 16,
+          "race": {
+            "a": 10,
+            "b": 6,
+            "draws": 0,
+            "share": {
+              "p": 0.625,
+              "lo": 0.3864064709793481,
+              "hi": 0.815190174452472
+            }
+          },
+          "qualy": {
+            "a": 14,
+            "b": 1,
+            "draws": 0,
+            "n": 15,
+            "gapPct": -0.9534,
+            "share": {
+              "p": 0.9333333333333333,
+              "lo": 0.7018292244757601,
+              "hi": 0.9881334113938051
+            }
+          },
+          "points": {
+            "a": 34,
+            "b": 8
+          }
+        },
+        {
+          "a": {
+            "id": "hulkenberg",
+            "name": "Nico Hulkenberg",
+            "color": "#8a1538"
+          },
+          "b": {
+            "id": "ricciardo",
+            "name": "Daniel Ricciardo",
+            "color": "#6692ff"
+          },
+          "rounds": 21,
+          "race": {
+            "a": 9,
+            "b": 12,
+            "draws": 0,
+            "share": {
+              "p": 0.42857142857142855,
+              "lo": 0.24469699486521043,
+              "hi": 0.6345378370296754
+            }
+          },
+          "qualy": {
+            "a": 8,
+            "b": 13,
+            "draws": 0,
+            "n": 21,
+            "gapPct": 0.0692,
+            "share": {
+              "p": 0.38095238095238093,
+              "lo": 0.20750767797982506,
+              "hi": 0.5912170418449848
+            }
+          },
+          "points": {
+            "a": 37,
+            "b": 54
+          }
+        },
+        {
+          "a": {
+            "id": "hulkenberg",
+            "name": "Nico Hulkenberg",
+            "color": "#8a1538"
+          },
+          "b": {
+            "id": "sainz",
+            "name": "Carlos Sainz",
+            "color": "#1868db"
+          },
+          "rounds": 25,
+          "race": {
+            "a": 12,
+            "b": 13,
+            "draws": 0,
+            "share": {
+              "p": 0.48,
+              "lo": 0.30031003928960015,
+              "hi": 0.6650178204685269
+            }
+          },
+          "qualy": {
+            "a": 16,
+            "b": 9,
+            "draws": 0,
+            "n": 25,
+            "gapPct": 0.1286,
+            "share": {
+              "p": 0.64,
+              "lo": 0.44518154601046633,
+              "hi": 0.7975234356826436
+            }
+          },
+          "points": {
+            "a": 78,
+            "b": 59
+          }
+        },
+        {
+          "a": {
+            "id": "jolyon_palmer",
+            "name": "Jolyon Palmer",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "kevin_magnussen",
+            "name": "Kevin Magnussen",
+            "color": "#b6b9bd"
+          },
+          "rounds": 21,
+          "race": {
+            "a": 9,
+            "b": 12,
+            "draws": 0,
+            "share": {
+              "p": 0.42857142857142855,
+              "lo": 0.24469699486521043,
+              "hi": 0.6345378370296754
+            }
+          },
+          "qualy": {
+            "a": 8,
+            "b": 11,
+            "draws": 0,
+            "n": 19,
+            "gapPct": 0.0544,
+            "share": {
+              "p": 0.42105263157894735,
+              "lo": 0.2314162039203038,
+              "hi": 0.6372444853483988
+            }
+          },
+          "points": {
+            "a": 1,
+            "b": 7
+          }
+        },
+        {
+          "a": {
+            "id": "kubica",
+            "name": "Robert Kubica",
+            "color": "#61646a"
+          },
+          "b": {
+            "id": "petrov",
+            "name": "Vitaly Petrov",
+            "color": "#b3b6bc"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 17,
+            "b": 2,
+            "draws": 0,
+            "share": {
+              "p": 0.8947368421052632,
+              "lo": 0.686054495051583,
+              "hi": 0.9706420586049034
+            }
+          },
+          "qualy": {
+            "a": 17,
+            "b": 2,
+            "draws": 0,
+            "n": 19,
+            "gapPct": -0.825,
+            "share": {
+              "p": 0.8947368421052632,
+              "lo": 0.686054495051583,
+              "hi": 0.9706420586049034
+            }
+          },
+          "points": {
+            "a": 136,
+            "b": 27
+          }
+        },
+        {
+          "a": {
+            "id": "ocon",
+            "name": "Esteban Ocon",
+            "color": "#8f949a"
+          },
+          "b": {
+            "id": "ricciardo",
+            "name": "Daniel Ricciardo",
+            "color": "#6692ff"
+          },
+          "rounds": 17,
+          "race": {
+            "a": 4,
+            "b": 13,
+            "draws": 0,
+            "share": {
+              "p": 0.23529411764705882,
+              "lo": 0.0955488907167594,
+              "hi": 0.47262245889171595
+            }
+          },
+          "qualy": {
+            "a": 2,
+            "b": 15,
+            "draws": 0,
+            "n": 17,
+            "gapPct": 0.2617,
+            "share": {
+              "p": 0.11764705882352941,
+              "lo": 0.03287908001292092,
+              "hi": 0.3433684249770991
+            }
+          },
+          "points": {
+            "a": 62,
+            "b": 119
+          }
+        }
+      ]
     },
     "sauber": {
       "name": "Sauber F1 Team",
@@ -769,12 +4256,12 @@
           "a": {
             "id": "bortoleto",
             "name": "Gabriel Bortoleto",
-            "color": "#8a1538"
+            "color": "#b3677e"
           },
           "b": {
             "id": "hulkenberg",
             "name": "Nico Hulkenberg",
-            "color": "#b3677e"
+            "color": "#8a1538"
           },
           "rounds": 22,
           "race": {
@@ -803,6 +4290,874 @@
             "a": 15,
             "b": 49
           }
+        },
+        {
+          "a": {
+            "id": "bottas",
+            "name": "Valtteri Bottas",
+            "color": "#949aa2"
+          },
+          "b": {
+            "id": "zhou",
+            "name": "Guanyu Zhou",
+            "color": "#61646a"
+          },
+          "rounds": 24,
+          "race": {
+            "a": 14,
+            "b": 10,
+            "draws": 0,
+            "share": {
+              "p": 0.5833333333333334,
+              "lo": 0.3883433764938864,
+              "hi": 0.7553265275346177
+            }
+          },
+          "qualy": {
+            "a": 8,
+            "b": 3,
+            "draws": 0,
+            "n": 11,
+            "gapPct": -0.3834,
+            "share": {
+              "p": 0.7272727272727273,
+              "lo": 0.4343497069897537,
+              "hi": 0.9025411942607853
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 4
+          }
+        },
+        {
+          "a": {
+            "id": "ericsson",
+            "name": "Marcus Ericsson",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "giovinazzi",
+            "name": "Antonio Giovinazzi",
+            "color": "#b3b6bc"
+          },
+          "rounds": 2,
+          "race": {
+            "a": 1,
+            "b": 1,
+            "draws": 0,
+            "share": {
+              "p": 0.5,
+              "lo": 0.09452865480086614,
+              "hi": 0.9054713451991339
+            }
+          },
+          "qualy": {
+            "a": 2,
+            "b": 0,
+            "draws": 0,
+            "n": 2,
+            "gapPct": -0.1433,
+            "share": {
+              "p": 1,
+              "lo": 0.34237195288961925,
+              "hi": 1
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "ericsson",
+            "name": "Marcus Ericsson",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "leclerc",
+            "name": "Charles Leclerc",
+            "color": "#f05977"
+          },
+          "rounds": 21,
+          "race": {
+            "a": 9,
+            "b": 12,
+            "draws": 0,
+            "share": {
+              "p": 0.42857142857142855,
+              "lo": 0.24469699486521043,
+              "hi": 0.6345378370296754
+            }
+          },
+          "qualy": {
+            "a": 4,
+            "b": 17,
+            "draws": 0,
+            "n": 21,
+            "gapPct": 0.6981,
+            "share": {
+              "p": 0.19047619047619047,
+              "lo": 0.07667440615177301,
+              "hi": 0.40000986539273287
+            }
+          },
+          "points": {
+            "a": 9,
+            "b": 39
+          }
+        },
+        {
+          "a": {
+            "id": "ericsson",
+            "name": "Marcus Ericsson",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "nasr",
+            "name": "Felipe Nasr",
+            "color": "#c5c7cc"
+          },
+          "rounds": 40,
+          "race": {
+            "a": 21,
+            "b": 19,
+            "draws": 0,
+            "share": {
+              "p": 0.525,
+              "lo": 0.37497106853929735,
+              "hi": 0.6706477044981831
+            }
+          },
+          "qualy": {
+            "a": 22,
+            "b": 17,
+            "draws": 0,
+            "n": 39,
+            "gapPct": 0.131,
+            "share": {
+              "p": 0.5641025641025641,
+              "lo": 0.40975423474522105,
+              "hi": 0.7069547583829534
+            }
+          },
+          "points": {
+            "a": 9,
+            "b": 29
+          }
+        },
+        {
+          "a": {
+            "id": "ericsson",
+            "name": "Marcus Ericsson",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "wehrlein",
+            "name": "Pascal Wehrlein",
+            "color": "#3e4044"
+          },
+          "rounds": 18,
+          "race": {
+            "a": 7,
+            "b": 11,
+            "draws": 0,
+            "share": {
+              "p": 0.3888888888888889,
+              "lo": 0.20304991926931162,
+              "hi": 0.6138133141934384
+            }
+          },
+          "qualy": {
+            "a": 7,
+            "b": 11,
+            "draws": 0,
+            "n": 18,
+            "gapPct": 0.0483,
+            "share": {
+              "p": 0.3888888888888889,
+              "lo": 0.20304991926931162,
+              "hi": 0.6138133141934384
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 5
+          }
+        },
+        {
+          "a": {
+            "id": "gutierrez",
+            "name": "Esteban Gutiérrez",
+            "color": "#c7cacd"
+          },
+          "b": {
+            "id": "hulkenberg",
+            "name": "Nico Hulkenberg",
+            "color": "#8a1538"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 5,
+            "b": 14,
+            "draws": 0,
+            "share": {
+              "p": 0.2631578947368421,
+              "lo": 0.11806238339540162,
+              "hi": 0.48791968441070643
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 18,
+            "draws": 0,
+            "n": 19,
+            "gapPct": 0.8575,
+            "share": {
+              "p": 0.05263157894736842,
+              "lo": 0.009351752490529969,
+              "hi": 0.2463921533654521
+            }
+          },
+          "points": {
+            "a": 6,
+            "b": 51
+          }
+        },
+        {
+          "a": {
+            "id": "gutierrez",
+            "name": "Esteban Gutiérrez",
+            "color": "#c7cacd"
+          },
+          "b": {
+            "id": "sutil",
+            "name": "Adrian Sutil",
+            "color": "#b3b6bc"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 11,
+            "b": 8,
+            "draws": 0,
+            "share": {
+              "p": 0.5789473684210527,
+              "lo": 0.36275551465160105,
+              "hi": 0.7685837960796962
+            }
+          },
+          "qualy": {
+            "a": 8,
+            "b": 11,
+            "draws": 0,
+            "n": 19,
+            "gapPct": 0.1969,
+            "share": {
+              "p": 0.42105263157894735,
+              "lo": 0.2314162039203038,
+              "hi": 0.6372444853483988
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "heidfeld",
+            "name": "Nick Heidfeld",
+            "color": "#b3b6bc"
+          },
+          "b": {
+            "id": "kobayashi",
+            "name": "Kamui Kobayashi",
+            "color": "#8a8f98"
+          },
+          "rounds": 5,
+          "race": {
+            "a": 2,
+            "b": 3,
+            "draws": 0,
+            "share": {
+              "p": 0.4,
+              "lo": 0.1176182311592533,
+              "hi": 0.769280067791163
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 4,
+            "draws": 0,
+            "n": 5,
+            "gapPct": 0.3434,
+            "share": {
+              "p": 0.2,
+              "lo": 0.03622316096978745,
+              "hi": 0.6244717358814613
+            }
+          },
+          "points": {
+            "a": 6,
+            "b": 11
+          }
+        },
+        {
+          "a": {
+            "id": "kobayashi",
+            "name": "Kamui Kobayashi",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "perez",
+            "name": "Sergio Pérez",
+            "color": "#5b6470"
+          },
+          "rounds": 38,
+          "race": {
+            "a": 21,
+            "b": 17,
+            "draws": 0,
+            "share": {
+              "p": 0.5526315789473685,
+              "lo": 0.3970602917908942,
+              "hi": 0.6985383468844911
+            }
+          },
+          "qualy": {
+            "a": 15,
+            "b": 21,
+            "draws": 0,
+            "n": 36,
+            "gapPct": -0.0167,
+            "share": {
+              "p": 0.4166666666666667,
+              "lo": 0.2714033350508729,
+              "hi": 0.5780003033572231
+            }
+          },
+          "points": {
+            "a": 84,
+            "b": 80
+          }
+        },
+        {
+          "a": {
+            "id": "kobayashi",
+            "name": "Kamui Kobayashi",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "rosa",
+            "name": "Pedro de la Rosa",
+            "color": "#b3b6bc"
+          },
+          "rounds": 15,
+          "race": {
+            "a": 9,
+            "b": 6,
+            "draws": 0,
+            "share": {
+              "p": 0.6,
+              "lo": 0.357464427565077,
+              "hi": 0.8017577191740534
+            }
+          },
+          "qualy": {
+            "a": 8,
+            "b": 7,
+            "draws": 0,
+            "n": 15,
+            "gapPct": -0.2954,
+            "share": {
+              "p": 0.5333333333333333,
+              "lo": 0.3011663015105079,
+              "hi": 0.7519077474025355
+            }
+          },
+          "points": {
+            "a": 27,
+            "b": 6
+          }
+        }
+      ]
+    },
+    "toro_rosso": {
+      "name": "Toro Rosso",
+      "pairs": [
+        {
+          "a": {
+            "id": "albon",
+            "name": "Alex Albon",
+            "color": "#114999"
+          },
+          "b": {
+            "id": "kvyat",
+            "name": "Daniil Kvyat",
+            "color": "#8a8f98"
+          },
+          "rounds": 12,
+          "race": {
+            "a": 5,
+            "b": 7,
+            "draws": 0,
+            "share": {
+              "p": 0.4166666666666667,
+              "lo": 0.19325746190524656,
+              "hi": 0.6804926643446272
+            }
+          },
+          "qualy": {
+            "a": 6,
+            "b": 5,
+            "draws": 0,
+            "n": 11,
+            "gapPct": -0.019,
+            "share": {
+              "p": 0.5454545454545454,
+              "lo": 0.28008775568998817,
+              "hi": 0.7872904245601196
+            }
+          },
+          "points": {
+            "a": 16,
+            "b": 27
+          }
+        },
+        {
+          "a": {
+            "id": "alguersuari",
+            "name": "Jaime Alguersuari",
+            "color": "#b3b6bc"
+          },
+          "b": {
+            "id": "buemi",
+            "name": "Sébastien Buemi",
+            "color": "#61646a"
+          },
+          "rounds": 38,
+          "race": {
+            "a": 21,
+            "b": 17,
+            "draws": 0,
+            "share": {
+              "p": 0.5526315789473685,
+              "lo": 0.3970602917908942,
+              "hi": 0.6985383468844911
+            }
+          },
+          "qualy": {
+            "a": 14,
+            "b": 24,
+            "draws": 0,
+            "n": 38,
+            "gapPct": 0.151,
+            "share": {
+              "p": 0.3684210526315789,
+              "lo": 0.23384013155413794,
+              "hi": 0.5271632717573987
+            }
+          },
+          "points": {
+            "a": 31,
+            "b": 23
+          }
+        },
+        {
+          "a": {
+            "id": "brendon_hartley",
+            "name": "Brendon Hartley",
+            "color": "#c5c7cc"
+          },
+          "b": {
+            "id": "gasly",
+            "name": "Pierre Gasly",
+            "color": "#ff87bc"
+          },
+          "rounds": 24,
+          "race": {
+            "a": 9,
+            "b": 15,
+            "draws": 0,
+            "share": {
+              "p": 0.375,
+              "lo": 0.21159133433631458,
+              "hi": 0.5729038096209293
+            }
+          },
+          "qualy": {
+            "a": 7,
+            "b": 16,
+            "draws": 0,
+            "n": 23,
+            "gapPct": 0.7334,
+            "share": {
+              "p": 0.30434782608695654,
+              "lo": 0.15603828020972454,
+              "hi": 0.5086612906057261
+            }
+          },
+          "points": {
+            "a": 4,
+            "b": 29
+          }
+        },
+        {
+          "a": {
+            "id": "brendon_hartley",
+            "name": "Brendon Hartley",
+            "color": "#c5c7cc"
+          },
+          "b": {
+            "id": "kvyat",
+            "name": "Daniil Kvyat",
+            "color": "#8a8f98"
+          },
+          "rounds": 1,
+          "race": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "n": 1,
+            "gapPct": 0.8494,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 1
+          }
+        },
+        {
+          "a": {
+            "id": "gasly",
+            "name": "Pierre Gasly",
+            "color": "#ff87bc"
+          },
+          "b": {
+            "id": "kvyat",
+            "name": "Daniil Kvyat",
+            "color": "#8a8f98"
+          },
+          "rounds": 9,
+          "race": {
+            "a": 5,
+            "b": 4,
+            "draws": 0,
+            "share": {
+              "p": 0.5555555555555556,
+              "lo": 0.2666473457440297,
+              "hi": 0.811224570528086
+            }
+          },
+          "qualy": {
+            "a": 7,
+            "b": 2,
+            "draws": 0,
+            "n": 9,
+            "gapPct": -0.7898,
+            "share": {
+              "p": 0.7777777777777778,
+              "lo": 0.4525833436728054,
+              "hi": 0.9367762376877727
+            }
+          },
+          "points": {
+            "a": 32,
+            "b": 10
+          }
+        },
+        {
+          "a": {
+            "id": "gasly",
+            "name": "Pierre Gasly",
+            "color": "#ff87bc"
+          },
+          "b": {
+            "id": "sainz",
+            "name": "Carlos Sainz",
+            "color": "#1868db"
+          },
+          "rounds": 2,
+          "race": {
+            "a": 2,
+            "b": 0,
+            "draws": 0,
+            "share": {
+              "p": 1,
+              "lo": 0.34237195288961925,
+              "hi": 1
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 2,
+            "draws": 0,
+            "n": 2,
+            "gapPct": 0.4996,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.6576280471103807
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "kvyat",
+            "name": "Daniil Kvyat",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "sainz",
+            "name": "Carlos Sainz",
+            "color": "#1868db"
+          },
+          "rounds": 31,
+          "race": {
+            "a": 8,
+            "b": 23,
+            "draws": 0,
+            "share": {
+              "p": 0.25806451612903225,
+              "lo": 0.1370154373686976,
+              "hi": 0.432464724277151
+            }
+          },
+          "qualy": {
+            "a": 12,
+            "b": 19,
+            "draws": 0,
+            "n": 31,
+            "gapPct": -0.0936,
+            "share": {
+              "p": 0.3870967741935484,
+              "lo": 0.23732875351271562,
+              "hi": 0.5617619885886803
+            }
+          },
+          "points": {
+            "a": 8,
+            "b": 90
+          }
+        },
+        {
+          "a": {
+            "id": "kvyat",
+            "name": "Daniil Kvyat",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "vergne",
+            "name": "Jean-Éric Vergne",
+            "color": "#8a8f98"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 8,
+            "b": 11,
+            "draws": 0,
+            "share": {
+              "p": 0.42105263157894735,
+              "lo": 0.2314162039203038,
+              "hi": 0.6372444853483988
+            }
+          },
+          "qualy": {
+            "a": 12,
+            "b": 7,
+            "draws": 0,
+            "n": 19,
+            "gapPct": -0.0149,
+            "share": {
+              "p": 0.631578947368421,
+              "lo": 0.4103915749815672,
+              "hi": 0.8085072762372616
+            }
+          },
+          "points": {
+            "a": 8,
+            "b": 22
+          }
+        },
+        {
+          "a": {
+            "id": "max_verstappen",
+            "name": "Max Verstappen",
+            "color": "#3671c6"
+          },
+          "b": {
+            "id": "sainz",
+            "name": "Carlos Sainz",
+            "color": "#1868db"
+          },
+          "rounds": 23,
+          "race": {
+            "a": 13,
+            "b": 10,
+            "draws": 0,
+            "share": {
+              "p": 0.5652173913043478,
+              "lo": 0.3681104930501695,
+              "hi": 0.7436563166780135
+            }
+          },
+          "qualy": {
+            "a": 12,
+            "b": 10,
+            "draws": 0,
+            "n": 22,
+            "gapPct": -0.4819,
+            "share": {
+              "p": 0.5454545454545454,
+              "lo": 0.34659473289041554,
+              "hi": 0.7307998556799515
+            }
+          },
+          "points": {
+            "a": 62,
+            "b": 22
+          }
+        },
+        {
+          "a": {
+            "id": "ricciardo",
+            "name": "Daniel Ricciardo",
+            "color": "#6692ff"
+          },
+          "b": {
+            "id": "vergne",
+            "name": "Jean-Éric Vergne",
+            "color": "#8a8f98"
+          },
+          "rounds": 39,
+          "race": {
+            "a": 23,
+            "b": 16,
+            "draws": 0,
+            "share": {
+              "p": 0.5897435897435898,
+              "lo": 0.43418348473344903,
+              "hi": 0.7292091056459952
+            }
+          },
+          "qualy": {
+            "a": 31,
+            "b": 8,
+            "draws": 0,
+            "n": 39,
+            "gapPct": -0.389,
+            "share": {
+              "p": 0.7948717948717948,
+              "lo": 0.6446572703687138,
+              "hi": 0.8922040980208888
+            }
+          },
+          "points": {
+            "a": 30,
+            "b": 29
+          }
+        }
+      ]
+    },
+    "virgin": {
+      "name": "Virgin",
+      "pairs": [
+        {
+          "a": {
+            "id": "ambrosio",
+            "name": "Jérôme d'Ambrosio",
+            "color": "#61646a"
+          },
+          "b": {
+            "id": "glock",
+            "name": "Timo Glock",
+            "color": "#8a8f98"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 9,
+            "b": 10,
+            "draws": 0,
+            "share": {
+              "p": 0.47368421052631576,
+              "lo": 0.27329505487448547,
+              "hi": 0.6829251748817489
+            }
+          },
+          "qualy": {
+            "a": 5,
+            "b": 14,
+            "draws": 0,
+            "n": 19,
+            "gapPct": 0.3407,
+            "share": {
+              "p": 0.2631578947368421,
+              "lo": 0.11806238339540162,
+              "hi": 0.48791968441070643
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "glock",
+            "name": "Timo Glock",
+            "color": "#8a8f98"
+          },
+          "b": {
+            "id": "grassi",
+            "name": "Lucas di Grassi",
+            "color": "#8a8f98"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 11,
+            "b": 8,
+            "draws": 0,
+            "share": {
+              "p": 0.5789473684210527,
+              "lo": 0.36275551465160105,
+              "hi": 0.7685837960796962
+            }
+          },
+          "qualy": {
+            "a": 17,
+            "b": 2,
+            "draws": 0,
+            "n": 19,
+            "gapPct": -1.6058,
+            "share": {
+              "p": 0.8947368421052632,
+              "lo": 0.686054495051583,
+              "hi": 0.9706420586049034
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
         }
       ]
     },
@@ -811,14 +5166,131 @@
       "pairs": [
         {
           "a": {
+            "id": "aitken",
+            "name": "Jack Aitken",
+            "color": "#0b2f63"
+          },
+          "b": {
+            "id": "latifi",
+            "name": "Nicholas Latifi",
+            "color": "#8cb4ed"
+          },
+          "rounds": 1,
+          "race": {
+            "a": 1,
+            "b": 0,
+            "draws": 0,
+            "share": {
+              "p": 1,
+              "lo": 0.20654329147389294,
+              "hi": 1
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "n": 1,
+            "gapPct": 0.1752,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
             "id": "albon",
             "name": "Alex Albon",
-            "color": "#1868db"
+            "color": "#114999"
+          },
+          "b": {
+            "id": "colapinto",
+            "name": "Franco Colapinto",
+            "color": "#ffb1d3"
+          },
+          "rounds": 6,
+          "race": {
+            "a": 3,
+            "b": 3,
+            "draws": 0,
+            "share": {
+              "p": 0.5,
+              "lo": 0.18761280689940868,
+              "hi": 0.8123871931005913
+            }
+          },
+          "qualy": {
+            "a": 4,
+            "b": 2,
+            "draws": 0,
+            "n": 6,
+            "gapPct": 0.0462,
+            "share": {
+              "p": 0.6666666666666666,
+              "lo": 0.29998832134152864,
+              "hi": 0.9032306674407831
+            }
+          },
+          "points": {
+            "a": 8,
+            "b": 5
+          }
+        },
+        {
+          "a": {
+            "id": "albon",
+            "name": "Alex Albon",
+            "color": "#114999"
+          },
+          "b": {
+            "id": "latifi",
+            "name": "Nicholas Latifi",
+            "color": "#8cb4ed"
+          },
+          "rounds": 21,
+          "race": {
+            "a": 17,
+            "b": 4,
+            "draws": 0,
+            "share": {
+              "p": 0.8095238095238095,
+              "lo": 0.599990134607267,
+              "hi": 0.9233255938482269
+            }
+          },
+          "qualy": {
+            "a": 19,
+            "b": 2,
+            "draws": 0,
+            "n": 21,
+            "gapPct": -0.7259,
+            "share": {
+              "p": 0.9047619047619048,
+              "lo": 0.7108541613925933,
+              "hi": 0.9734817912030528
+            }
+          },
+          "points": {
+            "a": 4,
+            "b": 2
+          }
+        },
+        {
+          "a": {
+            "id": "albon",
+            "name": "Alex Albon",
+            "color": "#114999"
           },
           "b": {
             "id": "sainz",
             "name": "Carlos Sainz",
-            "color": "#699de8"
+            "color": "#1868db"
           },
           "rounds": 44,
           "race": {
@@ -846,6 +5318,474 @@
           "points": {
             "a": 65,
             "b": 63
+          }
+        },
+        {
+          "a": {
+            "id": "albon",
+            "name": "Alex Albon",
+            "color": "#114999"
+          },
+          "b": {
+            "id": "sargeant",
+            "name": "Logan Sargeant",
+            "color": "#0b2f63"
+          },
+          "rounds": 36,
+          "race": {
+            "a": 31,
+            "b": 5,
+            "draws": 0,
+            "share": {
+              "p": 0.8611111111111112,
+              "lo": 0.7134014871960681,
+              "hi": 0.9391827463688489
+            }
+          },
+          "qualy": {
+            "a": 35,
+            "b": 0,
+            "draws": 1,
+            "n": 36,
+            "gapPct": -2.0173,
+            "share": {
+              "p": 1,
+              "lo": 0.9010957324106112,
+              "hi": 1
+            }
+          },
+          "points": {
+            "a": 29,
+            "b": 1
+          }
+        },
+        {
+          "a": {
+            "id": "barrichello",
+            "name": "Rubens Barrichello",
+            "color": "#0b2f63"
+          },
+          "b": {
+            "id": "hulkenberg",
+            "name": "Nico Hulkenberg",
+            "color": "#8a1538"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 13,
+            "b": 6,
+            "draws": 0,
+            "share": {
+              "p": 0.6842105263157895,
+              "lo": 0.4601001017506463,
+              "hi": 0.846358289955714
+            }
+          },
+          "qualy": {
+            "a": 13,
+            "b": 5,
+            "draws": 1,
+            "n": 19,
+            "gapPct": -0.1267,
+            "share": {
+              "p": 0.7222222222222222,
+              "lo": 0.49126922453805477,
+              "hi": 0.8750043085364452
+            }
+          },
+          "points": {
+            "a": 47,
+            "b": 22
+          }
+        },
+        {
+          "a": {
+            "id": "barrichello",
+            "name": "Rubens Barrichello",
+            "color": "#0b2f63"
+          },
+          "b": {
+            "id": "maldonado",
+            "name": "Pastor Maldonado",
+            "color": "#8a8f98"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 13,
+            "b": 6,
+            "draws": 0,
+            "share": {
+              "p": 0.6842105263157895,
+              "lo": 0.4601001017506463,
+              "hi": 0.846358289955714
+            }
+          },
+          "qualy": {
+            "a": 11,
+            "b": 7,
+            "draws": 0,
+            "n": 18,
+            "gapPct": 0.1649,
+            "share": {
+              "p": 0.6111111111111112,
+              "lo": 0.3861866858065617,
+              "hi": 0.7969500807306884
+            }
+          },
+          "points": {
+            "a": 4,
+            "b": 1
+          }
+        },
+        {
+          "a": {
+            "id": "bottas",
+            "name": "Valtteri Bottas",
+            "color": "#949aa2"
+          },
+          "b": {
+            "id": "maldonado",
+            "name": "Pastor Maldonado",
+            "color": "#8a8f98"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 8,
+            "b": 11,
+            "draws": 0,
+            "share": {
+              "p": 0.42105263157894735,
+              "lo": 0.2314162039203038,
+              "hi": 0.6372444853483988
+            }
+          },
+          "qualy": {
+            "a": 11,
+            "b": 7,
+            "draws": 1,
+            "n": 19,
+            "gapPct": -0.3927,
+            "share": {
+              "p": 0.6111111111111112,
+              "lo": 0.3861866858065617,
+              "hi": 0.7969500807306884
+            }
+          },
+          "points": {
+            "a": 4,
+            "b": 1
+          }
+        },
+        {
+          "a": {
+            "id": "bottas",
+            "name": "Valtteri Bottas",
+            "color": "#949aa2"
+          },
+          "b": {
+            "id": "massa",
+            "name": "Felipe Massa",
+            "color": "#699de8"
+          },
+          "rounds": 59,
+          "race": {
+            "a": 31,
+            "b": 28,
+            "draws": 0,
+            "share": {
+              "p": 0.5254237288135594,
+              "lo": 0.4003957675731271,
+              "hi": 0.6473433097259869
+            }
+          },
+          "qualy": {
+            "a": 40,
+            "b": 19,
+            "draws": 0,
+            "n": 59,
+            "gapPct": -0.3164,
+            "share": {
+              "p": 0.6779661016949152,
+              "lo": 0.5510476493903221,
+              "hi": 0.7831258917034755
+            }
+          },
+          "points": {
+            "a": 407,
+            "b": 308
+          }
+        },
+        {
+          "a": {
+            "id": "bruno_senna",
+            "name": "Bruno Senna",
+            "color": "#0b2f63"
+          },
+          "b": {
+            "id": "maldonado",
+            "name": "Pastor Maldonado",
+            "color": "#8a8f98"
+          },
+          "rounds": 20,
+          "race": {
+            "a": 11,
+            "b": 9,
+            "draws": 0,
+            "share": {
+              "p": 0.55,
+              "lo": 0.3420820083075997,
+              "hi": 0.7418049791429071
+            }
+          },
+          "qualy": {
+            "a": 2,
+            "b": 18,
+            "draws": 0,
+            "n": 20,
+            "gapPct": 0.6005,
+            "share": {
+              "p": 0.1,
+              "lo": 0.027865893984153206,
+              "hi": 0.30103820641179335
+            }
+          },
+          "points": {
+            "a": 31,
+            "b": 45
+          }
+        },
+        {
+          "a": {
+            "id": "de_vries",
+            "name": "Nyck de Vries",
+            "color": "#b3b6bc"
+          },
+          "b": {
+            "id": "latifi",
+            "name": "Nicholas Latifi",
+            "color": "#8cb4ed"
+          },
+          "rounds": 1,
+          "race": {
+            "a": 1,
+            "b": 0,
+            "draws": 0,
+            "share": {
+              "p": 1,
+              "lo": 0.20654329147389294,
+              "hi": 1
+            }
+          },
+          "qualy": {
+            "a": 1,
+            "b": 0,
+            "draws": 0,
+            "n": 1,
+            "gapPct": -0.0242,
+            "share": {
+              "p": 1,
+              "lo": 0.20654329147389294,
+              "hi": 1
+            }
+          },
+          "points": {
+            "a": 2,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "kubica",
+            "name": "Robert Kubica",
+            "color": "#61646a"
+          },
+          "b": {
+            "id": "russell",
+            "name": "George Russell",
+            "color": "#27f4d2"
+          },
+          "rounds": 21,
+          "race": {
+            "a": 4,
+            "b": 17,
+            "draws": 0,
+            "share": {
+              "p": 0.19047619047619047,
+              "lo": 0.07667440615177301,
+              "hi": 0.40000986539273287
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 21,
+            "draws": 0,
+            "n": 21,
+            "gapPct": 0.7537,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.15464382326420195
+            }
+          },
+          "points": {
+            "a": 1,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "latifi",
+            "name": "Nicholas Latifi",
+            "color": "#8cb4ed"
+          },
+          "b": {
+            "id": "russell",
+            "name": "George Russell",
+            "color": "#27f4d2"
+          },
+          "rounds": 38,
+          "race": {
+            "a": 12,
+            "b": 26,
+            "draws": 0,
+            "share": {
+              "p": 0.3157894736842105,
+              "lo": 0.1908442002366664,
+              "hi": 0.47456056439948513
+            }
+          },
+          "qualy": {
+            "a": 3,
+            "b": 35,
+            "draws": 0,
+            "n": 38,
+            "gapPct": 0.784,
+            "share": {
+              "p": 0.07894736842105263,
+              "lo": 0.02721410139426493,
+              "hi": 0.2079967892026529
+            }
+          },
+          "points": {
+            "a": 7,
+            "b": 16
+          }
+        },
+        {
+          "a": {
+            "id": "massa",
+            "name": "Felipe Massa",
+            "color": "#699de8"
+          },
+          "b": {
+            "id": "stroll",
+            "name": "Lance Stroll",
+            "color": "#186b4f"
+          },
+          "rounds": 19,
+          "race": {
+            "a": 13,
+            "b": 6,
+            "draws": 0,
+            "share": {
+              "p": 0.6842105263157895,
+              "lo": 0.4601001017506463,
+              "hi": 0.846358289955714
+            }
+          },
+          "qualy": {
+            "a": 17,
+            "b": 2,
+            "draws": 0,
+            "n": 19,
+            "gapPct": -0.8003,
+            "share": {
+              "p": 0.8947368421052632,
+              "lo": 0.686054495051583,
+              "hi": 0.9706420586049034
+            }
+          },
+          "points": {
+            "a": 43,
+            "b": 40
+          }
+        },
+        {
+          "a": {
+            "id": "resta",
+            "name": "Paul di Resta",
+            "color": "#0b2f63"
+          },
+          "b": {
+            "id": "stroll",
+            "name": "Lance Stroll",
+            "color": "#186b4f"
+          },
+          "rounds": 1,
+          "race": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "qualy": {
+            "a": 0,
+            "b": 1,
+            "draws": 0,
+            "n": 1,
+            "gapPct": 0.9684,
+            "share": {
+              "p": 0,
+              "lo": 0,
+              "hi": 0.7934567085261071
+            }
+          },
+          "points": {
+            "a": 0,
+            "b": 0
+          }
+        },
+        {
+          "a": {
+            "id": "sirotkin",
+            "name": "Sergey Sirotkin",
+            "color": "#0b2f63"
+          },
+          "b": {
+            "id": "stroll",
+            "name": "Lance Stroll",
+            "color": "#186b4f"
+          },
+          "rounds": 21,
+          "race": {
+            "a": 9,
+            "b": 12,
+            "draws": 0,
+            "share": {
+              "p": 0.42857142857142855,
+              "lo": 0.24469699486521043,
+              "hi": 0.6345378370296754
+            }
+          },
+          "qualy": {
+            "a": 13,
+            "b": 8,
+            "draws": 0,
+            "n": 21,
+            "gapPct": -0.0775,
+            "share": {
+              "p": 0.6190476190476191,
+              "lo": 0.40878295815501514,
+              "hi": 0.7924923220201749
+            }
+          },
+          "points": {
+            "a": 1,
+            "b": 6
           }
         }
       ],
