@@ -1,0 +1,159 @@
+{
+  "year": 2023,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "Bahrain Grand Prix_2023",
+      "raceName": "Bahrain Grand Prix",
+      "date": "2023-03-05",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "Saudi Arabian Grand Prix_2023",
+      "raceName": "Saudi Arabian Grand Prix",
+      "date": "2023-03-19",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "Australian Grand Prix_2023",
+      "raceName": "Australian Grand Prix",
+      "date": "2023-04-02",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "Azerbaijan Grand Prix_2023",
+      "raceName": "Azerbaijan Grand Prix",
+      "date": "2023-04-30",
+      "hasSprint": true
+    },
+    {
+      "round": 5,
+      "raceId": "Miami Grand Prix_2023",
+      "raceName": "Miami Grand Prix",
+      "date": "2023-05-07",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "Monaco Grand Prix_2023",
+      "raceName": "Monaco Grand Prix",
+      "date": "2023-05-28",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "Spanish Grand Prix_2023",
+      "raceName": "Spanish Grand Prix",
+      "date": "2023-06-04",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "Canadian Grand Prix_2023",
+      "raceName": "Canadian Grand Prix",
+      "date": "2023-06-18",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "Austrian Grand Prix_2023",
+      "raceName": "Austrian Grand Prix",
+      "date": "2023-07-02",
+      "hasSprint": true
+    },
+    {
+      "round": 10,
+      "raceId": "British Grand Prix_2023",
+      "raceName": "British Grand Prix",
+      "date": "2023-07-09",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "Hungarian Grand Prix_2023",
+      "raceName": "Hungarian Grand Prix",
+      "date": "2023-07-23",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "Belgian Grand Prix_2023",
+      "raceName": "Belgian Grand Prix",
+      "date": "2023-07-30",
+      "hasSprint": true
+    },
+    {
+      "round": 13,
+      "raceId": "Dutch Grand Prix_2023",
+      "raceName": "Dutch Grand Prix",
+      "date": "2023-08-27",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "Italian Grand Prix_2023",
+      "raceName": "Italian Grand Prix",
+      "date": "2023-09-03",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "Singapore Grand Prix_2023",
+      "raceName": "Singapore Grand Prix",
+      "date": "2023-09-17",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "Japanese Grand Prix_2023",
+      "raceName": "Japanese Grand Prix",
+      "date": "2023-09-24",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "Qatar Grand Prix_2023",
+      "raceName": "Qatar Grand Prix",
+      "date": "2023-10-08",
+      "hasSprint": true
+    },
+    {
+      "round": 18,
+      "raceId": "United States Grand Prix_2023",
+      "raceName": "United States Grand Prix",
+      "date": "2023-10-22",
+      "hasSprint": true
+    },
+    {
+      "round": 19,
+      "raceId": "Mexico City Grand Prix_2023",
+      "raceName": "Mexico City Grand Prix",
+      "date": "2023-10-29",
+      "hasSprint": false
+    },
+    {
+      "round": 20,
+      "raceId": "São Paulo Grand Prix_2023",
+      "raceName": "São Paulo Grand Prix",
+      "date": "2023-11-05",
+      "hasSprint": true
+    },
+    {
+      "round": 21,
+      "raceId": "Las Vegas Grand Prix_2023",
+      "raceName": "Las Vegas Grand Prix",
+      "date": "2023-11-19",
+      "hasSprint": false
+    },
+    {
+      "round": 22,
+      "raceId": "Abu Dhabi Grand Prix_2023",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2023-11-26",
+      "hasSprint": false
+    }
+  ]
+}
