@@ -272,7 +272,9 @@
           "round": 23,
           "rating": 1486.95
         }
-      ]
+      ],
+      "teamId": "williams",
+      "color": "#699de8"
     },
     "alonso": {
       "name": "Fernando Alonso",
@@ -394,7 +396,9 @@
           "round": 23,
           "rating": 1514.13
         }
-      ]
+      ],
+      "teamId": "aston_martin",
+      "color": "#229971"
     },
     "antonelli": {
       "name": "Andrea Kimi Antonelli",
@@ -516,7 +520,9 @@
           "round": 23,
           "rating": 1521.98
         }
-      ]
+      ],
+      "teamId": "mercedes",
+      "color": "#27f4d2"
     },
     "bearman": {
       "name": "Oliver Bearman",
@@ -638,7 +644,9 @@
           "round": 23,
           "rating": 1497.77
         }
-      ]
+      ],
+      "teamId": "haas",
+      "color": "#8f949a"
     },
     "bortoleto": {
       "name": "Gabriel Bortoleto",
@@ -755,7 +763,9 @@
           "round": 23,
           "rating": 1492.19
         }
-      ]
+      ],
+      "teamId": "audi",
+      "color": "#8a1538"
     },
     "bottas": {
       "name": "Valtteri Bottas",
@@ -877,7 +887,9 @@
           "round": 23,
           "rating": 1489.76
         }
-      ]
+      ],
+      "teamId": "cadillac",
+      "color": "#5b6470"
     },
     "camara": {
       "name": "Rafael Camara",
@@ -904,7 +916,9 @@
           "round": 23,
           "rating": 1491.91
         }
-      ]
+      ],
+      "teamId": "haas",
+      "color": "#64686c"
     },
     "colapinto": {
       "name": "Franco Colapinto",
@@ -1026,7 +1040,9 @@
           "round": 23,
           "rating": 1491.18
         }
-      ]
+      ],
+      "teamId": "alpine",
+      "color": "#ff87bc"
     },
     "gasly": {
       "name": "Pierre Gasly",
@@ -1148,7 +1164,9 @@
           "round": 23,
           "rating": 1508.82
         }
-      ]
+      ],
+      "teamId": "alpine",
+      "color": "#ffb1d3"
     },
     "hadjar": {
       "name": "Isack Hadjar",
@@ -1255,7 +1273,9 @@
           "round": 23,
           "rating": 1478.72
         }
-      ]
+      ],
+      "teamId": "red_bull",
+      "color": "#7ca3da"
     },
     "hamilton": {
       "name": "Lewis Hamilton",
@@ -1377,7 +1397,9 @@
           "round": 23,
           "rating": 1506.88
         }
-      ]
+      ],
+      "teamId": "ferrari",
+      "color": "#e8002d"
     },
     "hirakawa": {
       "name": "Ryo Hirakawa",
@@ -1389,7 +1411,9 @@
           "round": 19,
           "rating": 1504.62
         }
-      ]
+      ],
+      "teamId": "haas",
+      "color": "#c7cacd"
     },
     "hulkenberg": {
       "name": "Nico Hulkenberg",
@@ -1506,7 +1530,9 @@
           "round": 23,
           "rating": 1507.66
         }
-      ]
+      ],
+      "teamId": "audi",
+      "color": "#b3677e"
     },
     "lawson": {
       "name": "Liam Lawson",
@@ -1628,7 +1654,9 @@
           "round": 23,
           "rating": 1524.71
         }
-      ]
+      ],
+      "teamId": "rb",
+      "color": "#6692ff"
     },
     "leclerc": {
       "name": "Charles Leclerc",
@@ -1750,7 +1778,9 @@
           "round": 23,
           "rating": 1493.12
         }
-      ]
+      ],
+      "teamId": "ferrari",
+      "color": "#f05977"
     },
     "lindblad": {
       "name": "Arvid Lindblad",
@@ -1872,7 +1902,9 @@
           "round": 23,
           "rating": 1476.91
         }
-      ]
+      ],
+      "teamId": "rb",
+      "color": "#9cb8ff"
     },
     "max_verstappen": {
       "name": "Max Verstappen",
@@ -1994,7 +2026,9 @@
           "round": 23,
           "rating": 1522.9
         }
-      ]
+      ],
+      "teamId": "red_bull",
+      "color": "#3671c6"
     },
     "norris": {
       "name": "Lando Norris",
@@ -2111,7 +2145,9 @@
           "round": 23,
           "rating": 1507.83
         }
-      ]
+      ],
+      "teamId": "mclaren",
+      "color": "#ff8000"
     },
     "ocon": {
       "name": "Esteban Ocon",
@@ -2208,7 +2244,9 @@
           "round": 18,
           "rating": 1505.7
         }
-      ]
+      ],
+      "teamId": "haas",
+      "color": "#b6b9bd"
     },
     "perez": {
       "name": "Sergio Pérez",
@@ -2330,7 +2368,9 @@
           "round": 23,
           "rating": 1510.24
         }
-      ]
+      ],
+      "teamId": "cadillac",
+      "color": "#949aa2"
     },
     "piastri": {
       "name": "Oscar Piastri",
@@ -2442,7 +2482,9 @@
           "round": 23,
           "rating": 1495.06
         }
-      ]
+      ],
+      "teamId": "mclaren",
+      "color": "#ffac59"
     },
     "russell": {
       "name": "George Russell",
@@ -2564,7 +2606,9 @@
           "round": 23,
           "rating": 1478.02
         }
-      ]
+      ],
+      "teamId": "mercedes",
+      "color": "#73f8e2"
     },
     "sainz": {
       "name": "Carlos Sainz",
@@ -2686,7 +2730,9 @@
           "round": 23,
           "rating": 1513.57
         }
-      ]
+      ],
+      "teamId": "williams",
+      "color": "#1868db"
     },
     "stroll": {
       "name": "Lance Stroll",
@@ -2808,7 +2854,9 @@
           "round": 23,
           "rating": 1485.87
         }
-      ]
+      ],
+      "teamId": "aston_martin",
+      "color": "#6fbda3"
     },
     "tsunoda": {
       "name": "Yuki Tsunoda",
@@ -2830,7 +2878,9 @@
           "round": 14,
           "rating": 1496.76
         }
-      ]
+      ],
+      "teamId": "rb",
+      "color": "#4766b3"
     }
   },
   "teams": {
@@ -2954,7 +3004,9 @@
           "round": 23,
           "rating": 1487.54
         }
-      ]
+      ],
+      "teamId": "alpine",
+      "color": "#ff87bc"
     },
     "aston_martin": {
       "name": "Aston Martin F1 Team",
@@ -3076,7 +3128,9 @@
           "round": 23,
           "rating": 1391.52
         }
-      ]
+      ],
+      "teamId": "aston_martin",
+      "color": "#229971"
     },
     "audi": {
       "name": "Audi Revolut F1 Team",
@@ -3198,7 +3252,9 @@
           "round": 23,
           "rating": 1480.43
         }
-      ]
+      ],
+      "teamId": "audi",
+      "color": "#8a1538"
     },
     "cadillac": {
       "name": "Cadillac Formula 1 Team",
@@ -3320,7 +3376,9 @@
           "round": 23,
           "rating": 1369.84
         }
-      ]
+      ],
+      "teamId": "cadillac",
+      "color": "#5b6470"
     },
     "ferrari": {
       "name": "Scuderia Ferrari",
@@ -3442,7 +3500,9 @@
           "round": 23,
           "rating": 1593.16
         }
-      ]
+      ],
+      "teamId": "ferrari",
+      "color": "#e8002d"
     },
     "haas": {
       "name": "Haas F1 Team",
@@ -3564,7 +3624,9 @@
           "round": 23,
           "rating": 1451.06
         }
-      ]
+      ],
+      "teamId": "haas",
+      "color": "#8f949a"
     },
     "mclaren": {
       "name": "McLaren Formula 1 Team",
@@ -3681,7 +3743,9 @@
           "round": 23,
           "rating": 1595.16
         }
-      ]
+      ],
+      "teamId": "mclaren",
+      "color": "#ff8000"
     },
     "mercedes": {
       "name": "Mercedes Formula 1 Team",
@@ -3803,7 +3867,9 @@
           "round": 23,
           "rating": 1619.21
         }
-      ]
+      ],
+      "teamId": "mercedes",
+      "color": "#27f4d2"
     },
     "rb": {
       "name": "RB F1 Team",
@@ -3925,7 +3991,9 @@
           "round": 23,
           "rating": 1487.67
         }
-      ]
+      ],
+      "teamId": "rb",
+      "color": "#6692ff"
     },
     "red_bull": {
       "name": "Red Bull Racing",
@@ -4047,7 +4115,9 @@
           "round": 23,
           "rating": 1597.71
         }
-      ]
+      ],
+      "teamId": "red_bull",
+      "color": "#3671c6"
     },
     "williams": {
       "name": "Williams Racing",
@@ -4169,7 +4239,9 @@
           "round": 23,
           "rating": 1426.69
         }
-      ]
+      ],
+      "teamId": "williams",
+      "color": "#1868db"
     }
   }
 }

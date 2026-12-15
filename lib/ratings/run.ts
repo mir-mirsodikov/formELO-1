@@ -11,6 +11,8 @@ import {
   searchParams,
   type Score,
 } from "./backtest";
+import { TEAM_COLORS, assignDriverColors } from "./colors";
+import { buildTeammates } from "../teammates/teammates";
 import { replay } from "./model";
 import type { Params, RoundResult } from "./types";
 
@@ -65,6 +67,9 @@ type Entity = {
   name: string;
   races: number;
   final: number;
+  /** Drivers: their latest team. Teams: their own id. */
+  teamId?: string;
+  color?: string;
   series: Array<{ year: number; round: number; rating: number }>;
 };
 
@@ -75,8 +80,10 @@ function buildRatings(
   startYear: number,
 ) {
   const names = new Map<string, string>();
+  const latestTeam = new Map<string, string>();
   for (const r of rounds) {
     for (const x of r.results) {
+      latestTeam.set(x.driverId, x.teamId);
       names.set(x.driverId, x.driverName);
       names.set(`team:${x.teamId}`, x.teamName);
     }
@@ -95,6 +102,23 @@ function buildRatings(
     }
     return Object.fromEntries([...out].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
   };
+  const drivers = collect("drivers");
+  const teams = collect("teams");
+  const colors = assignDriverColors(
+    Object.entries(drivers).map(([driverId, e]) => ({
+      driverId,
+      teamId: latestTeam.get(driverId) ?? "",
+      races: e.races,
+    })),
+  );
+  for (const [id, e] of Object.entries(drivers)) {
+    e.teamId = latestTeam.get(id);
+    e.color = colors.get(id);
+  }
+  for (const [id, e] of Object.entries(teams)) {
+    e.teamId = id;
+    e.color = TEAM_COLORS[id];
+  }
   const first = results[0];
   const last = results[results.length - 1];
   return {
@@ -105,8 +129,8 @@ function buildRatings(
       rounds: results.length,
     },
     rounds: results.map(({ year, round, raceName, date }) => ({ year, round, raceName, date })),
-    drivers: collect("drivers"),
-    teams: collect("teams"),
+    drivers,
+    teams,
   };
 }
 
@@ -154,5 +178,11 @@ export function runCompute(opts: { dataDir: string; startYear: number }): {
   const derived = path.join(opts.dataDir, "derived");
   const a = writeJson(path.join(derived, "ratings.json"), ratings);
   const b = writeJson(path.join(derived, "backtest.json"), backtestOut);
-  return { written: a || b, missing };
+  const colors = new Map(
+    Object.entries(ratings.drivers).map(([id, e]) => [id, e.color ?? "#8a8f98"]),
+  );
+  const teammates = buildTeammates(rounds, colors);
+  for (const [id, t] of Object.entries(teammates)) t.color = TEAM_COLORS[id];
+  const c = writeJson(path.join(derived, "teammates.json"), { teams: teammates });
+  return { written: a || b || c, missing };
 }

@@ -1,69 +1,96 @@
-import Image from "next/image";
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+import { TeammateH2H, type TeamH2H } from "@/components/teammate-h2h";
+import { RatingsChart, type EntitySeries, type RoundInfo } from "@/components/ratings-chart";
 
-export default function Home() {
+type Entity = {
+  name: string;
+  final: number;
+  color: string;
+  series: { round: number; rating: number }[];
+};
+type RatingsFile = {
+  rounds: { year: number; round: number; raceName: string }[];
+  drivers: Record<string, Entity>;
+  teams: Record<string, Entity>;
+};
+
+const toSeries = (rows: Record<string, Entity>, short: (name: string) => string): EntitySeries[] =>
+  Object.entries(rows).map(([id, d]) => ({
+    id,
+    name: d.name,
+    short: short(d.name),
+    final: d.final,
+    color: d.color,
+    points: d.series.map(({ round, rating }) => ({ round, rating })),
+  }));
+
+const surname = (name: string) => name.split(" ").slice(-1)[0];
+const teamShort = (name: string) =>
+  name
+    .replace(/^Scuderia /, "")
+    .replace(/ (Formula 1|F1) Team$/, "")
+    .replace(/ Racing$/, "");
+
+type TeammatesFile = {
+  teams: Record<string, { name: string; color?: string; pairs: TeamH2H["pairs"] }>;
+};
+
+async function loadRatings() {
+  "use cache";
+  const raw = await readFile(path.join(process.cwd(), "data/derived/ratings.json"), "utf8");
+  const data = JSON.parse(raw) as RatingsFile;
+  const rounds: RoundInfo[] = data.rounds.map(({ round, raceName }) => ({ round, raceName }));
+  const mates = JSON.parse(
+    await readFile(path.join(process.cwd(), "data/derived/teammates.json"), "utf8"),
+  ) as TeammatesFile;
+  // Strongest cars first, so the selector opens on the top team.
+  const teamH2H: TeamH2H[] = Object.entries(mates.teams)
+    .map(([id, t]) => ({ id, name: teamShort(t.name), color: t.color, pairs: t.pairs }))
+    .sort((a, b) => (data.teams[b.id]?.final ?? 0) - (data.teams[a.id]?.final ?? 0));
+  return {
+    rounds,
+    drivers: toSeries(data.drivers, surname),
+    teams: toSeries(data.teams, teamShort),
+    teamH2H,
+  };
+}
+
+export default async function Home() {
+  const { rounds, drivers, teams, teamH2H } = await loadRatings();
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <main className="mx-auto w-full max-w-5xl flex-1 space-y-14 px-4 py-10 sm:px-6">
+      <section className="space-y-1">
+        <h1 className="text-2xl font-semibold tracking-tight">Driver Elo ratings, 2026</h1>
+        <p className="mb-6 text-sm text-muted-foreground">
+          Rating after each of {rounds.length} grands prix. Everyone starts at 1500. A driver&apos;s
+          rating is their gap to their teammates, so compare within a team, not across teams.
+        </p>
+        <RatingsChart
+          items={drivers}
+          rounds={rounds}
+          noun="driver"
+          defaultFocus={["max_verstappen", "antonelli"]}
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </section>
+      <section className="space-y-1">
+        <h2 className="text-2xl font-semibold tracking-tight">Team Elo ratings, 2026</h2>
+        <p className="mb-6 text-sm text-muted-foreground">
+          How strong each car is, after each grand prix. Teams start at 1500 and move with the
+          combined result of their drivers, so this is the part of the picture the driver ratings
+          leave out.
+        </p>
+        <RatingsChart items={teams} rounds={rounds} noun="team" />
+      </section>
+      <section className="space-y-1">
+        <h2 className="text-2xl font-semibold tracking-tight">Teammate head-to-head, 2026</h2>
+        <p className="mb-6 text-sm text-muted-foreground">
+          Teammates share a car, so the gap between them is mostly the driver. Each bar counts who
+          finished ahead; the range shows how much a small sample can mislead, and a split is
+          called too close unless the range clears 50%.
+        </p>
+        <TeammateH2H teams={teamH2H} />
+      </section>
+    </main>
   );
 }
