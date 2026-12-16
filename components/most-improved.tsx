@@ -2,7 +2,6 @@
 
 import { ArrowDown, ArrowUp, ChevronLeft, ChevronRight, ChevronsUpDown, Search } from "lucide-react";
 import { useMemo, useState } from "react";
-import { RatingsChart, type EntitySeries, type RoundInfo } from "@/components/ratings-chart";
 import { Sparkline } from "@/components/sparkline";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -29,17 +28,13 @@ const sorters: Record<SortKey, (a: SeasonRow, b: SeasonRow) => number> = {
 
 const signed = (r: number) => (r > 0 ? `+${r}` : r < 0 ? `−${Math.abs(r)}` : "0");
 
-/** Rating change per driver in one season, as a sortable table above the season's chart. */
+/** Rating change per driver in one season, as a sortable table. */
 export function MostImproved({
   seasons,
   rowsBySeason,
-  items,
-  rounds,
 }: {
   seasons: number[];
   rowsBySeason: Record<number, SeasonRow[]>;
-  items: EntitySeries[];
-  rounds: RoundInfo[];
 }) {
   const newestFirst = useMemo(() => [...seasons].reverse(), [seasons]);
   const [season, setSeason] = useState(() => seasons[seasons.length - 1]);
@@ -210,7 +205,6 @@ export function MostImproved({
           </div>
         </div>
       </div>
-      <RatingsChart items={items} rounds={rounds} noun="driver" season={season} hideSeasonPicker />
     </div>
   );
 }

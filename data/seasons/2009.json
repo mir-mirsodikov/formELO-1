@@ -1,0 +1,124 @@
+{
+  "year": 2009,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "albert_park_2009",
+      "raceName": "Australian Grand Prix",
+      "date": "2009-03-29",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "sepang_2009",
+      "raceName": "Malaysian Grand Prix",
+      "date": "2009-04-05",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "shanghai_2009",
+      "raceName": "Chinese Grand Prix",
+      "date": "2009-04-19",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "bahrain_2009",
+      "raceName": "Bahrain Grand Prix",
+      "date": "2009-04-26",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "catalunya_2009",
+      "raceName": "Spanish Grand Prix",
+      "date": "2009-05-10",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "monaco_2009",
+      "raceName": "Monaco Grand Prix",
+      "date": "2009-05-24",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "istanbul_2009",
+      "raceName": "Turkish Grand Prix",
+      "date": "2009-06-07",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "silverstone_2009",
+      "raceName": "British Grand Prix",
+      "date": "2009-06-21",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "nurburgring_2009",
+      "raceName": "German Grand Prix",
+      "date": "2009-07-12",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "hungaroring_2009",
+      "raceName": "Hungarian Grand Prix",
+      "date": "2009-07-26",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "valencia_2009",
+      "raceName": "European Grand Prix",
+      "date": "2009-08-23",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "spa_2009",
+      "raceName": "Belgian Grand Prix",
+      "date": "2009-08-30",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "monza_2009",
+      "raceName": "Italian Grand Prix",
+      "date": "2009-09-13",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "marina_bay_2009",
+      "raceName": "Singapore Grand Prix",
+      "date": "2009-09-27",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "suzuka_2009",
+      "raceName": "Japanese Grand Prix",
+      "date": "2009-10-04",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "interlagos_2009",
+      "raceName": "Brazilian Grand Prix",
+      "date": "2009-10-18",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "yas_marina_2009",
+      "raceName": "Abu Dhabi Grand Prix",
+      "date": "2009-11-01",
+      "hasSprint": false
+    }
+  ]
+}

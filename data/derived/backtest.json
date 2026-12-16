@@ -23,12 +23,12 @@
   },
   "tolerance": 0,
   "chosen": {
-    "kDriver": 10,
+    "kDriver": 20,
     "kTeam": 40,
     "scale": 200
   },
   "best": {
-    "kDriver": 10,
+    "kDriver": 20,
     "kTeam": 40,
     "scale": 200
   },
@@ -39,24 +39,24 @@
   },
   "scores": {
     "split": {
-      "logLoss": 0.540347,
-      "brier": 0.179191,
-      "n": 74429
+      "logLoss": 0.550354,
+      "brier": 0.183698,
+      "n": 92864
     },
     "splitExclRound1": {
-      "logLoss": 0.539779,
-      "brier": 0.178928,
-      "n": 74153
+      "logLoss": 0.550062,
+      "brier": 0.183562,
+      "n": 92674
     },
     "single": {
-      "logLoss": 0.54682,
-      "brier": 0.182032,
-      "n": 74429
+      "logLoss": 0.556746,
+      "brier": 0.186492,
+      "n": 92864
     },
     "coinFlip": {
       "logLoss": 0.693147,
       "brier": 0.25,
-      "n": 74429
+      "n": 92864
     }
   }
 }

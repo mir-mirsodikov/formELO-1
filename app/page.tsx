@@ -172,7 +172,7 @@ export default async function Home() {
           (a first season in the data) start at 1500. Drivers need at least 5 races in the season
           to be listed.
         </p>
-        <MostImproved seasons={years} rowsBySeason={rowsBySeason} items={drivers} rounds={allRounds} />
+        <MostImproved seasons={years} rowsBySeason={rowsBySeason} />
       </section>
       <section className="space-y-1">
         <h2 className="text-2xl font-semibold tracking-tight">Team Elo ratings</h2>

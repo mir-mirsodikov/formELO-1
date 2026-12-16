@@ -1,0 +1,131 @@
+{
+  "year": 2008,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "albert_park_2008",
+      "raceName": "Australian Grand Prix",
+      "date": "2008-03-16",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "sepang_2008",
+      "raceName": "Malaysian Grand Prix",
+      "date": "2008-03-23",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "bahrain_2008",
+      "raceName": "Bahrain Grand Prix",
+      "date": "2008-04-06",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "catalunya_2008",
+      "raceName": "Spanish Grand Prix",
+      "date": "2008-04-27",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "istanbul_2008",
+      "raceName": "Turkish Grand Prix",
+      "date": "2008-05-11",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "monaco_2008",
+      "raceName": "Monaco Grand Prix",
+      "date": "2008-05-25",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "villeneuve_2008",
+      "raceName": "Canadian Grand Prix",
+      "date": "2008-06-08",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "magny_cours_2008",
+      "raceName": "French Grand Prix",
+      "date": "2008-06-22",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "silverstone_2008",
+      "raceName": "British Grand Prix",
+      "date": "2008-07-06",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "hockenheimring_2008",
+      "raceName": "German Grand Prix",
+      "date": "2008-07-20",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "hungaroring_2008",
+      "raceName": "Hungarian Grand Prix",
+      "date": "2008-08-03",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "valencia_2008",
+      "raceName": "European Grand Prix",
+      "date": "2008-08-24",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "spa_2008",
+      "raceName": "Belgian Grand Prix",
+      "date": "2008-09-07",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "monza_2008",
+      "raceName": "Italian Grand Prix",
+      "date": "2008-09-14",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "marina_bay_2008",
+      "raceName": "Singapore Grand Prix",
+      "date": "2008-09-28",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "fuji_2008",
+      "raceName": "Japanese Grand Prix",
+      "date": "2008-10-12",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "shanghai_2008",
+      "raceName": "Chinese Grand Prix",
+      "date": "2008-10-19",
+      "hasSprint": false
+    },
+    {
+      "round": 18,
+      "raceId": "interlagos_2008",
+      "raceName": "Brazilian Grand Prix",
+      "date": "2008-11-02",
+      "hasSprint": false
+    }
+  ]
+}

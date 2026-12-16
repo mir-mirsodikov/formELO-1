@@ -107,8 +107,8 @@ TypeScript throughout, run in CI with a TS runner such as `tsx`.
   `/api/{year}/{round}/qualy`. Not used: `/drivers` and `/teams` (the same
   fields are embedded in each result row) and the sprint routes (v1 ignores
   sprint sessions; revisit later). Full 2026 is 1 + 23 + 23 = 47 requests.
-- Spends at most about 80 requests per run (my call: under the 100 per 10
-  minutes limit with headroom), then stops cleanly. The next scheduled run
+- Spends at most 100 requests per run (the full 100 per 10 minutes limit, so
+  there is no headroom for other callers), then stops cleanly. The next scheduled run
   continues. Lowering `startYear` therefore starts a backfill automatically.
 - Re-fetches rounds from the last 7 days, because results can change after
   penalties (my call).

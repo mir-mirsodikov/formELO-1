@@ -1,0 +1,124 @@
+{
+  "year": 2002,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "albert_park_2002",
+      "raceName": "Australian Grand Prix",
+      "date": "2002-03-03",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "sepang_2002",
+      "raceName": "Malaysian Grand Prix",
+      "date": "2002-03-17",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "interlagos_2002",
+      "raceName": "Brazilian Grand Prix",
+      "date": "2002-03-31",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "imola_2002",
+      "raceName": "San Marino Grand Prix",
+      "date": "2002-04-14",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "catalunya_2002",
+      "raceName": "Spanish Grand Prix",
+      "date": "2002-04-28",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "red_bull_ring_2002",
+      "raceName": "Austrian Grand Prix",
+      "date": "2002-05-12",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "monaco_2002",
+      "raceName": "Monaco Grand Prix",
+      "date": "2002-05-26",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "villeneuve_2002",
+      "raceName": "Canadian Grand Prix",
+      "date": "2002-06-09",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "nurburgring_2002",
+      "raceName": "European Grand Prix",
+      "date": "2002-06-23",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "silverstone_2002",
+      "raceName": "British Grand Prix",
+      "date": "2002-07-07",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "magny_cours_2002",
+      "raceName": "French Grand Prix",
+      "date": "2002-07-21",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "hockenheimring_2002",
+      "raceName": "German Grand Prix",
+      "date": "2002-07-28",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "hungaroring_2002",
+      "raceName": "Hungarian Grand Prix",
+      "date": "2002-08-18",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "spa_2002",
+      "raceName": "Belgian Grand Prix",
+      "date": "2002-09-01",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "monza_2002",
+      "raceName": "Italian Grand Prix",
+      "date": "2002-09-15",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "indianapolis_2002",
+      "raceName": "United States Grand Prix",
+      "date": "2002-09-29",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "suzuka_2002",
+      "raceName": "Japanese Grand Prix",
+      "date": "2002-10-13",
+      "hasSprint": false
+    }
+  ]
+}

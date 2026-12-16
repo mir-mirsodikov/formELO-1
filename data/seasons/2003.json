@@ -1,0 +1,117 @@
+{
+  "year": 2003,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "albert_park_2003",
+      "raceName": "Australian Grand Prix",
+      "date": "2003-03-09",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "sepang_2003",
+      "raceName": "Malaysian Grand Prix",
+      "date": "2003-03-23",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "interlagos_2003",
+      "raceName": "Brazilian Grand Prix",
+      "date": "2003-04-06",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "imola_2003",
+      "raceName": "San Marino Grand Prix",
+      "date": "2003-04-20",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "catalunya_2003",
+      "raceName": "Spanish Grand Prix",
+      "date": "2003-05-04",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "red_bull_ring_2003",
+      "raceName": "Austrian Grand Prix",
+      "date": "2003-05-18",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "monaco_2003",
+      "raceName": "Monaco Grand Prix",
+      "date": "2003-06-01",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "villeneuve_2003",
+      "raceName": "Canadian Grand Prix",
+      "date": "2003-06-15",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "nurburgring_2003",
+      "raceName": "European Grand Prix",
+      "date": "2003-06-29",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "magny_cours_2003",
+      "raceName": "French Grand Prix",
+      "date": "2003-07-06",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "silverstone_2003",
+      "raceName": "British Grand Prix",
+      "date": "2003-07-20",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "hockenheimring_2003",
+      "raceName": "German Grand Prix",
+      "date": "2003-08-03",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "hungaroring_2003",
+      "raceName": "Hungarian Grand Prix",
+      "date": "2003-08-24",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "monza_2003",
+      "raceName": "Italian Grand Prix",
+      "date": "2003-09-14",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "indianapolis_2003",
+      "raceName": "United States Grand Prix",
+      "date": "2003-09-28",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "suzuka_2003",
+      "raceName": "Japanese Grand Prix",
+      "date": "2003-10-12",
+      "hasSprint": false
+    }
+  ]
+}

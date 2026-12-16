@@ -20,7 +20,7 @@ async function main(): Promise<void> {
     process.exit(1);
   }
   const today = new Date().toISOString().slice(0, 10);
-  const client = createClient({ baseUrl: "https://f1api.dev", budget: 80 });
+  const client = createClient({ baseUrl: "https://f1api.dev", budget: 100 });
 
   const summary = await runIngest({
     dataDir,

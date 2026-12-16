@@ -12,7 +12,7 @@
 
 ## Global Constraints
 
-- Rate limit 100 requests per 10 minutes; ingest spends at most **80 requests per run** (retries count) and then stops cleanly with exit code 0.
+- Rate limit 100 requests per 10 minutes; ingest spends at most **100 requests per run** (retries count) and then stops cleanly with exit code 0.
 - Routes used: `/api/{year}`, `/api/{year}/{round}/race`, `/api/{year}/{round}/qualy`. Not used: `/drivers`, `/teams`, sprint routes.
 - Pages are capped at 30 rows (`limit`, `offset`, `total`); follow `offset` until all rows are read.
 - Retry 429 and 5xx with backoff, at most 3 retries (1s, 2s, 4s); then fail the run (exit 1).
@@ -176,7 +176,7 @@
   export function runIngest(opts: { dataDir: string; startYear: number; today: string; client: Client }): Promise<IngestSummary>;
   ```
   For each year `startYear..yearOf(today)` ascending: fetch `/api/{year}` with `getPaged` (rows = `body.races`), `normalizeSeason`, `writeSeason`; then for each `dueRounds`, fetch `/race` and `/qualy` with `getPaged` (rows = `body.races.results`); if either is `null`, count the round as skipped; otherwise `normalizeRound` and `writeRound`. `BudgetExhausted` ends the run cleanly with `stoppedByBudget: true`. Any other error propagates.
-- `scripts/ingest.ts` reads `data/config.json`, builds a client (`https://f1api.dev`, budget 80), runs, prints the summary, exits 0 normally and 1 on a thrown error.
+- `scripts/ingest.ts` reads `data/config.json`, builds a client (`https://f1api.dev`, budget 100), runs, prints the summary, exits 0 normally and 1 on a thrown error.
 
 - [ ] **Step 1: Write failing tests** with a fake `Client` serving the fixtures from a route map and a temp `dataDir`:
   - Fresh dir, `today: "2026-03-10"`, fixtures contain rounds 1 and 2: writes the season file and `races/2026/1.json`; round 2 (date 03-15) is not fetched.
@@ -206,5 +206,5 @@
 
 ## Self-review notes
 
-- Spec coverage: routes, 80-request budget, 7-day refetch, schema validation, retry/backoff, resumable backfill (lowering `startYear` just adds due rounds), deterministic files, classification rules, DNS exclusion at the data level (status `dns`, excluded later by compute). Not covered here by design: ratings compute, the "publish only when the range is complete" gate (belongs to compute), the site.
+- Spec coverage: routes, 100-request budget, 7-day refetch, schema validation, retry/backoff, resumable backfill (lowering `startYear` just adds due rounds), deterministic files, classification rules, DNS exclusion at the data level (status `dns`, excluded later by compute). Not covered here by design: ratings compute, the "publish only when the range is complete" gate (belongs to compute), the site.
 - Open call to confirm: v1 ignores sprint sessions, so `hasSprint` is stored but unused.

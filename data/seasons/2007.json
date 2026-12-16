@@ -1,0 +1,124 @@
+{
+  "year": 2007,
+  "rounds": [
+    {
+      "round": 1,
+      "raceId": "albert_park_2007",
+      "raceName": "Australian Grand Prix",
+      "date": "2007-03-18",
+      "hasSprint": false
+    },
+    {
+      "round": 2,
+      "raceId": "sepang_2007",
+      "raceName": "Malaysian Grand Prix",
+      "date": "2007-04-08",
+      "hasSprint": false
+    },
+    {
+      "round": 3,
+      "raceId": "bahrain_2007",
+      "raceName": "Bahrain Grand Prix",
+      "date": "2007-04-15",
+      "hasSprint": false
+    },
+    {
+      "round": 4,
+      "raceId": "catalunya_2007",
+      "raceName": "Spanish Grand Prix",
+      "date": "2007-05-13",
+      "hasSprint": false
+    },
+    {
+      "round": 5,
+      "raceId": "monaco_2007",
+      "raceName": "Monaco Grand Prix",
+      "date": "2007-05-27",
+      "hasSprint": false
+    },
+    {
+      "round": 6,
+      "raceId": "villeneuve_2007",
+      "raceName": "Canadian Grand Prix",
+      "date": "2007-06-10",
+      "hasSprint": false
+    },
+    {
+      "round": 7,
+      "raceId": "indianapolis_2007",
+      "raceName": "United States Grand Prix",
+      "date": "2007-06-17",
+      "hasSprint": false
+    },
+    {
+      "round": 8,
+      "raceId": "magny_cours_2007",
+      "raceName": "French Grand Prix",
+      "date": "2007-07-01",
+      "hasSprint": false
+    },
+    {
+      "round": 9,
+      "raceId": "silverstone_2007",
+      "raceName": "British Grand Prix",
+      "date": "2007-07-08",
+      "hasSprint": false
+    },
+    {
+      "round": 10,
+      "raceId": "nurburgring_2007",
+      "raceName": "European Grand Prix",
+      "date": "2007-07-22",
+      "hasSprint": false
+    },
+    {
+      "round": 11,
+      "raceId": "hungaroring_2007",
+      "raceName": "Hungarian Grand Prix",
+      "date": "2007-08-05",
+      "hasSprint": false
+    },
+    {
+      "round": 12,
+      "raceId": "istanbul_2007",
+      "raceName": "Turkish Grand Prix",
+      "date": "2007-08-26",
+      "hasSprint": false
+    },
+    {
+      "round": 13,
+      "raceId": "monza_2007",
+      "raceName": "Italian Grand Prix",
+      "date": "2007-09-09",
+      "hasSprint": false
+    },
+    {
+      "round": 14,
+      "raceId": "spa_2007",
+      "raceName": "Belgian Grand Prix",
+      "date": "2007-09-16",
+      "hasSprint": false
+    },
+    {
+      "round": 15,
+      "raceId": "fuji_2007",
+      "raceName": "Japanese Grand Prix",
+      "date": "2007-09-30",
+      "hasSprint": false
+    },
+    {
+      "round": 16,
+      "raceId": "shanghai_2007",
+      "raceName": "Chinese Grand Prix",
+      "date": "2007-10-07",
+      "hasSprint": false
+    },
+    {
+      "round": 17,
+      "raceId": "interlagos_2007",
+      "raceName": "Brazilian Grand Prix",
+      "date": "2007-10-21",
+      "hasSprint": false
+    }
+  ]
+}
