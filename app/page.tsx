@@ -87,7 +87,18 @@ async function loadRatings() {
   const raceDir = path.join(process.cwd(), "data/races");
   const raceFiles = (
     await Promise.all(
-      years.map(async (y) => (await readdir(path.join(raceDir, String(y)))).filter((f) => f.endsWith(".json")).map((f) => path.join(raceDir, String(y), f))),
+      years.map(async (y) => {
+        const dir = path.join(raceDir, String(y));
+        let names: string[] = [];
+        try {
+          names = await readdir(dir);
+        } catch (e) {
+          if ((e as NodeJS.ErrnoException).code !== "ENOENT") throw e;
+        }
+        return names
+          .filter((f) => f.endsWith(".json"))
+          .map((f) => path.join(dir, f));
+      }),
     )
   ).flat();
   const races = await Promise.all(

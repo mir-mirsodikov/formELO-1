@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
-import type { ImprovementRow } from "@/lib/ratings/improvement";
+import { MIN_RACES, type ImprovementRow } from "@/lib/ratings/improvement";
 
 export type SeasonRow = ImprovementRow & { team: string };
 
@@ -27,10 +27,7 @@ const sorters: Record<SortKey, (a: SeasonRow, b: SeasonRow) => number> = {
   name: (a, b) => a.name.localeCompare(b.name),
 };
 
-const signed = (n: number) => {
-  const r = Math.round(n);
-  return r > 0 ? `+${r}` : r < 0 ? `−${Math.abs(r)}` : "0";
-};
+const signed = (r: number) => (r > 0 ? `+${r}` : r < 0 ? `−${Math.abs(r)}` : "0");
 
 /** Rating change per driver in one season, as a sortable table above the season's chart. */
 export function MostImproved({
@@ -150,11 +147,13 @@ export function MostImproved({
               {visible.length === 0 && (
                 <TableRow>
                   <TableCell colSpan={8} className="py-8 text-center text-muted-foreground">
-                    {query.trim() ? `No drivers match “${query}”.` : `No drivers rated in ${season}.`}
+                    {query.trim() ? `No drivers match “${query}”.` : `No drivers with ${MIN_RACES}+ races in ${season}.`}
                   </TableCell>
                 </TableRow>
               )}
-              {visible.map((r) => (
+              {visible.map((r) => {
+                const shown = Math.round(r.end) - Math.round(r.start);
+                return (
                 <TableRow key={r.id}>
                   <TableCell className="text-right text-muted-foreground tabular-nums">{rank.get(r.id)}</TableCell>
                   <TableCell className="font-medium whitespace-nowrap">
@@ -169,14 +168,14 @@ export function MostImproved({
                   <TableCell className="text-right tabular-nums">{r.end.toFixed(0)}</TableCell>
                   <TableCell
                     className={`text-right font-medium tabular-nums ${
-                      r.change > 0
+                      shown > 0
                         ? "text-green-600 dark:text-green-400"
-                        : r.change < 0
+                        : shown < 0
                           ? "text-red-600 dark:text-red-400"
                           : "text-muted-foreground"
                     }`}
                   >
-                    {signed(r.change)}
+                    {signed(shown)}
                   </TableCell>
                   <TableCell className="text-right tabular-nums text-muted-foreground">{r.races}</TableCell>
                   <TableCell>
@@ -187,7 +186,8 @@ export function MostImproved({
                     />
                   </TableCell>
                 </TableRow>
-              ))}
+                );
+              })}
             </TableBody>
           </Table>
         </div>
