@@ -149,7 +149,15 @@ export default async function Home() {
           <Link href="/methodology" className="underline underline-offset-4">
             How the numbers work
           </Link>
-          .
+          {" · "}
+          <a
+            href="https://github.com/mir-mirsodikov/formELO-1"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-4"
+          >
+            GitHub
+          </a>
         </p>
       </header>
       <section className="space-y-1">
@@ -169,7 +177,8 @@ export default async function Home() {
       <section className="space-y-1">
         <h2 className="text-2xl font-semibold tracking-tight">Lifetime leaderboard</h2>
         <p className="mb-6 text-sm text-muted-foreground">
-          Ranked by peak rating, with the race it came after. Active drivers are highlighted yellow.
+          Spans the {years[0]}–{years[years.length - 1]} seasons. Ranked by peak rating, with the
+          race it came after. Active drivers are highlighted yellow.
         </p>
         <DriverTable rows={driverRows} />
       </section>
