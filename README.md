@@ -8,25 +8,24 @@ Data comes from the [f1api.dev](https://f1api.dev/docs#description/introduction)
 API.
 
 > **Status:** early development. Driver and team ELO ratings and a backtest are
-> now computed from the 2026 data and written to `data/derived`; the charts,
-> teammate comparisons and methodology page below are not built yet. The math is
-> in [`docs/elo-and-teammate-math.md`](docs/elo-and-teammate-math.md).
+> computed from the race data (2005 to 2026) and written to `data/derived`. The
+> home page shows the rating charts, a lifetime leaderboard, most-improved
+> drivers by season and teammate head-to-heads, and there is a methodology page.
+> The math is in [`docs/elo-and-teammate-math.md`](docs/elo-and-teammate-math.md).
 
-## What it will show
+## What it shows
 
-Computed today: driver and team ELO ratings, plus a backtest that scores the
-model's race predictions. The rest of this list is still planned.
-
-1. **Driver and team ELO ratings**, tracked race by race over time, with
-   uncertainty shown instead of bare numbers.
+1. **Driver and team ELO ratings**, tracked race by race over time, with a
+   lifetime leaderboard and a most-improved table for each season.
 2. **Teammate head-to-heads.** Teammates share a car, so the gap between them
-   isolates the driver. The comparison covers race finishes, qualifying gaps and
-   points, each with a confidence interval so small samples are not read as
-   dominance.
-3. **A few simpler extras**, such as positions gained from grid to finish, team
-   reliability and qualifying versus race performance.
-4. **A methodology page** explaining how the ratings work and where they fall
+   isolates the driver. Pick a driver, then any current or former teammate, to
+   see their whole history together: race finishes, qualifying results and mean
+   gap, and points, as a career total plus one row per season.
+3. **A methodology page** explaining how the ratings work and where they fall
    short.
+
+Planned: a few simpler extras, such as positions gained from grid to finish,
+team reliability and qualifying versus race performance.
 
 ## How the data flows
 

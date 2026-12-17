@@ -190,17 +190,14 @@ export default async function Methodology() {
         <h2 className={H2}>5. Teammate head-to-head</h2>
         <p className={P}>
           For each pair of teammates, a race counts for whoever finished ahead, using the same
-          ordering as above. A 7&ndash;4 record is weak evidence, so each share carries a 95% Wilson
-          interval:
+          ordering as above. Qualifying is counted the same way. Each season a pair shared a team
+          is counted on its own, and the career total adds up every season. A 7&ndash;4 record is
+          weak evidence, so read small samples with care.
         </p>
-        <Math
-          block
-          tex="\frac{\hat p + \frac{z^2}{2n} \pm z\sqrt{\frac{\hat p(1-\hat p)}{n} + \frac{z^2}{4n^2}}}{1 + \frac{z^2}{n}},\quad z = 1.96"
-        />
         <p className={P}>
-          If the interval contains 50%, the split is called too close to separate. Qualifying is
-          compared the same way, plus the median lap-time gap as a percentage of lap time, so
-          tracks of different lengths compare fairly.
+          The qualifying gap is the mean lap-time gap as a percentage of lap time, so tracks of
+          different lengths compare fairly. The career gap weights each season by the number of
+          sessions with a lap time for both drivers.
         </p>
       </section>
 

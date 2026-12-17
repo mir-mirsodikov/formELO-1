@@ -84,8 +84,9 @@ describe("runCompute", () => {
     expect(ratings.drivers.a.series).toHaveLength(3);
     expect(ratings.teams.x.name).toBe("Team x");
     const mates = JSON.parse(read("teammates.json"));
-    expect(mates.teams.x.pairs[0].a.id).toBe("a");
-    expect(mates.teams.x.pairs[0].rounds).toBe(3);
+    expect(mates.years["2026"].x.pairs[0].a.id).toBe("a");
+    expect(mates.years["2026"].x.pairs[0].rounds).toBe(3);
+    expect(mates.teams).toBeUndefined();
     expect(ratings.drivers.a.teamId).toBe("x");
     expect(ratings.drivers.a.color).toMatch(/^#[0-9a-f]{6}$/);
     expect(ratings.drivers.a.color).not.toBe(ratings.drivers.b.color);

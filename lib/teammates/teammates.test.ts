@@ -101,6 +101,7 @@ describe("buildTeammates", () => {
     expect(q).toMatchObject({ a: 1, b: 0, n: 1 });
     // a faster in Q2: (79.0 - 79.5) / 79.5 * 100
     expect(q.gapPct).toBeCloseTo(-0.629, 2);
+    expect(q.gapN).toBe(1);
   });
 
   it("falls back to grid position when no common timed session exists", () => {
@@ -115,7 +116,7 @@ describe("buildTeammates", () => {
       ),
     ];
     const q = buildTeammates(rounds, colors).x.pairs[0].qualy;
-    expect(q).toMatchObject({ a: 0, b: 1, n: 1, gapPct: null });
+    expect(q).toMatchObject({ a: 0, b: 1, n: 1, gapPct: null, gapN: 0 });
   });
 
   it("makes a pair for each combination within a team, only counting shared rounds", () => {

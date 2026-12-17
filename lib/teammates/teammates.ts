@@ -11,7 +11,7 @@ export type TeammatePair = {
   /** Race finish head-to-head from `a`'s side. A DNF loses to a finisher; two DNFs draw. */
   race: { a: number; b: number; draws: number; share: Interval | null };
   /** Qualifying head-to-head and mean gap; gapPct < 0 means `a` was faster. */
-  qualy: { a: number; b: number; draws: number; n: number; gapPct: number | null; share: Interval | null };
+  qualy: { a: number; b: number; draws: number; n: number; gapPct: number | null; gapN: number; share: Interval | null };
   points: { a: number; b: number };
 };
 
@@ -134,6 +134,7 @@ export function buildTeammates(
         b: s.qualy.b,
         draws: s.qualy.draws,
         n: s.qualy.n,
+        gapN: s.qualy.gapN,
         gapPct: s.qualy.gapN ? round4(s.qualy.gapSum / s.qualy.gapN) : null,
         share: wilson(s.qualy.a, s.qualy.a + s.qualy.b),
       },

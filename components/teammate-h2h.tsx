@@ -1,23 +1,28 @@
 "use client";
 
-import { useState } from "react";
-import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { useMemo, useState } from "react";
+import {
+  Combobox,
+  ComboboxContent,
+  ComboboxEmpty,
+  ComboboxInput,
+  ComboboxItem,
+  ComboboxList,
+} from "@/components/ui/combobox";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import type { Interval, TeammatePair } from "@/lib/teammates/teammates";
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import {
+  listDrivers,
+  pairHistory,
+  teammatesOf,
+  type DriverEntry,
+  type YearsData,
+} from "@/lib/teammates/history";
+import { sideColors } from "@/lib/teammates/bar-colors";
 
-export type TeamH2H = { id: string; name: string; color?: string; pairs: TeammatePair[] };
-
-const surname = (name: string) => name.split(" ").slice(-1)[0];
-const pct = (x: number) => `${Math.round(x * 100)}%`;
-
-/** Who the interval favours: the share excludes 50% on one side, or it is too close to call. */
-function verdict(share: Interval | null, a: string, b: string): { label: string; clear: boolean } {
-  if (!share) return { label: "No decisive results", clear: false };
-  if (share.lo > 0.5) return { label: `${a} ahead`, clear: true };
-  if (share.hi < 0.5) return { label: `${b} ahead`, clear: true };
-  return { label: "Too close to call", clear: false };
-}
+const surname = (name: string) => name.trim().split(/\s+/).pop() ?? name;
+const span = (x: { firstYear: number; lastYear: number }) =>
+  x.firstYear === x.lastYear ? String(x.firstYear) : `${x.firstYear}–${x.lastYear}`;
 
 /** A split bar: A's count, draws, B's count, with a surface gap between segments. */
 function SplitBar({ a, draws, b, aColor, bColor }: { a: number; draws: number; b: number; aColor: string; bColor: string }) {
@@ -34,17 +39,14 @@ function SplitBar({ a, draws, b, aColor, bColor }: { a: number; draws: number; b
   );
 }
 
-function Row({
+/** One career metric: A's count, the bar, B's count, and draws under the bar. */
+function Metric({
   title,
   a,
   b,
   draws,
   aColor,
   bColor,
-  aName,
-  bName,
-  share,
-  note,
 }: {
   title: string;
   a: number;
@@ -52,122 +54,171 @@ function Row({
   draws: number;
   aColor: string;
   bColor: string;
-  aName: string;
-  bName: string;
-  share: Interval | null;
-  note?: string;
 }) {
-  const v = verdict(share, aName, bName);
   return (
-    <div className="space-y-1.5">
-      <div className="flex items-baseline justify-between gap-2 text-sm">
-        <span className="font-medium">{title}</span>
-        <Badge variant={v.clear ? "default" : "secondary"}>{v.label}</Badge>
+    <div className="space-y-1">
+      <div className="text-sm font-medium">{title}</div>
+      <div className="flex items-center gap-3 text-sm tabular-nums">
+        <strong className="w-10 shrink-0 text-right">{a}</strong>
+        <div className="min-w-0 flex-1">
+          <SplitBar a={a} draws={draws} b={b} aColor={aColor} bColor={bColor} />
+        </div>
+        <strong className="w-10 shrink-0">{b}</strong>
       </div>
-      <SplitBar a={a} draws={draws} b={b} aColor={aColor} bColor={bColor} />
-      <div className="flex justify-between text-xs tabular-nums">
-        <span>
-          {aName} <strong>{a}</strong>
-        </span>
-        {draws > 0 && <span className="text-muted-foreground">level {draws}</span>}
-        <span>
-          <strong>{b}</strong> {bName}
-        </span>
-      </div>
-      <p className="text-xs text-muted-foreground">
-        {share
-          ? `${aName} ahead in ${pct(share.p)} of decided sessions (95% range ${pct(share.lo)} to ${pct(share.hi)}).`
-          : "No decided sessions."}
-        {note ? ` ${note}` : ""}
-      </p>
+      {draws > 0 && <p className="text-center text-xs text-muted-foreground tabular-nums">level {draws}</p>}
     </div>
   );
 }
 
-export function TeammateH2H({ teams }: { teams: TeamH2H[] }) {
-  const [teamId, setTeamId] = useState(teams[0]?.id ?? "");
-  const team = teams.find((t) => t.id === teamId) ?? teams[0];
-  if (!team) return null;
+/** Pick a driver and one of their teammates; show the career total and each season together. */
+export function TeammateH2H({ years, defaultDriverId }: { years: YearsData; defaultDriverId?: string }) {
+  const drivers = useMemo(() => listDrivers(years), [years]);
+  const [driverId, setDriverId] = useState(
+    () => drivers.find((d) => d.id === defaultDriverId)?.id ?? drivers[0]?.id ?? "",
+  );
+  const driver = drivers.find((d) => d.id === driverId) ?? null;
+  const mates = useMemo(() => (driverId ? teammatesOf(years, driverId) : []), [years, driverId]);
+  const [mateId, setMateId] = useState(() => mates[0]?.id ?? "");
+  const mate = mates.find((m) => m.id === mateId) ?? mates[0] ?? null;
+  const history = useMemo(
+    () => (driver && mate ? pairHistory(years, driver.id, mate.id) : null),
+    [years, driver, mate],
+  );
+
+  const chooseDriver = (next: DriverEntry | null) => {
+    if (!next) return;
+    setDriverId(next.id);
+    const nextMates = teammatesOf(years, next.id);
+    if (!nextMates.some((m) => m.id === mateId)) setMateId(nextMates[0]?.id ?? "");
+  };
+
+  const an = driver ? surname(driver.name) : "";
+  const bn = mate ? surname(mate.name) : "";
+  // Teammates usually share a team colour; keep the two sides of each bar apart.
+  const colors = sideColors(driver?.color ?? "", mate?.color ?? "");
 
   return (
-    <div className="space-y-4">
-      <Select
-        value={teamId}
-        onValueChange={(v) => v && setTeamId(v)}
-        items={teams.map((t) => ({ value: t.id, label: t.name }))}
-      >
-        <SelectTrigger className="w-64" aria-label="Team">
-          <SelectValue />
-        </SelectTrigger>
-        <SelectContent>
-          {teams.map((t) => (
-            <SelectItem key={t.id} value={t.id}>
-              <span aria-hidden className="h-2 w-2 rounded-full" style={{ background: t.color ?? "var(--muted-foreground)" }} />
-              {t.name}
-            </SelectItem>
-          ))}
-        </SelectContent>
-      </Select>
-
-      <div className="grid gap-4 md:grid-cols-2">
-        {team.pairs.map((p) => {
-          const an = surname(p.a.name);
-          const bn = surname(p.b.name);
-          const gap = p.qualy.gapPct;
-          return (
-            <Card key={`${p.a.id}-${p.b.id}`}>
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2">
-                  <span aria-hidden className="h-0.5 w-4 rounded-full" style={{ background: p.a.color }} />
-                  {an}
-                  <span className="text-muted-foreground">vs</span>
-                  <span aria-hidden className="h-0.5 w-4 rounded-full" style={{ background: p.b.color }} />
-                  {bn}
-                </CardTitle>
-                <p className="text-xs text-muted-foreground">
-                  {p.rounds} {p.rounds === 1 ? "race" : "races"} together
-                  {p.rounds < 5 ? " (too few to say much)" : ""}
-                </p>
-              </CardHeader>
-              <CardContent className="space-y-5">
-                <Row
-                  title="Race finish"
-                  {...p.race}
-                  aColor={p.a.color}
-                  bColor={p.b.color}
-                  aName={an}
-                  bName={bn}
-                />
-                <Row
-                  title="Qualifying"
-                  {...p.qualy}
-                  aColor={p.a.color}
-                  bColor={p.b.color}
-                  aName={an}
-                  bName={bn}
-                  note={
-                    gap === null
-                      ? undefined
-                      : `${gap < 0 ? an : bn} faster by ${Math.abs(gap).toFixed(2)}% of a lap on average.`
-                  }
-                />
-                <div className="space-y-1.5">
-                  <div className="text-sm font-medium">Points</div>
-                  <SplitBar a={p.points.a} draws={0} b={p.points.b} aColor={p.a.color} bColor={p.b.color} />
-                  <div className="flex justify-between text-xs tabular-nums">
-                    <span>
-                      {an} <strong>{p.points.a}</strong>
-                    </span>
-                    <span>
-                      <strong>{p.points.b}</strong> {bn}
-                    </span>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-          );
-        })}
+    <div className="space-y-6">
+      <div className="flex flex-wrap items-center gap-2">
+        <Combobox
+          items={drivers}
+          value={driver}
+          onValueChange={chooseDriver}
+          itemToStringLabel={(d: DriverEntry) => d.name}
+          itemToStringValue={(d: DriverEntry) => d.id}
+          isItemEqualToValue={(x: DriverEntry, y: DriverEntry) => x.id === y.id}
+        >
+          <ComboboxInput placeholder="Search drivers" aria-label="Driver" className="w-full max-w-64" />
+          <ComboboxContent>
+            <ComboboxEmpty>No drivers found.</ComboboxEmpty>
+            <ComboboxList>
+              {(d: DriverEntry) => (
+                <ComboboxItem key={d.id} value={d}>
+                  <span aria-hidden className="h-0.5 w-3 shrink-0 rounded-full" style={{ background: d.color }} />
+                  <span className="flex-1">{d.name}</span>
+                  <span className="text-xs text-muted-foreground tabular-nums">{span(d)}</span>
+                </ComboboxItem>
+              )}
+            </ComboboxList>
+          </ComboboxContent>
+        </Combobox>
+        {mates.length > 0 && (
+          <Select
+            value={mate?.id ?? null}
+            onValueChange={(v) => v && setMateId(v)}
+            items={mates.map((m) => ({ value: m.id, label: `${m.name} · ${span(m)}` }))}
+          >
+            <SelectTrigger className="w-full max-w-64" aria-label="Teammate">
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent>
+              {mates.map((m) => (
+                <SelectItem key={m.id} value={m.id}>
+                  <span aria-hidden className="h-0.5 w-3 shrink-0 rounded-full" style={{ background: m.color }} />
+                  {m.name} · {span(m)}
+                </SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+        )}
       </div>
+
+      {!driver || !mate || !history ? (
+        <p className="text-sm text-muted-foreground">
+          {driver ? `${driver.name} has no teammates in the data.` : "No drivers with teammates in the data."}
+        </p>
+      ) : (
+        <>
+          <div className="space-y-4">
+            <div className="space-y-1">
+              <h3 className="flex flex-wrap items-center gap-2 text-lg font-semibold">
+                <span aria-hidden className="h-0.5 w-4 rounded-full" style={{ background: colors.a }} />
+                {an}
+                <span className="text-muted-foreground">vs</span>
+                <span aria-hidden className="h-0.5 w-4 rounded-full" style={{ background: colors.b }} />
+                {bn}
+              </h3>
+              <p className="text-xs text-muted-foreground">
+                {history.career.rounds} {history.career.rounds === 1 ? "race" : "races"} together
+                {history.career.rounds < 5 ? " (too few to say much)" : ""}
+              </p>
+            </div>
+            <div className="space-y-4">
+              <Metric title="Race finish" {...history.career.race} aColor={colors.a} bColor={colors.b} />
+              <div className="space-y-1">
+                <Metric
+                  title="Qualifying"
+                  a={history.career.qualy.a}
+                  b={history.career.qualy.b}
+                  draws={history.career.qualy.draws}
+                  aColor={colors.a}
+                  bColor={colors.b}
+                />
+                {history.career.qualy.gapPct !== null && (
+                  <p className="text-xs text-muted-foreground">
+                    {history.career.qualy.gapPct < 0 ? an : bn} faster by{" "}
+                    {Math.abs(history.career.qualy.gapPct).toFixed(2)}% of a lap on average.
+                  </p>
+                )}
+              </div>
+              <Metric title="Points" {...history.career.points} draws={0} aColor={colors.a} bColor={colors.b} />
+            </div>
+          </div>
+
+          <div className="overflow-x-auto">
+            <Table>
+              <TableHeader>
+                <TableRow>
+                  <TableHead>Year</TableHead>
+                  <TableHead>Team</TableHead>
+                  <TableHead className="text-right">Races</TableHead>
+                  <TableHead className="text-right">Race</TableHead>
+                  <TableHead className="text-right">Qualy</TableHead>
+                  <TableHead className="text-right">Points</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                {history.seasons.map(({ year, teamName, pair }) => (
+                  <TableRow key={`${year}-${teamName}`}>
+                    <TableCell className="tabular-nums">{year}</TableCell>
+                    <TableCell className="whitespace-nowrap text-muted-foreground">{teamName}</TableCell>
+                    <TableCell className="text-right tabular-nums">{pair.rounds}</TableCell>
+                    <TableCell className="text-right whitespace-nowrap tabular-nums">
+                      {pair.race.a}–{pair.race.b}
+                    </TableCell>
+                    <TableCell className="text-right whitespace-nowrap tabular-nums">
+                      {pair.qualy.a}–{pair.qualy.b}
+                    </TableCell>
+                    <TableCell className="text-right whitespace-nowrap tabular-nums">
+                      {pair.points.a}–{pair.points.b}
+                    </TableCell>
+                  </TableRow>
+                ))}
+              </TableBody>
+            </Table>
+          </div>
+        </>
+      )}
     </div>
   );
 }

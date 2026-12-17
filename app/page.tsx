@@ -2,7 +2,8 @@ import Link from "next/link";
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { DriverTable, type DriverRow } from "@/components/driver-table";
-import { TeammateH2H, type TeamH2H } from "@/components/teammate-h2h";
+import { TeammateH2H } from "@/components/teammate-h2h";
+import type { YearsData } from "@/lib/teammates/history";
 import { MostImproved, type SeasonRow } from "@/components/most-improved";
 import { seasonImprovement, START_RATING } from "@/lib/ratings/improvement";
 import { seasonTeams, type RaceTeams } from "@/lib/ratings/season-teams";
@@ -38,9 +39,7 @@ const teamShort = (name: string) =>
     .replace(/ (Formula 1|F1) Team$/, "")
     .replace(/ Racing$/, "");
 
-type TeammatesFile = {
-  teams: Record<string, { name: string; color?: string; pairs: TeamH2H["pairs"] }>;
-};
+type TeammatesFile = { years: YearsData };
 
 async function loadRatings() {
   "use cache";
@@ -54,10 +53,18 @@ async function loadRatings() {
   const mates = JSON.parse(
     await readFile(path.join(process.cwd(), "data/derived/teammates.json"), "utf8"),
   ) as TeammatesFile;
-  // Strongest cars first, so the selector opens on the top team.
-  const teamH2H: TeamH2H[] = Object.entries(mates.teams)
-    .map(([id, t]) => ({ id, name: teamShort(t.name), color: t.color, pairs: t.pairs }))
-    .sort((a, b) => (data.teams[b.id]?.final ?? 0) - (data.teams[a.id]?.final ?? 0));
+  const mateYears: YearsData = Object.fromEntries(
+    Object.entries(mates.years).map(([y, teams]) => [
+      y,
+      Object.fromEntries(Object.entries(teams).map(([id, t]) => [id, { ...t, name: teamShort(t.name) }])),
+    ]),
+  );
+  // Open on the first driver of the strongest car in the latest season.
+  const latestMates = mateYears[String(Math.max(...Object.keys(mateYears).map(Number)))] ?? {};
+  const topTeam = Object.entries(latestMates)
+    .filter(([, t]) => t.pairs.length > 0)
+    .sort(([a], [b]) => (data.teams[b]?.final ?? 0) - (data.teams[a]?.final ?? 0))[0];
+  const defaultDriverId = topTeam?.[1].pairs[0].a.id;
   // Every driver in the data. Active means they raced in the latest season.
   const driverRows: DriverRow[] = Object.entries(data.drivers).map(([id, d]) => {
     // Key by season and round, so rounds from different seasons never collide.
@@ -125,12 +132,14 @@ async function loadRatings() {
     driverRows,
     drivers: toSeries(data.drivers, surname),
     teams: toSeries(data.teams, teamShort),
-    teamH2H,
+    mateYears,
+    defaultDriverId,
   };
 }
 
 export default async function Home() {
-  const { allRounds, years, rowsBySeason, driverRows, drivers, teams, teamH2H } = await loadRatings();
+  const { allRounds, years, rowsBySeason, driverRows, drivers, teams, mateYears, defaultDriverId } =
+    await loadRatings();
   return (
     <main className="mx-auto w-full max-w-5xl flex-1 space-y-14 px-4 py-10 sm:px-6">
       <header className="space-y-1">
@@ -186,11 +195,11 @@ export default async function Home() {
       <section className="space-y-1">
         <h2 className="text-2xl font-semibold tracking-tight">Teammate head-to-head</h2>
         <p className="mb-6 text-sm text-muted-foreground">
-          Teammates share a car, so the gap between them is mostly the driver. Counts cover every
-          season loaded. Each bar counts who finished ahead; the range shows how much a small sample can mislead, and a split is
-          called too close unless the range clears 50%.
+          Teammates share a car, so the gap between them is mostly the driver. Pick a driver and
+          one of their teammates to see every season the pair shared a team, and the career total
+          across them. Each bar splits the races, qualifying sessions or points between the two.
         </p>
-        <TeammateH2H teams={teamH2H} />
+        <TeammateH2H years={mateYears} defaultDriverId={defaultDriverId} />
       </section>
     </main>
   );

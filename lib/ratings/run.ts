@@ -181,8 +181,14 @@ export function runCompute(opts: { dataDir: string; startYear: number }): {
   const colors = new Map(
     Object.entries(ratings.drivers).map(([id, e]) => [id, e.color ?? "#8a8f98"]),
   );
-  const teammates = buildTeammates(rounds, colors);
-  for (const [id, t] of Object.entries(teammates)) t.color = TEAM_COLORS[id];
-  const c = writeJson(path.join(derived, "teammates.json"), { teams: teammates });
+  const byYear = new Map<number, typeof rounds>();
+  for (const r of rounds) byYear.set(r.year, [...(byYear.get(r.year) ?? []), r]);
+  const years: Record<string, ReturnType<typeof buildTeammates>> = {};
+  for (const y of [...byYear.keys()].sort((p, q) => p - q)) {
+    const teammates = buildTeammates(byYear.get(y)!, colors);
+    for (const [id, t] of Object.entries(teammates)) t.color = TEAM_COLORS[id];
+    years[String(y)] = teammates;
+  }
+  const c = writeJson(path.join(derived, "teammates.json"), { years });
   return { written: a || b || c, missing };
 }
