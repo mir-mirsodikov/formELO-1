@@ -41,13 +41,6 @@ team reliability and qualifying versus race performance.
 - Ratings are always recomputed from the earliest season in the data, so adding
   earlier seasons updates later ratings consistently.
 
-## Docs
-
-- [`docs/elo-and-teammate-math.md`](docs/elo-and-teammate-math.md): the math
-  behind the ratings and the teammate comparison.
-- [`docs/superpowers/specs/2026-12-13-f1-ratings-design.md`](docs/superpowers/specs/2026-12-13-f1-ratings-design.md):
-  design notes from the planning discussion.
-
 ## Development
 
 Built with Next.js, React and Tailwind CSS.
@@ -56,5 +49,3 @@ Built with Next.js, React and Tailwind CSS.
 npm install
 npm run dev
 ```
-
-Then open [http://localhost:3000](http://localhost:3000).
